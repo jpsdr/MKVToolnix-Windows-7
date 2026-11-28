@@ -10,10 +10,10 @@ export CXXCPP="clang++ -E"
 export CFLAGS="-Wno-int-conversion -Wno-incompatible-pointer-types"
 export CXXFLAGS="-std=c++20 -Wno-unused-parameter -Wno-deprecated-declarations -Wno-int-conversion -Wno-incompatible-pointer-types"
 export QT_CXXFLAGS="-stdlib=libc++"
-export MACOSX_DEPLOYMENT_TARGET="13"
+export MACOSX_DEPLOYMENT_TARGET="14"
 export DRAKETHREADS=${DRAKETHREADS:-4}
 export MAKEFLAGS="-j ${DRAKETHREADS}"
-export QTVER=${QTVER:-6.11.2}
+export QTVER=${QTVER:-6.12.1}
 export SIGNATURE_IDENTITY="Developer ID Application: Moritz Bunkus (YZ9DVS8D8C)"
 export NOTARY_PROFILE=""
 export AUTHOR_IDENTITY="moritz@bunkus.org"
