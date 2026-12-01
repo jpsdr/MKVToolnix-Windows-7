@@ -1,3 +1,13 @@
+## Build system changes
+
+* macOS: updated Qt Everywhere to 6.12.1. The patch resolving #6307 has been
+  removed as Qt 6.12.1 resolves the issue at its source. Building on Qt 6.12.1
+  also means the minimum macOS version supported by MKVToolNix is now Sonoma,
+  specifically macOS 14.4. Resolves #6325.
+* macOS: bundled library zlib updated to v1.4, the latest available stable
+  release.
+
+
 # Version 104.0 "Chimera" 2026-11-22
 
 ## Bug fixes
