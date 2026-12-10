@@ -1590,6 +1590,7 @@ qtmp4_reader_c::handle_elst_atom(qtmp4_demuxer_c &dmx,
 
 void
 qtmp4_reader_c::handle_display_matrix(qtmp4_demuxer_c &dmx, int level) {
+  constexpr double pi = 3.14159265358979323846;
   dmx.yaw = dmx.roll = 0;
 
   int32_t display_matrix[3][3];
@@ -1644,7 +1645,7 @@ qtmp4_reader_c::handle_display_matrix(qtmp4_demuxer_c &dmx, int level) {
     dmx.yaw = 180;
   else
     return;
-  dmx.roll = 180 / M_PI * atan2(matrix[1][0], matrix[1][1]);
+  dmx.roll = 180 / pi * atan2(matrix[1][0], matrix[1][1]);
   ignored = false;
 
   if (!dmx.yaw && !dmx.roll)
