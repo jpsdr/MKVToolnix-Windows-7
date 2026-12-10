@@ -2,6 +2,7 @@
 
 #include <Qt>
 #if QT_VERSION >= QT_VERSION_CHECK(6, 2, 0)
+# include <QAudioOutput>
 # include <QAudio>
 #endif
 #include <QDebug>

@@ -4,6 +4,8 @@
 #include <QDir>
 #if QT_VERSION >= QT_VERSION_CHECK(6, 2, 0)
 # include <QMediaFormat>
+#else
+# include <QMediaPlayer>
 #endif
 #include <QOperatingSystemVersion>
 #include <QScreen>
@@ -258,6 +260,19 @@ gatherQtInfo(QStringList &info) {
 
   info << Q("") << Q("## Supported file formats") << Q("") << disclaimer << Q("");
   info += lines;
+#else
+  auto mimeTypes = QMediaPlayer::supportedMimeTypes();
+  mimeTypes.removeDuplicates();
+  mimeTypes.sort();
+
+  info << Q("") << Q("## Supported media MIME types") << Q("")
+       << Q("Reported by the Qt5 media backend for GUI playback; this does not affect mkvmerge. Qt5 does not provide separate decoder and container lists here.") << Q("");
+
+  if (mimeTypes.isEmpty())
+    info << Q("* No MIME types reported by the backend.");
+  else
+    for (auto const &mimeType : mimeTypes)
+      info << Q("* %1").arg(mimeType);
 #endif
 }
 
