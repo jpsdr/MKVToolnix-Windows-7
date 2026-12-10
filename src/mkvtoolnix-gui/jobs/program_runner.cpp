@@ -243,7 +243,20 @@ ProgramRunner::deleteSourceFiles(VariableMap const &variables) {
   if (!isJobType(variables, Q("multiplexer")))
     return;
 
+  QStringList toRemove;
+  auto vobsubRE = QRegularExpression{Q("\\.(idx|sub)$"), QRegularExpression::CaseInsensitiveOption};
+
   for (auto const &sourceFileName : variables[Q("SOURCE_FILE_NAMES")]) {
+    toRemove << sourceFileName;
+
+    if (sourceFileName.contains(vobsubRE)) {
+      auto other = sourceFileName.right(3).toLower() == Q("idx") ? Q("sub") : Q("idx");
+      toRemove << sourceFileName.left(sourceFileName.length() - 3) + other;
+    }
+  }
+
+  toRemove.removeDuplicates();
+  for (auto const &sourceFileName : toRemove) {
     auto succeeded = QFile::remove(sourceFileName);
     qDebug() << Q("deleteSourceFiles: file removal %1 (%2)").arg(succeeded ? "succeeded" : "failed").arg(sourceFileName);
   }
