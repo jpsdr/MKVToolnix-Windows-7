@@ -1,9 +1,9 @@
 #include "common/common_pch.h"
 
 #include <Qt>
+#include <QAudio>
 #if QT_VERSION >= QT_VERSION_CHECK(6, 2, 0)
 # include <QAudioOutput>
-# include <QAudio>
 #endif
 #include <QDebug>
 #include <QMediaPlayer>
@@ -83,16 +83,16 @@ MediaPlayer::playFile(QString const &fileName,
 
   p.lastPlayedFile = fileName;
 
-#if QT_VERSION >= QT_VERSION_CHECK(6, 2, 0)
   // volume is a 0-100 percentage. Qt recommends scaling volume controls
   // logarithmically; convert to the 0.0-1.0 linear value setVolume() expects.
   auto const linearVolume = QAudio::convertVolume(volume / 100.0,
                                                   QAudio::LogarithmicVolumeScale,
                                                   QAudio::LinearVolumeScale);
+#if QT_VERSION >= QT_VERSION_CHECK(6, 2, 0)
   p.audioOutput->setVolume(linearVolume);
   p.player->setSource(QUrl::fromLocalFile(fileName));
 #else
-  p.player->setVolume(volume);
+  p.player->setVolume(qRound(linearVolume * 100));
   p.player->setMedia(QUrl::fromLocalFile(fileName));
 #endif
   p.player->play();
