@@ -601,8 +601,10 @@ bool
 App::isWindows11OrLater() {
   static std::optional<bool> s_isWindows11OrLater;
 
-  if (!s_isWindows11OrLater)
-    s_isWindows11OrLater = false;
+  if (!s_isWindows11OrLater) {
+    auto const version = QOperatingSystemVersion::current();
+    s_isWindows11OrLater = version >= QOperatingSystemVersion{QOperatingSystemVersion::Windows, 10, 0, 22000};
+  }
 
   return *s_isWindows11OrLater;
 }
