@@ -3,7 +3,8 @@
 #include <Qt>
 #if QT_VERSION >= QT_VERSION_CHECK(6, 2, 0)
 # include <QAudio>
-#endif#include <QDebug>
+#endif
+#include <QDebug>
 #include <QMediaPlayer>
 
 #include "mkvtoolnix-gui/util/media_player.h"
@@ -87,7 +88,8 @@ MediaPlayer::playFile(QString const &fileName,
   auto const linearVolume = QAudio::convertVolume(volume / 100.0,
                                                   QAudio::LogarithmicVolumeScale,
                                                   QAudio::LinearVolumeScale);
-  p.audioOutput->setVolume(linearVolume);  p.player->setSource(QUrl::fromLocalFile(fileName));
+  p.audioOutput->setVolume(linearVolume);
+  p.player->setSource(QUrl::fromLocalFile(fileName));
 #else
   p.player->setVolume(volume);
   p.player->setMedia(QUrl::fromLocalFile(fileName));
