@@ -1,13 +1,14 @@
 # translation of mkvtoolnix.pot to Japanese
 # Copyright (C) 2009-2016 Hiroki Taniura <boiled.sugar@gmail.com>
 # Copyright (C) 2010 Katsuhiko Nishimra <kat841@hotmail.com>
+# Copyright (C) 2026 coolvitto <mnccrew@hotmail.com>
 # This file is distributed under the same license as the mkvtoolnix package.
 msgid ""
 msgstr ""
 "Project-Id-Version: ja\n"
 "Report-Msgid-Bugs-To: Moritz Bunkus <mo@bunkus.online>\n"
 "POT-Creation-Date: 2026-11-22 12:24+0100\n"
-"PO-Revision-Date: 2026-09-26 16:41+0900\n"
+"PO-Revision-Date: 2026-12-14 14:17+0900\n"
 "Last-Translator: coolvitto\n"
 "Language-Team: Japanese (http://app.transifex.com/moritz-bunkus/mkvtoolnix/language/ja/)\n"
 "Language: ja\n"
@@ -16,8 +17,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.9\n"
-"X-Language: ja_JP\n"
-"X-Source-Language: C\n"
 
 #: src/common/audio_emphasis.cpp:49
 #, no-c-format
@@ -71,12 +70,12 @@ msgstr "CCIT-J.17"
 #: src/common/audio_emphasis.cpp:53
 #, no-c-format
 msgid "FM radio in Europe"
-msgstr "FM radio in Europe"
+msgstr "欧州の FM ラジオ"
 
 #: src/common/audio_emphasis.cpp:54
 #, no-c-format
 msgid "FM radio in the USA"
-msgstr "FM radio in the USA"
+msgstr "米国の FM ラジオ"
 
 #: src/common/audio_emphasis.cpp:59
 #, no-c-format
@@ -245,7 +244,7 @@ msgstr "スワップするバイト数は {0} で割ることができません�
 #: src/mkvtoolnix-gui/util/settings.cpp:636
 #, no-c-format
 msgid "Chapter <NUM:2>"
-msgstr "チャプタ <NUM :2>"
+msgstr "チャプタ <NUM:2>"
 
 #: src/common/chapters/chapters.cpp:172
 #, no-c-format, c++-format
@@ -577,7 +576,7 @@ msgstr "HDMV TextST"
 #: src/common/file_types.cpp:41
 #, no-c-format
 msgid "HEVC/H.265 elementary streams"
-msgstr "AVC/H.265 エレメンタリーストリーム"
+msgstr "HEVC/H.265 エレメンタリーストリーム"
 
 #: src/common/file_types.cpp:42
 #: src/common/file_types.cpp:90
@@ -810,7 +809,7 @@ msgstr "MPEG-1/2 オーディオレイヤー II/III"
 #: src/common/file_types.cpp:94
 #, no-c-format
 msgid "MPEG-1/2 video elementary stream"
-msgstr "PEG-1/2 ビデオ エレメンタリーストリーム"
+msgstr "MPEG-1/2 ビデオ エレメンタリーストリーム"
 
 #: src/common/file_types.cpp:95
 #, no-c-format
@@ -935,12 +934,12 @@ msgstr "メタシーク要素を全く記録しません。"
 #: src/common/hacks.cpp:36
 #, no-c-format
 msgid "Force Xiph style lacing."
-msgstr "Xiph 方式でブロックを 1つにまとめます。"
+msgstr "Xiph 方式のレーシングを強制します。"
 
 #: src/common/hacks.cpp:37
 #, no-c-format
 msgid "Force EBML style lacing."
-msgstr "EBML 方式でブロックを 1つにまとめます。"
+msgstr "EBML 方式のレーシングを強制します。"
 
 #: src/common/hacks.cpp:38
 #, no-c-format
@@ -1030,7 +1029,7 @@ msgstr "AVI ファイル中のオーディオトラックの冒頭にある不�
 #: src/common/hacks.cpp:56
 #, no-c-format
 msgid "mkvmerge normally calculates the delay implied by its presence and offsets all of the track's timestamps by it."
-msgstr "mkvmerge は通常、このような不要なデータの存在が示すディレイを計算し、トラックのタイムコードをその分だけずらします。"
+msgstr "mkvmerge は通常、このような不要なデータの存在が示すディレイを計算し、トラックのタイムスタンプをその分だけずらします。"
 
 #: src/common/hacks.cpp:57
 #, no-c-format
@@ -1046,7 +1045,7 @@ msgstr "Blu-ray ディスクはしばしば、ムービーの最後に非常に�
 #: src/common/hacks.cpp:59
 #, no-c-format
 msgid "mkvmerge normally removes that last entry if it's timestamp is within five seconds of the total duration."
-msgstr "mkvmerger は通常、タイムコードが全体の持続時間から 5秒以内の場合は最後のエントリを削除します。"
+msgstr "mkvmerge は通常、タイムスタンプが全体の持続時間から 5秒以内の場合は最後のエントリを削除します。"
 
 #: src/common/hacks.cpp:60
 #, no-c-format
@@ -1071,7 +1070,7 @@ msgstr "このオプションは、mkvmerge にそれらの I スライスをす
 #: src/common/hacks.cpp:64
 #, no-c-format
 msgid "Enable appending and splitting FLAC tracks."
-msgstr "FLAC トラックの追加および分割を有効にします。"
+msgstr "FLAC トラックの追記および分割を有効にします。"
 
 #: src/common/hacks.cpp:65
 #, no-c-format
@@ -1116,12 +1115,12 @@ msgstr "mkvmerge の旧バージョンと同様に、BSID が 9 または 10 の
 #: src/common/hacks.cpp:73
 #, no-c-format
 msgid "Video frames without a container timestamp (e.g. from elementary stream files) are normally timed by counting fields or frames from the last known timestamp, each timestamp worked out exactly and rounded to the nearest nanosecond."
-msgstr ""
+msgstr "コンテナのタイムスタンプを持たないビデオフレーム (エレメンタリーストリームファイル由来のものなど) は、通常、最後に確認されたタイムスタンプを起点としてフィールドやフレームをカウントすることでタイミングが決定されます。各タイムスタンプは正確に算出された上で、最も近いナノ秒単位に丸められます。"
 
 #: src/common/hacks.cpp:74
 #, no-c-format
 msgid "If this hack is enabled, mkvmerge adds up frame durations cut to whole nanoseconds as earlier versions did, which makes the timestamps fall slowly behind the stream's own clock."
-msgstr ""
+msgstr "このハックを有効にすると、mkvmergeは (以前のバージョンと同様に) フレームの継続時間をナノ秒単位に切り捨てて加算していくようになります。その結果、タイムスタンプがストリーム本来のクロックから徐々に遅れていくことになります。"
 
 #: src/common/hacks.cpp:75
 #, no-c-format
@@ -1365,22 +1364,22 @@ msgstr "タイトル"
 #: src/common/kax_element_names.cpp:102
 #, no-c-format
 msgid "Chapter translate"
-msgstr "チャプター変換"
+msgstr "チャプタ変換"
 
 #: src/common/kax_element_names.cpp:103
 #, no-c-format
 msgid "Chapter translate edition UID"
-msgstr "チャプター変換 エディション UID"
+msgstr "チャプタ変換 エディション UID"
 
 #: src/common/kax_element_names.cpp:104
 #, no-c-format
 msgid "Chapter translate codec"
-msgstr "チャプター変換 コーデック"
+msgstr "チャプタ変換 コーデック"
 
 #: src/common/kax_element_names.cpp:105
 #, no-c-format
 msgid "Chapter translate ID"
-msgstr "チャプター変換 ID"
+msgstr "チャプタ変換 ID"
 
 #: src/common/kax_element_names.cpp:107
 #, no-c-format
@@ -1520,7 +1519,7 @@ msgstr "垂直方向クロマ配置"
 #: src/common/kax_element_names.cpp:136
 #, no-c-format
 msgid "Color range"
-msgstr "色空間"
+msgstr "色範囲"
 
 #: src/common/kax_element_names.cpp:137
 #, no-c-format
@@ -1646,7 +1645,7 @@ msgstr "ビデオステレオモード"
 #: src/common/kax_element_names.cpp:163
 #, no-c-format
 msgid "Aspect ratio type"
-msgstr "スペクト比の種類"
+msgstr "アスペクト比の種類"
 
 #: src/common/kax_element_names.cpp:164
 #, no-c-format
@@ -1684,7 +1683,7 @@ msgstr "コンテンツエンコーディング"
 #: src/mkvtoolnix-gui/forms/merge/select_playlist_dialog.h:328
 #, no-c-format
 msgid "Order"
-msgstr "順序付き"
+msgstr "順序"
 
 #: src/common/kax_element_names.cpp:172
 #, no-c-format
@@ -1958,7 +1957,7 @@ msgstr "「オリジナル言語」フラグ"
 #: src/common/property_element.cpp:135
 #, no-c-format
 msgid "\"Commentary\" flag"
-msgstr "「解説」フラグ"
+msgstr "「コメント」フラグ"
 
 #: src/common/kax_element_names.cpp:225
 #, no-c-format
@@ -2168,7 +2167,7 @@ msgstr "ラシング番号"
 #: src/common/kax_element_names.cpp:268
 #, no-c-format
 msgid "Frame number"
-msgstr "フレーム数"
+msgstr "フレーム番号"
 
 #: src/common/kax_element_names.cpp:269
 #: src/mkvtoolnix-gui/merge/track_model.cpp:86
@@ -2470,7 +2469,7 @@ msgstr "デフォルトの言語 (無効な ID を持つ不正要素)"
 #: src/common/kax_file.cpp:50
 #, no-c-format, c++-format
 msgid "The first cluster timestamp after the resync is {0}.\n"
-msgstr "再同期後最初のクラスタのタイムコードは{0}です。\n"
+msgstr "再同期後最初のクラスタのタイムスタンプは{0}です。\n"
 
 #: src/common/kax_file.cpp:57
 #: src/common/kax_file.cpp:63
@@ -2511,7 +2510,7 @@ msgstr "{0} : {1} の位置で Matroska ファイル構造にエラーが発生�
 #: src/common/kax_file.cpp:224
 #, no-c-format, c++-format
 msgid "The last timestamp processed before the error was encountered was {0}.\n"
-msgstr "エラーに遭遇する前に処理された最後のタイムコードは {0} でした。\n"
+msgstr "エラーに遭遇する前に処理された最後のタイムスタンプは {0} でした。\n"
 
 #: src/common/kax_file.cpp:281
 #, no-c-format, c++-format
@@ -2531,7 +2530,7 @@ msgstr "(未知のエレメント : {0}; ID : 0x{1} サイズ :  {2})"
 #: src/common/kax_info.cpp:256
 #, no-c-format, c++-format
 msgid "(Known element, but invalid at this position: {0}; ID: 0x{1} size: {2})"
-msgstr "(既知の要素ですが、この位置では無効です : {0}; ID: 0x{1} サイ ズ : {2})"
+msgstr "(既知の要素ですが、この位置では無効です : {0}; ID: 0x{1} サイズ : {2})"
 
 #: src/common/kax_info.cpp:269
 #, no-c-format, c++-format
@@ -2659,7 +2658,7 @@ msgstr "ピクセル幅 : {0}"
 #: src/common/kax_info.cpp:611
 #, no-c-format, c++-format
 msgid "pixel height: {0}"
-msgstr "切り捨てピクセル : {0}"
+msgstr "ピクセル高さ : {0}"
 
 #: src/common/kax_info.cpp:612
 #, no-c-format, c++-format
@@ -2679,12 +2678,12 @@ msgstr "切り捨てピクセル(左) : {0}"
 #: src/common/kax_info.cpp:615
 #, no-c-format, c++-format
 msgid "pixel crop top: {0}"
-msgstr "切り捨てピクセル : {0}"
+msgstr "切り捨てピクセル(上) : {0}"
 
 #: src/common/kax_info.cpp:616
 #, no-c-format, c++-format
 msgid "pixel crop right: {0}"
-msgstr "切り捨てピクセル : {0}"
+msgstr "切り捨てピクセル(右) : {0}"
 
 #: src/common/kax_info.cpp:617
 #, no-c-format, c++-format
@@ -3000,7 +2999,7 @@ msgstr "{0} フレーム, トラック {1}, タイムスタンプ {2}, サイズ
 #: src/common/kax_info.cpp:1227
 #, no-c-format, c++-format
 msgid "Statistics for track number {0}: number of blocks: {1}; size in bytes: {2}; duration in seconds: {3}; approximate bitrate in bits/second: {4}\n"
-msgstr "トラック番号 {0} の統計情報: ブロックの数: {1}；サイズ(バイト): {2}; 持続時間(秒): {3}; おおよそのビットレート(ビット/秒): {4}\n"
+msgstr "トラック番号 {0} の統計情報: ブロックの数: {1};サイズ(バイト): {2}; 持続時間(秒): {3}; おおよそのビットレート(ビット/秒): {4}\n"
 
 #: src/common/kax_info.cpp:1257
 #, no-c-format
@@ -3204,7 +3203,7 @@ msgstr "トラックを識別するための固有の ID です。他のファ�
 #: src/mkvtoolnix-gui/merge/input.cpp:577
 #, no-c-format
 msgid "Can be set if the track contains commentary."
-msgstr "トラックに解説が含まれている場合に設定できます。"
+msgstr "トラックにコメントが含まれている場合に設定できます。"
 
 #: src/common/property_element.cpp:136
 #, no-c-format
@@ -3418,7 +3417,7 @@ msgstr "フィールド順序 (0, 1, 2, 6, 9 または 14、ドキュメント�
 #: src/common/property_element.cpp:166
 #, no-c-format
 msgid "Stereo-3D video mode (0 - 14, see documentation)."
-msgstr "ステレオ 3D ビデオモードです (0～11、ドキュメントを参照してください)。"
+msgstr "ステレオ 3D ビデオモードです (0~14、ドキュメントを参照してください)。"
 
 #: src/common/property_element.cpp:171
 #, no-c-format
@@ -3658,7 +3657,7 @@ msgstr "ビデオ : 投影タイプ"
 #: src/common/property_element.cpp:201
 #, no-c-format
 msgid "Describes the projection used for this video track (0 – 3)."
-msgstr "このビデオトラックで使用される投影方法 (0～3) を説明。"
+msgstr "このビデオトラックで使用される投影方法 (0~3) を説明。"
 
 #: src/common/property_element.cpp:202
 #, no-c-format
@@ -3678,7 +3677,7 @@ msgstr "ビデオ : 投影の Yaw 回転"
 #: src/common/property_element.cpp:203
 #, no-c-format
 msgid "Specifies a yaw rotation to the projection."
-msgstr "投影に対す るYaw 回転を指定。"
+msgstr "投影に対する Yaw 回転を指定。"
 
 #: src/common/property_element.cpp:204
 #, no-c-format
@@ -3798,7 +3797,7 @@ msgstr "'--split {0}'(現在の部分 : {1})で'--split'としては無効な開
 #: src/common/split_arg_parsing.cpp:79
 #, no-c-format, c++-format
 msgid "Invalid start time for '--split' in '--split {0}' (current part: {1}). The start time must be bigger than or equal to the previous part's end time.\n"
-msgstr "'--split {0}'(現在の部分 : {1})で'--split'としては無効な終了点の時間が見つかりました。開始点の時間は前の部分の終了点の時間以上でなければなりません。。\n"
+msgstr "'--split {0}'(現在の部分 : {1})で'--split'としては無効な開始点の時間が見つかりました。開始点の時間は前の部分の終了点の時間以上でなければなりません。\n"
 
 #: src/common/stereo_mode.cpp:50
 #, no-c-format
@@ -3853,7 +3852,7 @@ msgstr "垂直インターリーブ方式(レフトファースト)"
 #: src/common/stereo_mode.cpp:60
 #, no-c-format
 msgid "anaglyph (cyan/red)"
-msgstr "アナグリフ方式(シアン／赤)"
+msgstr "アナグリフ方式(シアン/赤)"
 
 #: src/common/stereo_mode.cpp:61
 #, no-c-format
@@ -3863,7 +3862,7 @@ msgstr "サイドバイサイド方式(ライトファースト)"
 #: src/common/stereo_mode.cpp:62
 #, no-c-format
 msgid "anaglyph (green/magenta)"
-msgstr "アナグリフ方式(緑／マゼンタ)"
+msgstr "アナグリフ方式(緑/マゼンタ)"
 
 #: src/common/stereo_mode.cpp:63
 #, no-c-format
@@ -4062,7 +4061,7 @@ msgstr "許容される最大の値 : {0}、実際の値 : {1}"
 #: src/common/xml/ebml_converter.cpp:209
 #, no-c-format, c++-format
 msgid "Expected a time in the following format: HH:MM:SS.nnn (HH = hour, MM = minute, SS = second, nnn = millisecond up to nanosecond. You may use up to nine digits for 'n' which would mean nanosecond precision). You may omit the hour as well. Found '{0}' instead. Additional error message: {1}"
-msgstr "時間は次のフォーマットで指定されなければなりません : HH:MM:SS.nnn(HH＝時間、MM＝分、SS＝秒、nnn＝ミリ秒からナノ秒です。'n'はナノ秒単位の精度を意味する 9桁まで使用することができます)。同様に時間を省略することもできます。代わりに'{0}'が見つかりました。追加エラーメッセージ : {1}"
+msgstr "時間は次のフォーマットで指定されなければなりません : HH:MM:SS.nnn(HH=時間、MM=分、SS=秒、nnn=ミリ秒からナノ秒です。'n'はナノ秒単位の精度を意味する 9桁まで使用することができます)。同様に時間を省略することもできます。代わりに'{0}'が見つかりました。追加エラーメッセージ : {1}"
 
 #: src/common/xml/ebml_converter.cpp:230
 #, no-c-format, c++-format
@@ -4132,7 +4131,7 @@ msgstr "XML セグメント情報ファイル'{0}'はエラーを含んでいま
 #: src/common/xml/ebml_tags_converter.cpp:101
 #, no-c-format
 msgid "<Tag> is missing the <Simple> child."
-msgstr "<Tag> に <Simple 子要素がありません。"
+msgstr "<Tag> に <Simple> 子要素がありません。"
 
 #: src/common/xml/ebml_tags_converter.cpp:108
 #, no-c-format
@@ -4157,12 +4156,12 @@ msgstr "XML タグファイル'{0}'を読み込むことができませんでし
 #: src/common/xml/ebml_tags_converter.cpp:162
 #, no-c-format, c++-format
 msgid "The XML tag file '{0}' contains an error at position {2}: {1}\n"
-msgstr "XML タグァイル'{0}'は位置 {2} でエラーを含んでいます : {1}\n"
+msgstr "XML タグファイル'{0}'は位置 {2} でエラーを含んでいます : {1}\n"
 
 #: src/common/xml/ebml_tags_converter.cpp:165
 #, no-c-format, c++-format
 msgid "The XML tag file '{0}' contains an error: {1}\n"
-msgstr "XML タグァイル'{0}'はエラーを含んでいます : {1}\n"
+msgstr "XML タグファイル'{0}'はエラーを含んでいます : {1}\n"
 
 #: src/common/xml/xml.h:51
 #, no-c-format, c++-format
@@ -4197,7 +4196,7 @@ msgstr "ID {0} の添付ファイルが見つかりませんでした。\n"
 #: src/extract/attachments.cpp:111
 #, no-c-format, c++-format
 msgid "Attachment {0}: neither was a file name to write to given on the command line, nor is one stored in the source file.\n"
-msgstr ""
+msgstr "添付ファイル {0}: コマンドラインで書き込み先のファイル名が指定されておらず、ソースファイル内にもファイル名が記録されていません。\n"
 
 #: src/extract/attachments.cpp:113
 #, no-c-format, c++-format
@@ -4251,37 +4250,37 @@ msgstr "モード"
 #: src/extract/extract_cli_parser.cpp:52
 #, no-c-format
 msgid "tracks [options] [TID1:out1 [TID2:out2 ...]]"
-msgstr "トラック [オプション] [TID1:出力ファイル1 [TID2:出力ファイル2 ...]]"
+msgstr "tracks [オプション] [TID1:出力ファイル1 [TID2:出力ファイル2 ...]]"
 
 #: src/extract/extract_cli_parser.cpp:53
 #, no-c-format
 msgid "tags [options] out.xml"
-msgstr "タグ [オプション] 出力.xml"
+msgstr "tags [オプション] 出力.xml"
 
 #: src/extract/extract_cli_parser.cpp:54
 #, no-c-format
 msgid "attachments [options] [AID1:out1 [AID2:out2 ...]]"
-msgstr "添付ファイル [オプション] [AID1:出力ファイル1 [AID2:出力ファイル2 ...]]"
+msgstr "attachments [オプション] [AID1:出力ファイル1 [AID2:出力ファイル2 ...]]"
 
 #: src/extract/extract_cli_parser.cpp:55
 #, no-c-format
 msgid "chapters [options] out.xml"
-msgstr "チャプタ [オプション] 出力.xml"
+msgstr "chapters [オプション] 出力.xml"
 
 #: src/extract/extract_cli_parser.cpp:56
 #, no-c-format
 msgid "cuesheet [options] out.cue"
-msgstr "キューシート [オプション] 出力.cue"
+msgstr "cuesheet [オプション] 出力.cue"
 
 #: src/extract/extract_cli_parser.cpp:57
 #, no-c-format
 msgid "timestamps_v2 [TID1:out1 [TID2:out2 ...]]"
-msgstr "タイムスタンプ_v2 [TID1:出力ファイル1 [TID2:出力ファイル2 ...]]"
+msgstr "timestamps_v2 [TID1:出力ファイル1 [TID2:出力ファイル2 ...]]"
 
 #: src/extract/extract_cli_parser.cpp:58
 #, no-c-format
 msgid "cues [options] [TID1:out1 [TID2:out2 ...]]"
-msgstr "キュー [オプション] [TID1:出力ファイル1 [TID2:出力ファイル2 ...]]"
+msgstr "cues [オプション] [TID1:出力ファイル1 [TID2:出力ファイル2 ...]]"
 
 #: src/extract/extract_cli_parser.cpp:60
 #: src/propedit/propedit_cli_parser.cpp:270
@@ -4441,7 +4440,7 @@ msgstr "チャプタ情報を OGM tools で使用されるシンプルフォー�
 #: src/extract/extract_cli_parser.cpp:110
 #, no-c-format
 msgid "Uses the chapter names of the specified language for extraction instead of the first chapter name found."
-msgstr "最初に見つかったチャプタ名ではなく、指定した言語のチャプタ名を展開します。"
+msgstr "最初に見つかったチャプタ名ではなく、指定した言語のチャプタ名を使用します。"
 
 #: src/extract/extract_cli_parser.cpp:114
 #, no-c-format
@@ -4466,12 +4465,12 @@ msgstr "mkvextract \"audiofile.mka\" cuesheet audiofile.cue"
 #: src/extract/extract_cli_parser.cpp:125
 #, no-c-format
 msgid "Timestamp extraction"
-msgstr "タイムコードの抽出"
+msgstr "タイムスタンプの抽出"
 
 #: src/extract/extract_cli_parser.cpp:127
 #, no-c-format
 msgid "The sixth mode finds the timestamps of all blocks for a track and outputs a timestamp v2 file with these timestamps."
-msgstr "6番目のモードではトラックの全てのブロックのタイムコードを検出し、timestamp v2ファイルにこれらのタイムコードを出力します。"
+msgstr "6番目のモードではトラックの全てのブロックのタイムスタンプを検出し、timestamp v2ファイルにこれらのタイムスタンプを出力します。"
 
 #: src/extract/extract_cli_parser.cpp:131
 #, no-c-format
@@ -4568,12 +4567,12 @@ msgstr "出力ファイルの名前のひとつがソースファイル ({0}) �
 #: src/propedit/propedit.cpp:151
 #, no-c-format
 msgid "This file could not be opened or parsed.\n"
-msgstr "このファイルを開く、または解析することができませんでした。。\n"
+msgstr "このファイルを開く、または解析することができませんでした。\n"
 
 #: src/extract/mkvextract.cpp:91
 #, no-c-format, c++-format
 msgid "mkvextract.cpp/show_element(): level > 9: {0}"
-msgstr "mkvextract.cpp/show_element(): (レベル) > 9: {0}"
+msgstr "mkvextract.cpp/show_element(): level > 9: {0}"
 
 #: src/extract/mkvextract.cpp:163
 #: src/propedit/options.cpp:31
@@ -4604,7 +4603,7 @@ msgstr "コーデック ID '{1}'のトラック {0} をファイル'{2}'に抽�
 #: src/extract/tracks.cpp:186
 #, no-c-format, c++-format
 msgid "Could not open the timestamp file '{0}' for writing ({1}).\n"
-msgstr "タイムコードファイル'{0}'を開いて書き込むことができませんでした({1})。\n"
+msgstr "タイムスタンプファイル'{0}'を開いて書き込むことができませんでした({1})。\n"
 
 #: src/extract/tracks.cpp:386
 #, no-c-format, c++-format
@@ -4614,7 +4613,7 @@ msgstr "トラック {0} の CUE シートは'{1}'に書き込まれました。
 #: src/extract/tracks.cpp:420
 #, no-c-format, c++-format
 msgid "No track with the ID {0} was found in the source file.\n"
-msgstr "ソースファイル中 にID {0} のトラックが見つかりませんでした。\n"
+msgstr "ソースファイル中に ID {0} のトラックが見つかりませんでした。\n"
 
 #: src/extract/tracks.cpp:456
 #, no-c-format
@@ -4662,7 +4661,7 @@ msgstr "コーデック ID '{1}'のトラック {0} は AAC としては無効�
 #: src/extract/xtr_aac.cpp:55
 #, no-c-format, c++-format
 msgid "Track {0}: extraction of AAC audio with a channel count of 7 or more than 8 in its 'audio-specific config' element is not supported.\n"
-msgstr "トラック {0}：'audio-specific config' 要素でチャンネル数が 7または 8以上の AAC オーディオの抽出はサポートされていません。\n"
+msgstr "トラック {0}:'audio-specific config' 要素でチャンネル数が 7または 8以上の AAC オーディオの抽出はサポートされていません。\n"
 
 #: src/extract/xtr_aac.cpp:89
 #: src/extract/xtr_aac.cpp:101
@@ -4740,12 +4739,12 @@ msgstr "内部バグ : tracks.cpp SSA #1. {0}"
 #: src/extract/xtr_textsubs.cpp:178
 #, no-c-format, c++-format
 msgid "Subtitle track {0} is missing some duration elements. Please check the resulting SSA/ASS file for entries that have the same start and end time.\n"
-msgstr "字幕トラック {0} に失われている持続時間要素があります。同じ開始時間と終了時間がないか出力される SSA/ASS ファイルのエントリをチェックしてください。\n"
+msgstr "字幕トラック {0} に失われている持続時間要素があります。出力される SSA/ASS ファイルに、開始時間と終了時間が同じエントリがないか確認してください。\n"
 
 #: src/extract/xtr_textsubs.cpp:201
 #, no-c-format, c++-format
 msgid "Invalid format for a SSA line ('{0}') at timestamp {1}: The first field is not an integer. This entry will be skipped.\n"
-msgstr "タイムコード {1} の SSA 行('{0}')が無効なフォーマットです : 最初のフィールドが整数ではありません。このエントリはスキップされます。\n"
+msgstr "タイムスタンプ {1} の SSA 行('{0}')が無効なフォーマットです : 最初のフィールドが整数ではありません。このエントリはスキップされます。\n"
 
 #: src/extract/xtr_textsubs.cpp:295
 #, no-c-format, c++-format
@@ -4766,7 +4765,7 @@ msgstr "トラック {0} の USF コーデックプライベートデータの�
 #: src/extract/xtr_textsubs.cpp:367
 #, no-c-format, c++-format
 msgid "Track {0}: An USF subtitle entry starting at timestamp {1} is not well-formed XML and will be skipped.\n"
-msgstr "トラック {0} : タイムコード {1} で始まる USF 字幕エントリは、正しい形式の XML ではないのでスキップされます。\n"
+msgstr "トラック {0} : タイムスタンプ {1} で始まる USF 字幕エントリは、正しい形式の XML ではないのでスキップされます。\n"
 
 #: src/extract/xtr_tta.cpp:45
 #, no-c-format, c++-format
@@ -4903,7 +4902,7 @@ msgstr "ファイル名が指定されていません。\n"
 #: src/input/r_aac.cpp:69
 #, no-c-format, c++-format
 msgid "The AAC file '{0}' contains invalid header data: the sampling frequency or the number of channels is 0.\n"
-msgstr "AAC ファイル '{0}' のヘッダーデータが無効です：サンプリング周波数またはチャンネル数が 0 です。\n"
+msgstr "AAC ファイル '{0}' のヘッダーデータが無効です:サンプリング周波数またはチャンネル数が 0 です。\n"
 
 #: src/input/r_avi.cpp:309
 #: src/input/r_avi.cpp:314
@@ -5124,7 +5123,7 @@ msgstr "無効な形式のコーデックID '{0}'です。\n"
 #: src/input/r_matroska.cpp:2167
 #, no-c-format, c++-format
 msgid "'{0}': You're copying an Opus track that was written in experimental mode. The resulting track will be written in final mode, but one detail cannot be recovered from a track written in experimental mode: the end trimming. This means that a decoder might output a few samples more than originally intended. You should re-multiplex from the original Opus file if possible.\n"
-msgstr "'{0}': 実験モードで書き込まれた Opus トラックをコピーしています。結果のトラックは最終モードで書き込まれますが、実験モードのトラックからは 1 つの情報が復元できません: 終端トリミングです。これにより、デコーダは元の意図よりも数サンプル多く出力する可能性があります。可能であれば、元の Opus ファイルから再マルチプレックスしてください。\n"
+msgstr "'{0}': 実験モードで書き込まれた Opus トラックをコピーしています。結果のトラックは最終モードで書き込まれますが、実験モードのトラックからは 1 つの情報が復元できません: 終端トリミングです。これにより、デコーダは元の意図よりも数サンプル多く出力する可能性があります。可能であれば、元の Opus ファイルから多重化し直してください。\n"
 
 #: src/input/r_matroska.cpp:2401
 #, no-c-format
@@ -5135,12 +5134,12 @@ msgstr "このトラックはサポートされているトラックタイプで
 #: src/input/r_matroska.cpp:2730
 #, no-c-format, c++-format
 msgid "A block was found at timestamp {0} for track number {1}. However, no headers were found for that track number. The block will be skipped.\n"
-msgstr "トラック番号 {1} のタイムスタンプ {0} でブロックが見つかりましが、そのトラック番号のヘッダが見つかりませんでした。このブロックはスキップされます。\n"
+msgstr "トラック番号 {1} のタイムスタンプ {0} でブロックが見つかりましたが、そのトラック番号のヘッダが見つかりませんでした。このブロックはスキップされます。\n"
 
 #: src/input/r_matroska.cpp:3084
 #, no-c-format, c++-format
 msgid "unknown, format tag 0x{0:04x}"
-msgstr "不明,、フォーマットタグ 0x{0:04x}"
+msgstr "不明、フォーマットタグ 0x{0:04x}"
 
 #: src/input/r_mp3.cpp:62
 #, no-c-format, c++-format
@@ -5155,7 +5154,7 @@ msgstr "暗号化された VOB の読み込みはサポートされていませ�
 #: src/input/r_mpeg_ps.cpp:1083
 #, no-c-format
 msgid "Error parsing a MPEG PS packet during the header reading phase. This stream seems to be badly damaged.\n"
-msgstr "MPEG PS パケット解析ののヘッダ読み込みフェイズでエラーが発生しました。このストリームはひどく壊れているようです。\n"
+msgstr "MPEG PS パケット解析のヘッダ読み込みフェイズでエラーが発生しました。このストリームはひどく壊れているようです。\n"
 
 #: src/input/r_mpeg_ps.cpp:1233
 #, no-c-format, c++-format
@@ -5195,7 +5194,7 @@ msgstr "未知のオーディオストリームタイプ 0x{0:04x}です。ス�
 #: src/input/r_ogm.cpp:560
 #, no-c-format
 msgid "The timestamps for this stream have been reset in the middle of the file. This is not supported. The current packet will be discarded.\n"
-msgstr "このストリームのタイムコードはファイルの中間でリセットされています。これはサポート外です。現在のパケットは破棄されます。\n"
+msgstr "このストリームのタイムスタンプはファイルの中間でリセットされています。これはサポート外です。現在のパケットは破棄されます。\n"
 
 #: src/input/r_ogm.cpp:843
 #, no-c-format
@@ -5225,9 +5224,7 @@ msgstr "カラオケ・テキスト判別ヘッダを解析できませんでし
 #: src/input/r_ogm_flac.cpp:48
 #, no-c-format, c++-format
 msgid "flac_header_extraction: bytes ({0}) < op.bytes ({1}). Could not read the FLAC headers.\n"
-msgstr ""
-"flac_header_extraction: bytes ({0}) が op.bytes ({1}) より小さいため、FLAC\n"
-"ヘッダを読み込めません。\n"
+msgstr "flac_header_extraction: bytes ({0}) が op.bytes ({1}) より小さいため、FLAC ヘッダを読み込めません。\n"
 
 #: src/input/r_ogm_flac.cpp:134
 #, no-c-format
@@ -5433,7 +5430,7 @@ msgstr "矛盾した AAC オーディオパケットです(長さ : {0} != {1})\
 #: src/input/r_real.cpp:582
 #, no-c-format, c++-format
 msgid "Video packet assembly failed. Error code: {0} ({1})\n"
-msgstr "ビデオパケットアセンブリが落ちました。エラーコード : {0}({1})\n"
+msgstr "ビデオパケットアセンブリが失敗しました。エラーコード : {0}({1})\n"
 
 #: src/input/r_tta.cpp:52
 #, no-c-format, c++-format
@@ -5443,7 +5440,7 @@ msgstr "tta_reader : c'tor 内で tag_size が負になりました。 {0}\n"
 #: src/input/r_tta.cpp:56
 #, no-c-format
 msgid "The file header is too short.\n"
-msgstr "ファイルヘッダが短かすぎます。\n"
+msgstr "ファイルヘッダが短すぎます。\n"
 
 #: src/input/r_tta.cpp:80
 #, no-c-format
@@ -5463,7 +5460,7 @@ msgstr "言語コード'{0}'は有効な ISO 639-2 言語コードではない�
 #: src/input/r_usf.cpp:214
 #, no-c-format
 msgid "Invalid start or stop timestamp"
-msgstr "無効な開始時間または終了時間のタイムコードです"
+msgstr "無効な開始時間または終了時間のタイムスタンプです"
 
 #: src/input/r_vobsub.cpp:123
 #, no-c-format
@@ -5494,7 +5491,7 @@ msgstr "{0}行目 : この行は字幕エントリのようですがフォーマ
 #: src/input/r_vobsub.cpp:304
 #, no-c-format, c++-format
 msgid "Line {0}: The line seems to be a subtitle entry but the timestamp was negative even after adding the track delay. Negative timestamps are not supported in Matroska. This entry will be skipped.\n"
-msgstr "{0}行目 : この行は字幕エントリのようですがタイムコードがトラックのディレイを考慮しても負の数になります。負の数のタイムコードは Matroska ではサポートされていません。このエントリはスキップされます。\n"
+msgstr "{0}行目 : この行は字幕エントリのようですがタイムスタンプがトラックのディレイを考慮しても負の数になります。負の数のタイムスタンプは Matroska ではサポートされていません。このエントリはスキップされます。\n"
 
 #: src/input/r_vobsub.cpp:314
 #, no-c-format, c++-format
@@ -5504,7 +5501,7 @@ msgstr "{0}行目 : 現在のタイムスタンプ({1})が前のタイムスタ�
 #: src/input/r_vobsub.cpp:510
 #, no-c-format, c++-format
 msgid "Unsupported MPEG mpeg_version: 0x{0:02x} in packet {1} for timestamp {2}, assuming MPEG2. No further warnings will be printed for this track.\n"
-msgstr "サポートされていない MPEG バージョンです : 0x{0:02x}(パケット{1}、タイムコード{2})。MPEG2 と仮定します。このトラックに関してはもう警告は表示されません。\n"
+msgstr "サポートされていない MPEG バージョンです : 0x{0:02x}(パケット{1}、タイムスタンプ{2})。MPEG2 と仮定します。このトラックに関してはもう警告は表示されません。\n"
 
 #: src/input/r_vobsub.cpp:563
 #, no-c-format, c++-format
@@ -5565,12 +5562,12 @@ msgstr "{0} 行目でエラー発生 : サブタイトル番号が見つかる�
 #: src/input/subtitles.cpp:198
 #, no-c-format, c++-format
 msgid "Error in line {0}: expected a SRT timestamp line but found something else. Aborting this file.\n"
-msgstr "{0} 行目でエラー発生 : SRT タイムコードが見つかると予測される行で他の何かが見つかりました。このファイルを中断します。\n"
+msgstr "{0} 行目でエラー発生 : SRT タイムスタンプが見つかると予測される行で他の何かが見つかりました。このファイルを中断します。\n"
 
 #: src/input/subtitles.cpp:230
 #, no-c-format
 msgid "This file contains coordinates in the timestamp lines. Such coordinates are not supported by the Matroska SRT subtitle format. The coordinates will be removed automatically.\n"
-msgstr "このファイルはタイムコードの行に座標を含んでいます。そのような座標は Matroska SRT 字幕フォーマットではサポートされていません。座標は自動的に除去されます。\n"
+msgstr "このファイルはタイムスタンプの行に座標を含んでいます。そのような座標は Matroska SRT 字幕フォーマットではサポートされていません。座標は自動的に除去されます。\n"
 
 #: src/input/subtitles.cpp:259
 #, no-c-format, c++-format
@@ -5580,7 +5577,7 @@ msgstr "{0}行目 : 負の数のタイムスタンプに遭遇しました。こ
 #: src/input/subtitles.cpp:271
 #, no-c-format, c++-format
 msgid "Warning in line {0}: The start timestamp is smaller than that of the previous entry. All entries from this file will be sorted by their start time.\n"
-msgstr "{0} 行目で警告 : 開始時間のタイムコードが前のエントリのタイムコードよりも小さいです。このファイルの全てのエントリは開始時間でソートされます。\n"
+msgstr "{0} 行目で警告 : 開始時間のタイムスタンプが前のエントリのタイムスタンプよりも小さいです。このファイルの全てのエントリは開始時間でソートされます。\n"
 
 #: src/input/subtitles.cpp:416
 #, no-c-format
@@ -5700,7 +5697,7 @@ msgstr "圧縮に失敗しました : {0}\n"
 #: src/merge/generic_packetizer.cpp:1510
 #, no-c-format, c++-format
 msgid "The current packet's timestamp is smaller than that of the previous packet. This usually means that the source file is a Matroska file that has not been created 100% correctly. The timestamps of all packets will be adjusted by {0}ms in order not to lose any data. This may throw audio/video synchronization off, but that can be corrected with mkvmerge's \"--sync\" option. If you already use \"--sync\" and you still get this warning then do NOT worry -- this is normal. If this error happens more than once and you get this message more than once for a particular track then either is the source file badly mastered, or mkvmerge contains a bug. In this case you should open an issue over on {1}.\n"
-msgstr "現在のパケットのタイムスタンプが前のパケットより小さいです。これは通常、ソースファイルが 100％ 正しく作成されていない Matroska ファイルであることを意味します。データを失わないように、すべてのパケットのタイムスタンプが  {0}ms 調整されます。この影響で音声/映像の同期がずれる可能性がありますが、mkvmerge の \"--sync\" オプションで修正可能です。すでに \"--sync\" を使用してこの警告が表示される場合でも心配不要です—これは正常です。このエラーが複数回発生し、特定のトラックでこのメッセージが何度も表示される場合、ソースファイルのマスタリング不良か、または mkvmerge にバグがある可能性があります。この場合は {1} で問題を報告してください。\n"
+msgstr "現在のパケットのタイムスタンプが前のパケットより小さいです。これは通常、ソースファイルが 100% 正しく作成されていない Matroska ファイルであることを意味します。データを失わないように、すべてのパケットのタイムスタンプが {0}ms 調整されます。この影響で音声/映像の同期がずれる可能性がありますが、mkvmerge の \"--sync\" オプションで修正可能です。すでに \"--sync\" を使用してこの警告が表示される場合でも心配不要です—これは正常です。このエラーが複数回発生し、特定のトラックでこのメッセージが何度も表示される場合、ソースファイルのマスタリング不良か、または mkvmerge にバグがある可能性があります。この場合は {1} で問題を報告してください。\n"
 
 #: src/merge/generic_packetizer.cpp:1803
 #, no-c-format, c++-format
@@ -5886,7 +5883,7 @@ msgid ""
 "                           Template for newly generated chapter names\n"
 "                           (default: 'Chapter <NUM:2>').\n"
 msgstr ""
-"  --cue-chapter-name-format <format>\n"
+"  --generate-chapters-name-template <template>\n"
 "                           新しく生成されるチャプタ名のテンプレート\n"
 "                           (デフォルト : 「Chapter <NUM:2>」)。\n"
 
@@ -5924,7 +5921,7 @@ msgid ""
 "                           the tracks will sorted by type (video, audio,\n"
 "                           subtitles, others).\n"
 msgstr ""
-"  --track-order FileID1:TID1,FileID2:TID2,FileID3:TID3,...>\n"
+"  --track-order <FileID1:TID1,FileID2:TID2,FileID3:TID3,...>\n"
 "                           出力ファイル内のトラック順を制御する、\n"
 "                           ファイル ID とトラック ID のカンマ区切りリスト。\n"
 "                           指定しない場合、トラックは種類ごとにソートされます\n"
@@ -5950,7 +5947,7 @@ msgstr "  --clusters-in-meta-seek  クラスタにメタシークデータを書
 #: src/merge/mkvmerge.cpp:136
 #, no-c-format
 msgid "  --timestamp-scale <n>    Force the timestamp scale factor to n.\n"
-msgstr "  --timestamp-scale <n>    タイムコードスケール係数を n に設定します。\n"
+msgstr "  --timestamp-scale <n>    タイムスタンプスケール係数を n に設定します。\n"
 
 #: src/merge/mkvmerge.cpp:137
 #, no-c-format
@@ -6028,7 +6025,7 @@ msgstr ""
 #: src/merge/mkvmerge.cpp:155
 #, no-c-format
 msgid " File splitting, linking, appending and concatenating (more global options):\n"
-msgstr " ファイルの分割とリンク、追加結合と連結(グローバルオプションの続き) :\n"
+msgstr " ファイルの分割とリンク、追記と連結(グローバルオプションの続き) :\n"
 
 #: src/merge/mkvmerge.cpp:156
 #, no-c-format
@@ -6049,7 +6046,7 @@ msgid ""
 "                           etc.\n"
 msgstr ""
 "  --split timestamps:A[,B...]\n"
-"                           A、B 等の各タイムコードの後でファイルを分割します。\n"
+"                           A、B 等の各タイムスタンプの後でファイルを分割します。\n"
 
 #: src/merge/mkvmerge.cpp:162
 #, no-c-format
@@ -6061,8 +6058,8 @@ msgid ""
 msgstr ""
 "  --split parts:start1-end1[,[+]start2-end2,...]\n"
 "                           ファイルを分割するか、'+'の接頭辞が付いている場合は\n"
-"                           前の範囲のファイルに追加結合して、start-end の\n"
-"                           タイムコードの範囲を保持します。\n"
+"                           前の範囲のファイルに追記して、start-end の\n"
+"                           タイムスタンプの範囲を保持します。\n"
 
 #: src/merge/mkvmerge.cpp:166
 #, no-c-format
@@ -6073,7 +6070,7 @@ msgid ""
 msgstr ""
 "  --split parts-frames:start1-end1[,[+]start2-end2,...]\n"
 "                           'parts:'と同じですが、'startN'・'endN'は\n"
-"                           タイムコードではなくフレーム・フィールド番号です。\n"
+"                           タイムスタンプではなくフレーム・フィールド番号です。\n"
 
 #: src/merge/mkvmerge.cpp:169
 #, no-c-format
@@ -6082,7 +6079,7 @@ msgid ""
 "                           Create a new file after each frame/field A, B\n"
 "                           etc.\n"
 msgstr ""
-"  --split timestamps:A[,B...]\n"
+"  --split frames:A[,B...]\n"
 "                           A、B 等の各フレーム・フィールドの後でファイルを\n"
 "                          分割します。\n"
 
@@ -6127,9 +6124,9 @@ msgid ""
 "                           file.\n"
 msgstr ""
 "  --append-to <SFID1:STID1:DFID1:DTID1,SFID2:STID2:DFID2:DTID2,...>\n"
-"                           どのファイルのどのトラックに\n"
-"                           どのファイルのどのトラックが追加されるか\n"
-"                           コンマで区切られたリストで指定します。\n"
+"                           あるファイルのどのトラックを、前のファイルの\n"
+"                           どのトラックに追記するかを指定する、\n"
+"                           ファイル ID とトラック ID のカンマ区切りリスト。\n"
 
 #: src/merge/mkvmerge.cpp:184
 #, no-c-format
@@ -6139,12 +6136,12 @@ msgid ""
 "                           appending files.\n"
 msgstr ""
 "  --append-mode <file|track>\n"
-"                           ファイルを追加結合する際のタイムコードの計算方法を指定します。\n"
+"                           ファイルを追記する際のタイムスタンプの計算方法を指定します。\n"
 
 #: src/merge/mkvmerge.cpp:187
 #, no-c-format
 msgid "  <file1> + <file2>        Append file2 to file1.\n"
-msgstr "  <file1> + <file2>        file2 を file1 に追加結合します。\n"
+msgstr "  <file1> + <file2>        file2 を file1 に追記します。\n"
 
 #: src/merge/mkvmerge.cpp:188
 #, no-c-format
@@ -6376,9 +6373,9 @@ msgid ""
 msgstr ""
 "  -y, --sync <TID:d[,o[/p]]>\n"
 "                           同期のために、TID で示されるトラックの\n"
-"                           タイムコードをdミリ秒ずらします。\n"
+"                           タイムスタンプをdミリ秒ずらします。\n"
 "                           o/pは、尺を修正するために、o/p を乗じて\n"
-"                           タイムコードを調整します。\n"
+"                           タイムスタンプを調整します。\n"
 "                           p は省略されるとデフォルト値の 1が使用されます。\n"
 "                           o と p はどちらも浮動小数点数を取ることができます。\n"
 
@@ -6467,7 +6464,7 @@ msgid ""
 "                           forces it not to be present if bool is 0.\n"
 msgstr ""
 "  --commentary-flag <TID[:bool]>\n"
-"                           このトラックに「解説」フラグを設定します。\n"
+"                           このトラックに「コメント」フラグを設定します。\n"
 "                           bool が 0 の場合はフラグを設定しません。\n"
 
 #: src/merge/mkvmerge.cpp:273
@@ -6499,7 +6496,7 @@ msgstr ""
 #: src/merge/mkvmerge.cpp:279
 #, no-c-format
 msgid "  --timestamps <TID:file>  Read the timestamps to be used from a file.\n"
-msgstr "  --timestamps <TID:file>  使用されるタイムコードをファイルから読み込みます。\n"
+msgstr "  --timestamps <TID:file>  使用されるタイムスタンプをファイルから読み込みます。\n"
 
 #: src/merge/mkvmerge.cpp:280
 #, no-c-format
@@ -6534,9 +6531,9 @@ msgid ""
 "                           HD extensions instead of copying both the core\n"
 "                           and the extensions.\n"
 msgstr ""
-"  --reduce-to-core <TID>   オーディオトラックのコア部分と拡張部分の両方をコピー\n"
-"                           する代わりに、HD 拡張をサポートするコア部分のみを保持\n"
-"                           します。\n"
+"  --reduce-to-core <TID>   HD 拡張をサポートするオーディオトラックについて、\n"
+"                           コアと拡張部分の両方ではなく、コアのみを\n"
+"                           コピーします。\n"
 
 #: src/merge/mkvmerge.cpp:290
 #, no-c-format
@@ -6650,7 +6647,7 @@ msgid ""
 msgstr ""
 "  --stereo-mode <TID:n|keyword>\n"
 "                           ステレオモードパラメータを設定します。\n"
-"                           数値(0～14)またはキーワードを指定可能です。\n"
+"                           数値(0~14)またはキーワードを指定可能です。\n"
 "                           (全リストは '--list-stereo-modes' で確認できます)。\n"
 
 #: src/merge/mkvmerge.cpp:322
@@ -6911,7 +6908,7 @@ msgid ""
 "                           of the total file size for certain file types\n"
 "                           (default: 0.3).\n"
 msgstr ""
-"  --stereo-mode <TID:n|none|left|right|both>\n"
+"  --probe-range-percentage <percent>\n"
 "                           特定のファイルタイプでトラックを探す最大サイズを\n"
 "                           全体のファイルサイズに対するパーセントで指定します\n"
 "                           (デフォルト : 0.3)。\n"
@@ -7169,7 +7166,7 @@ msgstr "'{0} {1}' の形式が不明です。\n"
 #: src/merge/mkvmerge.cpp:1019
 #, no-c-format, c++-format
 msgid "Stereo mode parameter: not given in the form <TID>:<n|keyword> where n is a number between 0 and {0} or one of these keywords: {1} (argument was '{2}').\n"
-msgstr "ステレオモードパラメータ : <TID>:<n|keyword>の n が 0～{0}の数字ではないか、keyword が {1} のうちの 1つではありません(パラメータは'{2}'でした)。\n"
+msgstr "ステレオモードパラメータ : <TID>:<n|keyword>の n が 0~{0}の数字ではないか、keyword が {1} のうちの 1つではありません(パラメータは'{2}'でした)。\n"
 
 #: src/merge/mkvmerge.cpp:1049
 #: src/merge/mkvmerge.cpp:1055
@@ -7363,7 +7360,7 @@ msgstr "'--append-to {1}'の'{0}'は有効なファイルとトラックのマ�
 #: src/merge/mkvmerge.cpp:1585
 #, no-c-format, c++-format
 msgid "'{0}' is not a valid append mode in '--append-mode {0}'.\n"
-msgstr "'--append-mode {0}'の'{0}'は有効なパラメータではありません。\n"
+msgstr "'--append-mode {0}'の'{0}'は有効な追記モードではありません。\n"
 
 #: src/merge/mkvmerge.cpp:1599
 #, no-c-format, c++-format
@@ -7423,12 +7420,12 @@ msgstr "'{0} {1}'でセグメントID'{2}'が未知のフォーマットです�
 #: src/merge/mkvmerge.cpp:1734
 #, no-c-format, c++-format
 msgid "Cluster length '{0}' out of range (100..32000).\n"
-msgstr "クラスタの長さ '{0}' が範囲(100～32000)から外れています。\n"
+msgstr "クラスタの長さ '{0}' が範囲(100~32000)から外れています。\n"
 
 #: src/merge/mkvmerge.cpp:1741
 #, no-c-format, c++-format
 msgid "Cluster length '{0}' out of range (0..65535).\n"
-msgstr "クラスタの長さ '{0}' が範囲(0～65535)から外れています。\n"
+msgstr "クラスタの長さ '{0}' が範囲(0~65535)から外れています。\n"
 
 #: src/merge/mkvmerge.cpp:1757
 #, no-c-format, c++-format
@@ -7440,7 +7437,7 @@ msgstr "この添付ファイル「{0}」は大きすぎます({1})。"
 #: src/mkvtoolnix-gui/merge/attachments.cpp:242
 #, no-c-format
 msgid "Only files smaller than 2 GiB are supported."
-msgstr "2GiB以下のファイルのみがサポートされています。"
+msgstr "2 GiB 未満のファイルのみがサポートされています。"
 
 #: src/merge/mkvmerge.cpp:1761
 #, no-c-format, c++-format
@@ -7500,7 +7497,7 @@ msgstr "'--timestamp-scale'に対する引数は数字でなければなりま�
 #: src/merge/mkvmerge.cpp:1895
 #, no-c-format
 msgid "The given timestamp scale factor is outside the valid range (1...10000000 or -1 for 'sample precision even if a video track is present').\n"
-msgstr "指定されたタイムスケールの係数は有効な範囲(1～10000000、もしくはビデオトラックが存在していてもサンプリング音の精度を使用する場合は、-1)から外れています。\n"
+msgstr "指定されたタイムスケールの係数は有効な範囲(1~10000000、もしくはビデオトラックが存在していてもサンプリング音の精度を使用する場合は、-1)から外れています。\n"
 
 #: src/merge/mkvmerge.cpp:1926
 #, no-c-format, c++-format
@@ -7565,7 +7562,7 @@ msgstr "'-B'と'-b'が同じソースファイルに対して使用されてい�
 #: src/merge/mkvmerge.cpp:2031
 #, no-c-format
 msgid "The first file cannot be appended because there are no files to append to.\n"
-msgstr "追加結合先のファイルがないため、最初のファイルを追加結合することができません。\n"
+msgstr "追記先のファイルがないため、最初のファイルを追記することができません。\n"
 
 #: src/merge/mkvmerge.cpp:2042
 #: src/merge/mkvmerge.cpp:3036
@@ -7780,7 +7777,7 @@ msgstr "'--cue-chapter-name-format'にフォーマットが指定されていま
 #: src/merge/mkvmerge.cpp:2494
 #, no-c-format
 msgid "'--cue-chapter-name-format' must be given before '--chapters'.\n"
-msgstr "'--cue-chapter-name-format'は'--chapters'の前で一度のみ指定することができます。\n"
+msgstr "'--cue-chapter-name-format'は'--chapters'の前に指定する必要があります。\n"
 
 #: src/merge/mkvmerge.cpp:2501
 #, no-c-format
@@ -7874,7 +7871,7 @@ msgstr "トラック名"
 #: src/merge/mkvmerge.cpp:2919
 #, no-c-format
 msgid "timestamps"
-msgstr "タイムコード"
+msgstr "タイムスタンプ"
 
 #: src/merge/mkvmerge.cpp:2928
 #, no-c-format
@@ -7911,7 +7908,7 @@ msgstr[0] "ソースファイル中とチャプタファイルから {0} 個の�
 #: src/merge/mkvmerge.cpp:3156
 #, no-c-format
 msgid "There are no chapters in source files & chapter files."
-msgstr "ソースファイルおよびチャプターファイルにチャプターが存在しません。"
+msgstr "ソースファイルおよびチャプタファイルにチャプタが存在しません。"
 
 #: src/merge/mkvmerge.cpp:3231
 #, no-c-format
@@ -7931,7 +7928,7 @@ msgstr "例外の詳細 :"
 #: src/merge/mkvmerge.cpp:3237
 #, no-c-format, c++-format
 msgid "Multiplexing took {0}.\n"
-msgstr "マルチプレクシングにかかった時間 : {0}。\n"
+msgstr "多重化にかかった時間 : {0}。\n"
 
 #: src/merge/output_control.cpp:229
 #: src/mkvtoolnix-gui/header_editor/tab.cpp:269
@@ -7964,7 +7961,7 @@ msgstr "'document type version' または 'document type read version' ヘッダ
 #: src/merge/output_control.cpp:249
 #, no-c-format
 msgid "mkvmerge was interrupted by a SIGINT (Ctrl+C?)\n"
-msgstr "mkvmerge は割り込み信号 (Ctrl+C？) によって中断されました\n"
+msgstr "mkvmerge は割り込み信号 (Ctrl+C?) によって中断されました\n"
 
 #: src/merge/output_control.cpp:259
 #, no-c-format
@@ -8011,7 +8008,7 @@ msgstr "ファイルを修正中です、part 4/4..."
 #: src/merge/output_control.cpp:332
 #, no-c-format, c++-format
 msgid "Progress: 100%{0}"
-msgstr "進行状況  : 100%{0}"
+msgstr "進行状況 : 100%{0}"
 
 #: src/merge/output_control.cpp:430
 #, no-c-format, c++-format
@@ -8037,22 +8034,22 @@ msgstr "ID'{0}'のファイルはありません。'--append-to'のパラメー�
 #: src/merge/output_control.cpp:975
 #, no-c-format, c++-format
 msgid "The file no. {0} ('{1}') is not being appended. The argument for '--append-to' was invalid.\n"
-msgstr "ファイル番号{0}('{1}')は追加結合されていません。'--append-to'の引数は無効です。\n"
+msgstr "ファイル番号{0}('{1}')は追記されていません。'--append-to'の引数は無効です。\n"
 
 #: src/merge/output_control.cpp:983
 #, no-c-format
 msgid "Files cannot be appended to themselves. The argument for '--append-to' was invalid.\n"
-msgstr "ファイルをそのファイル自身に追加結合することはできません。'--append-to'のパラメータが無効です。\n"
+msgstr "ファイルをそのファイル自身に追記することはできません。'--append-to'のパラメータが無効です。\n"
 
 #: src/merge/output_control.cpp:996
 #, no-c-format, c++-format
 msgid "Only partial append mappings were given for the file no. {0} ('{1}'). Either don't specify any mapping (in which case the default mapping will be used) or specify a mapping for all tracks that are to be copied.\n"
-msgstr "ファイル番号 {0} のファイル'{1}'に対して部分的な追加結合のマッピングしか指定されませんでした。全くマッピングを指定しない(その場合はデフォルトのマッピングが使用されます)か、コピーされるべき全てのトラックにマッピングを指定するかのどちらかにしてください。\n"
+msgstr "ファイル番号 {0} のファイル'{1}'に対して部分的な追記のマッピングしか指定されませんでした。全くマッピングを指定しない(その場合はデフォルトのマッピングが使用されます)か、コピーされるべき全てのトラックにマッピングを指定するかのどちらかにしてください。\n"
 
 #: src/merge/output_control.cpp:1015
 #, no-c-format, c++-format
 msgid "No append mapping was given for the file no. {0} ('{1}'). A default mapping of {2} will be used instead. Please keep that in mind if mkvmerge aborts with an error message regarding invalid '--append-to' options.\n"
-msgstr "ファイル番号 {0} のファイル('{1}')に追加結合のマッピングが指定されていません。デフォルトのマッピング {2} が代わりに使用されます。もし mkvmerge が無効な'--append-to'オプションに関するエラーメッセージを出して中断した場合はこのことを覚えておいてください。\n"
+msgstr "ファイル番号 {0} のファイル('{1}')に追記のマッピングが指定されていません。デフォルトのマッピング {2} が代わりに使用されます。もし mkvmerge が無効な'--append-to'オプションに関するエラーメッセージを出して中断した場合はこのことを覚えておいてください。\n"
 
 #: src/merge/output_control.cpp:1029
 #, no-c-format, c++-format
@@ -8062,22 +8059,22 @@ msgstr "ファイル番号 {0} ('{1}')は ID {2}のトラックを含んでい�
 #: src/merge/output_control.cpp:1035
 #, no-c-format, c++-format
 msgid "The file no. {0} ('{1}') does not contain a track with the ID {2}, or that track is not to be copied. Therefore no track can be appended to it. The argument for '--append-to' was invalid.\n"
-msgstr "ファイル番号 {0} ('{1}')は ID {2} のトラックを含んでいないか、そのトラックはコピーされません。そのためトラックを追加結合することができません。'--append-to'の引数は無効です。\n"
+msgstr "ファイル番号 {0} ('{1}')は ID {2} のトラックを含んでいないか、そのトラックはコピーされません。そのためトラックを追記することができません。'--append-to'の引数は無効です。\n"
 
 #: src/merge/output_control.cpp:1045
 #, no-c-format, c++-format
 msgid "The track {0} from file no. {1} ('{2}') is to be appended more than once. The argument for '--append-to' was invalid.\n"
-msgstr "ファイル番号 {1} ('{2}')のトラック {0} を複数回追加結合しようとしました。'--append-to'のパラメータが無効です。\n"
+msgstr "ファイル番号 {1} ('{2}')のトラック {0} を複数回追記しようとしました。'--append-to'のパラメータが無効です。\n"
 
 #: src/merge/output_control.cpp:1056
 #, no-c-format, c++-format
 msgid "More than one track is to be appended to the track {0} from file no. {1} ('{2}'). The argument for '--append-to' was invalid.\n"
-msgstr "トラック {0} にファイル番号 {1} のファイル('{2}')から複数のトラックを追加結合しようとしました。'--append-to'のパラメータが無効です。\n"
+msgstr "トラック {0} にファイル番号 {1} のファイル('{2}')から複数のトラックを追記しようとしました。'--append-to'のパラメータが無効です。\n"
 
 #: src/merge/output_control.cpp:1077
 #, no-c-format, c++-format
 msgid "The track number {0} from the file '{1}' can probably not be appended correctly to the track number {2} from the file '{3}': {4} Please make sure that the resulting file plays correctly the whole time. The author of this program will probably not give support for playback issues with the resulting file.\n"
-msgstr "ファイル'{1}'のトラック番号 {0} をファイル'{3}'のトラック {2} に正しく追加結合することは恐らくできません : {4} 出力ファイルの全体が正しく再生されるか確認してください。このプログラムの作者はこの出力ファイルの再生に関する問題をサポートすることは恐らくありません。\n"
+msgstr "ファイル'{1}'のトラック番号 {0} をファイル'{3}'のトラック {2} に正しく追記することは恐らくできません : {4} 出力ファイルの全体が正しく再生されるか確認してください。このプログラムの作者はこの出力ファイルの再生に関する問題をサポートすることは恐らくありません。\n"
 
 #: src/merge/output_control.cpp:1086
 #, no-c-format
@@ -8092,7 +8089,7 @@ msgstr "トラックのパラメータが一致しません。"
 #: src/merge/output_control.cpp:1088
 #, no-c-format
 msgid "Appending tracks of this type is not supported."
-msgstr "この種類のトラックの追加はサポートされていません。"
+msgstr "この種類のトラックの追記はサポートされていません。"
 
 #: src/merge/output_control.cpp:1089
 #, no-c-format
@@ -8102,7 +8099,7 @@ msgstr "理由はわかりません。"
 #: src/merge/output_control.cpp:1091
 #, no-c-format, c++-format
 msgid "The track number {0} from the file '{1}' cannot be appended to the track number {2} from the file '{3}'. {4}\n"
-msgstr "ファイル'{1}'のトラック番号 {0} をファイル'{3}'のトラック番号 {2} に追加結合することはできません。{4}\n"
+msgstr "ファイル'{1}'のトラック番号 {0} をファイル'{3}'のトラック番号 {2} に追記することはできません。{4}\n"
 
 #: src/merge/output_control.cpp:1142
 #, no-c-format
@@ -8147,12 +8144,12 @@ msgstr "これは本当に、本当に発生するべきではありません。
 #: src/merge/output_control.cpp:1884
 #, no-c-format, c++-format
 msgid "Could not find gptzr when appending. {0}\n"
-msgstr "追加結合時に gptzr を見つけられませんでした。{0}\n"
+msgstr "追記時に gptzr を見つけられませんでした。{0}\n"
 
 #: src/merge/output_control.cpp:1958
 #, no-c-format, c++-format
 msgid "Appending track {0} from file no. {1} ('{2}') to track {3} from file no. {4} ('{5}').\n"
-msgstr "ファイル番号 {1} ('{2}')のトラック {0} を、ファイル番号 {4}('{5}')のトラック {3} に追加しています。\n"
+msgstr "ファイル番号 {1} ('{2}')のトラック {0} を、ファイル番号 {4}('{5}')のトラック {3} に追記しています。\n"
 
 #: src/merge/reader_detection_and_creation.cpp:92
 #: src/merge/reader_detection_and_creation.cpp:243
@@ -8192,12 +8189,12 @@ msgstr "ファイルヘッダをパースすることができませんでした
 #: src/merge/timestamp_factory.cpp:39
 #, no-c-format, c++-format
 msgid "The timestamp file '{0}' could not be opened for reading.\n"
-msgstr "タイムコードファイル'{0}'を開いて読み込むことができませんでした。\n"
+msgstr "タイムスタンプファイル'{0}'を開いて読み込むことができませんでした。\n"
 
 #: src/merge/timestamp_factory.cpp:62
 #, no-c-format, c++-format
 msgid "The timestamp file '{0}' contains an unsupported/unrecognized format line. The very first line must look like '# timestamp format v1'.\n"
-msgstr "タイムコードファイル'{0}'はサポートされていないもしくは認識されないフォーマットを含んでいます。1行目は'# timestamp format v1'のように見えます。\n"
+msgstr "タイムスタンプファイル'{0}'はサポートされていないもしくは認識されないフォーマットを含んでいます。1行目は'# timestamp format v1'のような形式でなければなりません。\n"
 
 #: src/merge/timestamp_factory.cpp:98
 #, no-c-format
@@ -8207,7 +8204,7 @@ msgstr "JSON タイムスタンプ ファイルには、'version' キーを持�
 #: src/merge/timestamp_factory.cpp:121
 #, no-c-format, c++-format
 msgid "The timestamp file '{0}' contains an unsupported/unrecognized format (version {1}).\n"
-msgstr "タイムコードファイル'{0}'はサポートされていないもしくは認識されないフォーマット(バージョン{1})を含んでいます。\n"
+msgstr "タイムスタンプファイル'{0}'はサポートされていないもしくは認識されないフォーマット(バージョン{1})を含んでいます。\n"
 
 #: src/merge/timestamp_factory.cpp:142
 #: src/merge/timestamp_factory.cpp:150
@@ -8215,18 +8212,18 @@ msgstr "タイムコードファイル'{0}'はサポートされていないも�
 #: src/merge/timestamp_factory.cpp:451
 #, no-c-format, c++-format
 msgid "The timestamp file '{0}' does not contain a valid 'Assume' line with the default number of frames per second.\n"
-msgstr "タイムコードファイル'{0}'はデフォルトのフレームレートが記載された有効な'Assume'行を含んでいません。\n"
+msgstr "タイムスタンプファイル'{0}'はデフォルトのフレームレートが記載された有効な'Assume'行を含んでいません。\n"
 
 #: src/merge/timestamp_factory.cpp:169
 #: src/merge/timestamp_factory.cpp:493
 #, no-c-format, c++-format
 msgid "Line {0} of the timestamp file '{1}' could not be parsed.\n"
-msgstr "タイムコードファイル'{1}'の {0} 行目を解析することができません。\n"
+msgstr "タイムスタンプファイル'{1}'の {0} 行目を解析することができません。\n"
 
 #: src/merge/timestamp_factory.cpp:174
 #, no-c-format, c++-format
 msgid "Line {0} of the timestamp file '{1}' contains inconsistent data (e.g. the start frame number is bigger than the end frame number, or some values are smaller than zero).\n"
-msgstr "タイムコードファイル'{1}'の {0} 行目が矛盾したデータを含んでいます(例 : 開始フレーム番号が終了フレーム番号より大きい、負の数を取っている値がある)。\n"
+msgstr "タイムスタンプファイル'{1}'の {0} 行目が矛盾したデータを含んでいます(例 : 開始フレーム番号が終了フレーム番号より大きい、負の数を取っている値がある)。\n"
 
 #: src/merge/timestamp_factory.cpp:244
 #: src/merge/timestamp_factory.cpp:247
@@ -8255,7 +8252,7 @@ msgstr "範囲番号 {0} は 'start', 'end', 'fps' のキーを持つオブジ�
 #: src/merge/timestamp_factory.cpp:309
 #, no-c-format, c++-format
 msgid "The line {0} of the timestamp file '{1}' does not contain a valid floating point number.\n"
-msgstr "タイムコードファイル'{1}'の {0} 行目は有効な浮動小数点数を含んでいません。\n"
+msgstr "タイムスタンプファイル'{1}'の {0} 行目は有効な浮動小数点数を含んでいません。\n"
 
 #: src/merge/timestamp_factory.cpp:312
 #, no-c-format, c++-format
@@ -8264,15 +8261,15 @@ msgid ""
 "\n"
 "If you really have to specify non-sorted timestamps then use the timestamp format v4. It is identical to format v2 but allows non-sorted timestamps.\n"
 msgstr ""
-"タイムコード v2 ファイル '{0}' には順番通りでないタイムコードが含まれています。v1.5.0 までの mkvmerge にはバグがあり、タイムコードが適用されるトラックが Bフレームを含んでいる場合にこれを必要としていました。v1.5.1 からは mkvmerge はそのようなトラックを正しく扱うことができるようになり、タイムコードファイルのタイムコードは通常通り並べなければならなくなりました。例えば、25fps で'IPBBP...'という具合にフレームが並んでいる場合、最初のタイムコードは'0'、'120'、'40'、'80'…ではなく'0'、'40'、'80'、'120'…となっていなければなりません。\n"
+"タイムスタンプ v2 ファイル '{0}' には順番通りでないタイムスタンプが含まれています。v1.5.0 までの mkvmerge にはバグがあり、タイムスタンプが適用されるトラックが Bフレームを含んでいる場合にこれを必要としていました。v1.5.1 からは mkvmerge はそのようなトラックを正しく扱うことができるようになり、タイムスタンプファイルのタイムスタンプは通常通り並べなければならなくなりました。例えば、25fps で'IPBBP...'という具合にフレームが並んでいる場合、最初のタイムスタンプは'0'、'120'、'40'、'80'…ではなく'0'、'40'、'80'、'120'…となっていなければなりません。\n"
 "\n"
-"もし本当に順番通りでないタイムコードを指定しなければならない場合はタイムコードフォーマット v4 を使用してください。フォーマットv2にそっくりですが、順番通りでないタイムコードの使用が許されています。\n"
+"もし本当に順番通りでないタイムスタンプを指定しなければならない場合はタイムスタンプフォーマット v4 を使用してください。フォーマットv2にそっくりですが、順番通りでないタイムスタンプの使用が許されています。\n"
 
 #: src/merge/timestamp_factory.cpp:332
 #: src/merge/timestamp_factory.cpp:512
 #, no-c-format, c++-format
 msgid "The timestamp file '{0}' does not contain any valid entry.\n"
-msgstr "タイムコードファイル'{0}'には有効なエントリが 1つもありません。\n"
+msgstr "タイムスタンプファイル'{0}'には有効なエントリが 1つもありません。\n"
 
 #: src/merge/timestamp_factory.cpp:369
 #, no-c-format
@@ -8287,17 +8284,17 @@ msgstr "タイムスタンプ番号 {0} は整数または浮動小数点数で�
 #: src/merge/timestamp_factory.cpp:389
 #, no-c-format, c++-format
 msgid "The number of external timestamps {0} is smaller than the number of frames in this track. The remaining frames of this track might not be timestamped the way you intended them to be. mkvmerge might even crash.\n"
-msgstr "外部タイムコード {0} の数がこのトラックのフレーム数より小さいです。残りのフレームは意図した通りにタイムスタンプを押されないかもしれません。mkvmerge がクラッシュする可能性さえあります。\n"
+msgstr "外部タイムスタンプ {0} の数がこのトラックのフレーム数より小さいです。残りのフレームは意図した通りにタイムスタンプを押されないかもしれません。mkvmerge がクラッシュする可能性さえあります。\n"
 
 #: src/merge/timestamp_factory.cpp:486
 #, no-c-format, c++-format
 msgid "The timestamp file '{0}' does not contain a valid 'Gap' line with the duration of the gap.\n"
-msgstr "タイムコードファイル'{0}'はギャップの持続時間が記載された有効な'Gap'行を含んでいません。\n"
+msgstr "タイムスタンプファイル'{0}'はギャップの持続時間が記載された有効な'Gap'行を含んでいません。\n"
 
 #: src/merge/timestamp_factory.cpp:501
 #, no-c-format, c++-format
 msgid "Line {0} of the timestamp file '{1}' contains inconsistent data (e.g. the duration or the FPS are smaller than zero).\n"
-msgstr "タイムコードファイル'{1}'の {0} 行目が矛盾したデータを含んでいます(例 : フレーム持続期間やFPSが負の数)。\n"
+msgstr "タイムスタンプファイル'{1}'の {0} 行目が矛盾したデータを含んでいます(例 : フレーム持続期間やFPSが負の数)。\n"
 
 #: src/mkvtoolnix-gui/chapter_editor/chapter_model.cpp:32
 #, no-c-format
@@ -8312,7 +8309,7 @@ msgstr "開始"
 #: src/mkvtoolnix-gui/chapter_editor/chapter_model.cpp:34
 #, no-c-format
 msgid "End"
-msgstr "終了時間"
+msgstr "終了"
 
 #: src/mkvtoolnix-gui/chapter_editor/chapter_model.cpp:35
 #, no-c-format
@@ -8346,7 +8343,7 @@ msgstr "無効"
 #: src/mkvtoolnix-gui/header_editor/attached_file_page.cpp:110
 #, no-c-format
 msgid "<Unnamed>"
-msgstr "<名前をつけてください>"
+msgstr "<無名>"
 
 #: src/mkvtoolnix-gui/chapter_editor/generate_sub_chapters_parameters_dialog.cpp:52
 #, no-c-format
@@ -8377,7 +8374,7 @@ msgstr "ずらしと係数掛けの両方が有効化された場合は、係数
 #: src/mkvtoolnix-gui/chapter_editor/mass_modification_dialog.cpp:75
 #, no-c-format
 msgid "For most entries the smallest start timestamp of all chapters on the same level higher than the current chapter's start timestamp will be used as its end timestamp."
-msgstr "ほとんどの項目では、現在のチャプタの開始タイムスタンプより上位レベルにあるすべてのチャプタのうち、最も小さい開始タイムスタンプが終了タイムスタンプとして使用されます。"
+msgstr "ほとんどの項目では、同じ階層にあるチャプタのうち、開始タイムスタンプが現在のチャプタより後で最も小さいものが、終了タイムスタンプとして使用されます。"
 
 #: src/mkvtoolnix-gui/chapter_editor/mass_modification_dialog.cpp:76
 #, no-c-format
@@ -8466,12 +8463,12 @@ msgstr "この中に新しいサブチャプタを追加する(&S)"
 #: src/mkvtoolnix-gui/chapter_editor/tab.cpp:233
 #, no-c-format
 msgid "&Remove selected edition or chapter"
-msgstr "選択したエディションまたはチャプターを削除(&R)"
+msgstr "選択したエディションまたはチャプタを削除(&R)"
 
 #: src/mkvtoolnix-gui/chapter_editor/tab.cpp:234
 #, no-c-format
 msgid "D&uplicate selected edition or chapter"
-msgstr "選択したエディションまたはチャプターを複製する(&U)"
+msgstr "選択したエディションまたはチャプタを複製する(&U)"
 
 #: src/mkvtoolnix-gui/chapter_editor/tab.cpp:235
 #, no-c-format
@@ -8546,7 +8543,7 @@ msgstr "開こうとしたファイル(%1)の読み込みに問題が発生し�
 #: src/propedit/propedit.cpp:51
 #, no-c-format
 msgid "Possible reasons are: the file is not a Matroska file; the file is write-protected; the file is locked by another process; you do not have permission to access the file."
-msgstr "考えられる可能性 : このファイルは Matroska ファイルではない；ファイルにライトプロテクトがかかっている；ファイルが別のプロセスにロックされている；ファイルにアクセスするパーミッションがない。"
+msgstr "考えられる可能性 : このファイルは Matroska ファイルではない;ファイルにライトプロテクトがかかっている;ファイルが別のプロセスにロックされている;ファイルにアクセスするパーミッションがない。"
 
 #: src/mkvtoolnix-gui/chapter_editor/tab.cpp:480
 #: src/mkvtoolnix-gui/chapter_editor/tab.cpp:584
@@ -8709,7 +8706,7 @@ msgstr "DVD"
 #: src/mkvtoolnix-gui/chapter_editor/tool.cpp:213
 #, no-c-format
 msgid "Append files in chapter editor"
-msgstr "チャプタエディターでファイルを追加"
+msgstr "チャプタエディターでファイルを追記"
 
 #: src/mkvtoolnix-gui/chapter_editor/tool.cpp:213
 #, no-c-format
@@ -8758,7 +8755,7 @@ msgstr "変更されたファイルを再読み込み"
 #: src/mkvtoolnix-gui/header_editor/tab.cpp:988
 #, no-c-format
 msgid "The file \"%1\" has been modified. Do you really want to reload it? All changes will be lost."
-msgstr "ファイル»%1«は変更されています。本当にリロードしますか？全ての変更は失われます。"
+msgstr "ファイル「%1」は変更されています。本当にリロードしますか?全ての変更は失われます。"
 
 #: src/mkvtoolnix-gui/chapter_editor/tool.cpp:281
 #: src/mkvtoolnix-gui/header_editor/tab.cpp:990
@@ -8793,7 +8790,7 @@ msgstr "変更されたファイルを閉じる"
 #: src/mkvtoolnix-gui/header_editor/tab.cpp:987
 #, no-c-format
 msgid "The file \"%1\" has been modified. Do you really want to close? All changes will be lost."
-msgstr "ファイル »%1« は変更されています。本当に終了しますか？全ての変更は失われます。"
+msgstr "ファイル 「%1」 は変更されています。本当に終了しますか?全ての変更は失われます。"
 
 #: src/mkvtoolnix-gui/chapter_editor/tool.cpp:304
 #: src/mkvtoolnix-gui/header_editor/tab.cpp:990
@@ -8819,12 +8816,12 @@ msgstr "文字列「<START>」はそのチャプタの開始タイムスタン�
 #: src/mkvtoolnix-gui/chapter_editor/tool.cpp:359
 #, no-c-format
 msgid "The strings '<FILE_NAME>' and '<FILE_NAME_WITH_EXT>', which only work when generating chapters for appended files, will be replaced by the appended file's name (the former leaves the extension out while the latter includes it)."
-msgstr "「<FILE_NAME>」及び「<FILE_NAME_WITH_EXT>」は、ファイルに付加するチャプタを生成する際にのみ機能しますが、付加したファイル名(前者は拡張子を含まず、後者は含みます)によって置き換えられます。"
+msgstr "「<FILE_NAME>」及び「<FILE_NAME_WITH_EXT>」は、追記したファイルのチャプタを生成する際にのみ機能しますが、追記したファイル名(前者は拡張子を含まず、後者は含みます)によって置き換えられます。"
 
 #: src/mkvtoolnix-gui/chapter_editor/tool.cpp:361
 #, no-c-format
 msgid "The string '<TITLE>', which only work when generating chapters for appended files, will be replaced by the appended file's title if one is set."
-msgstr "文字列「<TITLE>」は、追加ファイル用にチャプタを生成する場合のみ有効で、設定されている場合は追加ファイルのタイトルに置き換えられます。"
+msgstr "文字列「<TITLE>」は、追記ファイル用にチャプタを生成する場合のみ有効で、設定されている場合は追記ファイルのタイトルに置き換えられます。"
 
 #: src/mkvtoolnix-gui/chapter_editor/tool.cpp:363
 #, no-c-format
@@ -9171,7 +9168,7 @@ msgstr "ファイルは開かれていません。"
 #: src/mkvtoolnix-gui/forms/chapter_editor/tool.h:192
 #, no-c-format
 msgid "Open a file via the \"chapter editor\" menu, the buttons below or drag & drop one here."
-msgstr "»チャプタエディタ«のメニュー経由か、下のボタン、またはここにドラッグアンドドロップしてファイルを開いてください。"
+msgstr "「チャプタエディタ」のメニュー経由か、下のボタン、またはここにドラッグアンドドロップしてファイルを開いてください。"
 
 #: src/mkvtoolnix-gui/forms/chapter_editor/tool.h:193
 #: src/mkvtoolnix-gui/forms/main_window/main_window.h:652
@@ -9196,7 +9193,7 @@ msgstr "ファイルを開くまたは添付ファイルとして追加する"
 #: src/mkvtoolnix-gui/forms/header_editor/action_for_dropped_files_dialog.h:116
 #, no-c-format
 msgid "What do you want to do with the files you've dragged & dropped here?"
-msgstr "ここにドラッグ＆ドロップしたファイルをどうしますか？"
+msgstr "ここにドラッグ&ドロップしたファイルをどうしますか?"
 
 #: src/mkvtoolnix-gui/forms/header_editor/action_for_dropped_files_dialog.h:117
 #, no-c-format
@@ -9262,7 +9259,7 @@ msgstr "添付ファイルを追加(&A)"
 #: src/mkvtoolnix-gui/forms/header_editor/tool.h:179
 #, no-c-format
 msgid "Open a Matroska or WebM file via the \"header editor\" menu, the button below or drag & drop one here."
-msgstr "「ヘッダーエディター」メニュー、下のボタン、またはここへのドラッグ＆ドロップで Matroska または WebM ファイルを開きます。"
+msgstr "「ヘッダーエディター」メニュー、下のボタン、またはここへのドラッグ&ドロップで Matroska または WebM ファイルを開きます。"
 
 #: src/mkvtoolnix-gui/forms/header_editor/tool.h:180
 #: src/mkvtoolnix-gui/forms/info/tool.h:180
@@ -9296,7 +9293,7 @@ msgstr "コーデック ID :"
 #: src/mkvtoolnix-gui/header_editor/track_type_page.cpp:74
 #, no-c-format
 msgid "Track ID for mkvmerge & mkvextract:"
-msgstr "mkvmerge と mkvextract 用のトラック番号 :"
+msgstr "mkvmerge と mkvextract 用のトラック ID :"
 
 #: src/mkvtoolnix-gui/forms/header_editor/track_type_page.h:307
 #: src/mkvtoolnix-gui/header_editor/track_type_page.cpp:80
@@ -9498,7 +9495,7 @@ msgstr "変更済み :"
 #: src/mkvtoolnix-gui/forms/info/tool.h:179
 #, no-c-format
 msgid "Open a Matroska or WebM file via the \"info tool\" menu, the button below or drag & drop one here."
-msgstr "「情報ツール」メニュー、下のボタン、またはドラッグ＆ドロップで Matroska または WebM ファイルを開く。"
+msgstr "「情報ツール」メニュー、下のボタン、またはドラッグ&ドロップで Matroska または WebM ファイルを開く。"
 
 #: src/mkvtoolnix-gui/forms/jobs/tool.h:122
 #: src/mkvtoolnix-gui/main_window/main_window.cpp:304
@@ -9559,9 +9556,9 @@ msgid "Ctrl+S"
 msgstr "Ctrl+S"
 
 #: src/mkvtoolnix-gui/forms/main_window/main_window.h:660
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "Sav&e && close settings"
-msgstr "設定を閉じる(&C)"
+msgstr "保存して設定を閉じる(&E)"
 
 #: src/mkvtoolnix-gui/forms/main_window/main_window.h:661
 #: src/mkvtoolnix-gui/forms/merge/tool.h:440
@@ -9688,7 +9685,7 @@ msgstr "保存(&S)"
 #: src/mkvtoolnix-gui/forms/main_window/main_window.h:819
 #, no-c-format
 msgid "Sav&e && close"
-msgstr ""
+msgstr "保存して閉じる(&E)"
 
 #: src/mkvtoolnix-gui/forms/main_window/main_window.h:697
 #: src/mkvtoolnix-gui/forms/main_window/main_window.h:719
@@ -9720,7 +9717,7 @@ msgstr "Matroska または WebM ファイルに保存(&M)"
 #: src/mkvtoolnix-gui/main_window/main_window.cpp:472
 #, no-c-format
 msgid "&Multiplexer"
-msgstr "多重化(&M)"
+msgstr "多重化ツール(&M)"
 
 #: src/mkvtoolnix-gui/forms/main_window/main_window.h:721
 #, no-c-format
@@ -9815,18 +9812,18 @@ msgstr "全てのジョブを削除する(&L)"
 #: src/mkvtoolnix-gui/main_window/status_bar_progress_widget.cpp:168
 #, no-c-format
 msgid "Acknowledge all &warnings"
-msgstr "全ての警告を通知する(&W)"
+msgstr "全ての警告を確認済みにする(&W)"
 
 #: src/mkvtoolnix-gui/forms/main_window/main_window.h:753
 #: src/mkvtoolnix-gui/main_window/status_bar_progress_widget.cpp:169
 #, no-c-format
 msgid "Acknowledge all &errors"
-msgstr "全てのエラーを通知する(&E)"
+msgstr "全てのエラーを確認済みにする(&E)"
 
 #: src/mkvtoolnix-gui/forms/main_window/main_window.h:754
 #, no-c-format
 msgid "Acknowledge &all warnings and errors"
-msgstr "全ての警告とエラーを通知(&A)"
+msgstr "全ての警告とエラーを確認済みに(&A)"
 
 #: src/mkvtoolnix-gui/forms/main_window/main_window.h:755
 #, no-c-format
@@ -10017,7 +10014,7 @@ msgstr "システム設定を使用する"
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2291
 #, no-c-format
 msgid "Light"
-msgstr "右"
+msgstr "ライト"
 
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2292
 #, no-c-format
@@ -10233,7 +10230,7 @@ msgstr "ファイルの追加"
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2339
 #, no-c-format
 msgid "When adding files via &drag && drop/copy && paste:"
-msgstr "ドラッグ＆ドロップ/コピー＆ペーストでファイルを追加する場合(&D) :"
+msgstr "ドラッグ&&ドロップ/コピー&&ペーストでファイルを追加する場合(&D) :"
 
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2340
 #, no-c-format
@@ -10243,18 +10240,18 @@ msgstr "「ソースファイルを追加」で複数ファイルを追加する
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2341
 #, no-c-format
 msgid "When adding d&irectories via drag && drop/copy && paste:"
-msgstr "ドラッグ＆ドロップ/コピー＆ペーストでディレクトリを追加する場合(&I) :"
+msgstr "ドラッグ&&ドロップ/コピー&&ペーストでディレクトリを追加する場合(&I) :"
 
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2342
 #: src/mkvtoolnix-gui/forms/merge/adding_appending_files_dialog.h:174
 #, no-c-format
 msgid "Alwa&ys create new mutliplex settings for files containing video tracks"
-msgstr "ビデオトラックを含むファイルに対して常に新しいマルチプレックス設定を作成(&Y)"
+msgstr "ビデオトラックを含むファイルに対して常に新しい多重化設定を作成(&Y)"
 
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2343
 #, no-c-format
 msgid "Show special drag && drop &zones"
-msgstr "特別なドラッグ＆ドロップ領域を表示(&Z)"
+msgstr "特別なドラッグ&&ドロップ領域を表示(&Z)"
 
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2344
 #, no-c-format
@@ -10299,12 +10296,12 @@ msgstr "ファイルとトラックの下にタブウィジェットで(&W)"
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2354
 #, no-c-format
 msgid "File && track colors"
-msgstr "ファイル＆トラックの色"
+msgstr "ファイル&&トラックの色"
 
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2355
 #, no-c-format
 msgid "Use &file && track colors"
-msgstr "ファイル＆トラックの色を使用(&F)"
+msgstr "ファイル&&トラックの色を使用(&F)"
 
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2357
 #, no-c-format
@@ -10339,7 +10336,7 @@ msgstr "事前定義済みの分割時間"
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2364
 #, no-c-format
 msgid "Defaults for new multiplex settings"
-msgstr "新しいマルチプレックス設定のデフォルト"
+msgstr "新しい多重化設定のデフォルト"
 
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2365
 #, no-c-format
@@ -10354,7 +10351,7 @@ msgstr "新しく追加されるトラックのデフォルト値"
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2368
 #, no-c-format
 msgid "Automatically set the file &title from source files"
-msgstr "ソースファイルから出力ファイル名を自動設定する(&T)"
+msgstr "ソースファイルからファイルタイトルを自動設定する(&T)"
 
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2369
 #, no-c-format
@@ -10390,7 +10387,7 @@ msgstr "ファイル名から字幕の「強制表示」フラグを取得(&G) :
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2375
 #, no-c-format
 msgid "Derive \"commentar&y\" flag for audio/subtitles from file names:"
-msgstr "ファイル名からオーディオ/字幕の「解説」フラグを取得(&Y):"
+msgstr "ファイル名からオーディオ/字幕の「コメント」フラグを取得(&Y):"
 
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2376
 #, no-c-format
@@ -10867,7 +10864,7 @@ msgstr "%p%"
 #: src/mkvtoolnix-gui/forms/merge/adding_appending_files_dialog.h:166
 #, no-c-format
 msgid "Adding files via drag & drop or copy & paste"
-msgstr "ドラッグ＆ドロップまたはコピー＆ペーストでファイルを追加する"
+msgstr "ドラッグ&ドロップまたはコピー&ペーストでファイルを追加する"
 
 #: src/mkvtoolnix-gui/forms/merge/adding_appending_files_dialog.h:167
 #, no-c-format
@@ -10908,12 +10905,12 @@ msgstr "追記または追加パーツとして加える場合、どのソース
 #: src/mkvtoolnix-gui/forms/merge/adding_directories_dialog.h:136
 #, no-c-format
 msgid "Adding directories via drag & drop or copy & paste"
-msgstr "ディレクトリをドラッグ＆ドロップまたはコピー＆ペーストで追加"
+msgstr "ディレクトリをドラッグ&ドロップまたはコピー&ペーストで追加"
 
 #: src/mkvtoolnix-gui/forms/merge/adding_directories_dialog.h:137
 #, no-c-format
 msgid "You've dragged & dropped or copied & pasted at least one directory. There are several ways to handle them:"
-msgstr "少なくとも 1つのディレクトリをドラッグ＆ドロップまたはコピー＆ペーストしました。処理方法はいくつかあります:"
+msgstr "少なくとも 1つのディレクトリをドラッグ&ドロップまたはコピー&ペーストしました。処理方法はいくつかあります:"
 
 #: src/mkvtoolnix-gui/forms/merge/adding_directories_dialog.h:138
 #, no-c-format
@@ -10923,7 +10920,7 @@ msgstr "すべてのディレクトリのファイルを単一のファイルリ
 #: src/mkvtoolnix-gui/forms/merge/adding_directories_dialog.h:139
 #, no-c-format
 msgid "&Create a new multiplex settings tab for each directory"
-msgstr "各ディレクトリごとに新しいマルチプレクス設定タブを作成(&C)"
+msgstr "各ディレクトリごとに新しい多重化設定タブを作成(&C)"
 
 #: src/mkvtoolnix-gui/forms/merge/additional_command_line_options_dialog.h:216
 #, no-c-format
@@ -10933,7 +10930,7 @@ msgstr "追加のコマンドラインオプション"
 #: src/mkvtoolnix-gui/forms/merge/additional_command_line_options_dialog.h:217
 #, no-c-format
 msgid "Add additional command line options for mkvmerge"
-msgstr "mkvmerg の追加のコマンドラインオプションを追加"
+msgstr "mkvmerge の追加のコマンドラインオプションを追加"
 
 #: src/mkvtoolnix-gui/forms/merge/additional_command_line_options_dialog.h:218
 #, no-c-format
@@ -10969,7 +10966,7 @@ msgstr "これらは開発者用のオプションです。公式にサポート
 #: src/mkvtoolnix-gui/forms/merge/additional_command_line_options_dialog.h:227
 #, no-c-format
 msgid "Save as &default for new multiplex jobs"
-msgstr "新しいマルチプレクスジョブの既定値として保存(&D)"
+msgstr "新しい多重化ジョブの既定値として保存(&D)"
 
 #: src/mkvtoolnix-gui/forms/merge/ask_scan_for_playlists_dialog.h:140
 #, no-c-format
@@ -10989,7 +10986,7 @@ msgstr "現在のコマンドライン"
 #: src/mkvtoolnix-gui/forms/merge/command_line_dialog.h:130
 #, no-c-format
 msgid "Multiplex &settings:"
-msgstr "マルチプレクスの設定(&S) :"
+msgstr "多重化設定(&S) :"
 
 #: src/mkvtoolnix-gui/forms/merge/command_line_dialog.h:131
 #, no-c-format
@@ -11089,7 +11086,7 @@ msgstr "ID"
 #: src/mkvtoolnix-gui/forms/merge/select_playlist_dialog.h:324
 #, no-c-format
 msgid "Playlist items:"
-msgstr "プレイリストアイテム :"
+msgstr "プレイリスト項目 :"
 
 #: src/mkvtoolnix-gui/forms/merge/select_playlist_dialog.h:326
 #: src/mkvtoolnix-gui/merge/attached_file_model.cpp:95
@@ -11167,7 +11164,7 @@ msgstr "「テキスト説明」フラグ :"
 #: src/mkvtoolnix-gui/forms/merge/tab.h:2208
 #, no-c-format
 msgid "Cop&y this item:"
-msgstr "このアイテムをコピー(&Y) :"
+msgstr "この項目をコピー(&Y) :"
 
 #: src/mkvtoolnix-gui/forms/merge/tab.h:2209
 #, no-c-format
@@ -11202,7 +11199,7 @@ msgstr "圧縮 :"
 #: src/mkvtoolnix-gui/forms/merge/tab.h:2217
 #, no-c-format
 msgid "\"Commentary\" flag:"
-msgstr "「解説」フラグ :"
+msgstr "「コメント」フラグ :"
 
 #: src/mkvtoolnix-gui/forms/merge/tab.h:2220
 #: src/mkvtoolnix-gui/forms/merge/tab.h:2310
@@ -11224,7 +11221,7 @@ msgstr "デフォルトの再生時間/FPS :"
 #: src/mkvtoolnix-gui/forms/merge/tab.h:2224
 #, no-c-format
 msgid "Timestamp file:"
-msgstr "タイムコードファイル :"
+msgstr "タイムスタンプファイル :"
 
 #: src/mkvtoolnix-gui/forms/merge/tab.h:2226
 #, no-c-format
@@ -11239,7 +11236,7 @@ msgstr "表示解像度(横/縦) :"
 #: src/mkvtoolnix-gui/forms/merge/tab.h:2229
 #, no-c-format
 msgid "Stereoscopy:"
-msgstr "ステレオコピー :"
+msgstr "立体視 :"
 
 #: src/mkvtoolnix-gui/forms/merge/tab.h:2230
 #, no-c-format
@@ -11299,7 +11296,7 @@ msgstr "色行列係数 :"
 #: src/mkvtoolnix-gui/forms/merge/tab.h:2244
 #, no-c-format
 msgid "Color range:"
-msgstr "色空間 :"
+msgstr "色範囲 :"
 
 #: src/mkvtoolnix-gui/forms/merge/tab.h:2245
 #, no-c-format
@@ -11522,7 +11519,7 @@ msgstr "チャプタを生成しない"
 #: src/mkvtoolnix-gui/forms/merge/tab.h:2304
 #, no-c-format
 msgid "One chapter for each appended file"
-msgstr "追加された各ファイルに 1つのチャプタを作成"
+msgstr "追記された各ファイルに 1つのチャプタを作成"
 
 #: src/mkvtoolnix-gui/forms/merge/tab.h:2305
 #, no-c-format
@@ -11583,17 +11580,17 @@ msgstr "ソースファイルを追加(&A)"
 #: src/mkvtoolnix-gui/forms/merge/tab.h:2328
 #, no-c-format
 msgid "Sta&rt multiplexing"
-msgstr "マルチプレクシングを開始(&R)"
+msgstr "多重化を開始(&R)"
 
 #: src/mkvtoolnix-gui/forms/merge/tool.h:436
 #, no-c-format
 msgid "No multiplex job has been opened yet."
-msgstr "まだマルチプレクスジョブは開かれていません。"
+msgstr "まだ多重化ジョブは開かれていません。"
 
 #: src/mkvtoolnix-gui/forms/merge/tool.h:437
 #, no-c-format
 msgid "Create a new one or open an existing one via the \"multiplexer\" menu, the buttons below or drag & drop one here."
-msgstr "新規作成するか、\"マルチプレクサ\"メニュー、下のボタン、またはここへのドラッグ＆ドロップで既存のジョブを開いてください。"
+msgstr "新規作成するか、「多重化ツール」メニュー、下のボタン、またはここへのドラッグ&ドロップで既存のジョブを開いてください。"
 
 #: src/mkvtoolnix-gui/forms/merge/tool.h:438
 #, no-c-format
@@ -11740,7 +11737,7 @@ msgstr "エラー :"
 #: src/mkvtoolnix-gui/forms/watch_jobs/tab.h:301
 #, no-c-format
 msgid "A&cknowledge warnings/errors"
-msgstr "警告とエラーを通知する(&A)"
+msgstr "警告とエラーを確認済みにする(&A)"
 
 #: src/mkvtoolnix-gui/forms/watch_jobs/tab.h:302
 #: src/mkvtoolnix-gui/watch_jobs/tab.cpp:197
@@ -11786,7 +11783,7 @@ msgstr "拡張子 .mtxcfg のファイル名を列挙すると、その設定フ
 #: src/mkvtoolnix-gui/gui_cli_parser.cpp:52
 #, no-c-format
 msgid "Any other file name is added as a source file for multiplexing, opened in the chapter editor or in the header editor depending on the current mode."
-msgstr "その他のファイル名は、現在のモードに応じてマルチプレクシング用のソースファイルとして追加されるか、チャプターエディターまたはヘッダーエディターで開かれます。"
+msgstr "その他のファイル名は、現在のモードに応じて多重化用のソースファイルとして追加されるか、チャプタエディターまたはヘッダーエディターで開かれます。"
 
 #: src/mkvtoolnix-gui/gui_cli_parser.cpp:53
 #, no-c-format
@@ -11796,12 +11793,12 @@ msgstr "現在のモードは --multiplex、--edit-chapters、または --edit-h
 #: src/mkvtoolnix-gui/gui_cli_parser.cpp:54
 #, no-c-format
 msgid "The default mode is adding files for multiplexing."
-msgstr "デフォルトのモードはマルチプレクシング用にファイルを追加するモードです。"
+msgstr "デフォルトのモードは多重化用にファイルを追加するモードです。"
 
 #: src/mkvtoolnix-gui/gui_cli_parser.cpp:58
 #, no-c-format
 msgid "All following file names will be added as source files to the current multiplex settings."
-msgstr "以降のすべてのファイル名は、現在のマルチプレクシング設定にソースファイルとして追加されます。"
+msgstr "以降のすべてのファイル名は、現在の多重化設定にソースファイルとして追加されます。"
 
 #: src/mkvtoolnix-gui/gui_cli_parser.cpp:58
 #, no-c-format
@@ -11811,7 +11808,7 @@ msgstr "これがデフォルトのモードです。"
 #: src/mkvtoolnix-gui/gui_cli_parser.cpp:59
 #, no-c-format
 msgid "All following file names will be opened in the info tool."
-msgstr "以降に続く全てのファイル名が情報操作機で開かれます。"
+msgstr "以降に続く全てのファイル名が情報ツールで開かれます。"
 
 #: src/mkvtoolnix-gui/gui_cli_parser.cpp:60
 #, no-c-format
@@ -11969,12 +11966,12 @@ msgstr "ヘッダーの値は変更されていません。何も保存されま
 #: src/mkvtoolnix-gui/header_editor/tab.cpp:224
 #, no-c-format
 msgid "Saving the modified segment information header failed."
-msgstr "変更されたセグメント情報ヘッダフィールドを保存しています。"
+msgstr "変更されたセグメント情報ヘッダフィールドの保存に失敗しました。"
 
 #: src/mkvtoolnix-gui/header_editor/tab.cpp:234
 #, no-c-format
 msgid "Saving the modified track headers failed."
-msgstr "変更されたトラックヘッダフィールドを保存しています。"
+msgstr "変更されたトラックヘッダフィールドの保存に失敗しました。"
 
 #: src/mkvtoolnix-gui/header_editor/tab.cpp:251
 #: src/mkvtoolnix-gui/header_editor/tab.cpp:260
@@ -11995,7 +11992,7 @@ msgstr "Matroska ファイルの書き込み中にエラーが発生しました
 #: src/mkvtoolnix-gui/header_editor/tab.cpp:413
 #, no-c-format
 msgid "&Remove selected attachment"
-msgstr "要素を削除(&R)"
+msgstr "選択した添付ファイルを削除(&R)"
 
 #: src/mkvtoolnix-gui/header_editor/tab.cpp:414
 #: src/mkvtoolnix-gui/merge/attachments.cpp:477
@@ -12089,7 +12086,7 @@ msgstr "Matroska または WebM ファイルを開く"
 #: src/mkvtoolnix-gui/util/widget.cpp:186
 #, no-c-format
 msgid "Matroska and WebM files"
-msgstr "Matroska 及 びWebM ファイル"
+msgstr "Matroska および WebM ファイル"
 
 #: src/mkvtoolnix-gui/header_editor/tool.cpp:208
 #, no-c-format
@@ -12541,12 +12538,12 @@ msgstr "mkvmerge の実行ファイルが見つかりませんでした。"
 #: src/mkvtoolnix-gui/jobs/mux_job.cpp:184
 #, no-c-format
 msgid "Multiplex job"
-msgstr "マルチプレクシングジョブ"
+msgstr "多重化ジョブ"
 
 #: src/mkvtoolnix-gui/jobs/mux_job.cpp:191
 #, no-c-format
 msgid "Multiplexing to file \"%1\" in directory \"%2\""
-msgstr "\"%2\" ディレクトリ内のファイル \"%1\" にマルチプレクシング中"
+msgstr "\"%2\" ディレクトリ内のファイル \"%1\" に多重化中"
 
 #: src/mkvtoolnix-gui/jobs/program_runner.cpp:234
 #, no-c-format
@@ -12649,17 +12646,17 @@ msgstr "対応するツールでコピーを新しい設定として編集する
 #: src/mkvtoolnix-gui/jobs/tool.cpp:442
 #, no-c-format
 msgid "Acknowledge &warnings"
-msgstr "警告を通知(&W)"
+msgstr "警告を確認済みに(&W)"
 
 #: src/mkvtoolnix-gui/jobs/tool.cpp:443
 #, no-c-format
 msgid "Acknowledge &errors"
-msgstr "エラーを通知(&E)"
+msgstr "エラーを確認済みに(&E)"
 
 #: src/mkvtoolnix-gui/jobs/tool.cpp:444
 #, no-c-format
 msgid "&Acknowledge warnings and errors"
-msgstr "警告とエラーを通知する(&A)"
+msgstr "警告とエラーを確認済みにする(&A)"
 
 #: src/mkvtoolnix-gui/jobs/tool.cpp:451
 #, no-c-format
@@ -12681,7 +12678,7 @@ msgstr "実行中のジョブを中断"
 #: src/mkvtoolnix-gui/main_window/main_window.cpp:506
 #, no-c-format
 msgid "Do you really want to abort all currently running jobs?"
-msgstr "本当に現在実行中の全てのジョブを中断しますか？"
+msgstr "本当に現在実行中の全てのジョブを中断しますか?"
 
 #: src/mkvtoolnix-gui/jobs/tool.cpp:557
 #: src/mkvtoolnix-gui/main_window/main_window.cpp:507
@@ -12734,7 +12731,7 @@ msgstr "同じ出力ファイル名の別のジョブを追加した場合、先
 #: src/mkvtoolnix-gui/jobs/tool.cpp:659
 #, no-c-format
 msgid "Do you want to overwrite the file?"
-msgstr "ファイルを上書きしますか？"
+msgstr "ファイルを上書きしますか?"
 
 #: src/mkvtoolnix-gui/jobs/tool.cpp:660
 #, no-c-format
@@ -12817,7 +12814,7 @@ msgstr "未実装です。"
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:269
 #, no-c-format
 msgid "Multiplexer"
-msgstr "マルチプレクサ"
+msgstr "多重化ツール"
 
 #: src/mkvtoolnix-gui/main_window/main_window.cpp:300
 #: src/mkvtoolnix-gui/main_window/main_window.cpp:463
@@ -13025,7 +13022,7 @@ msgstr "チェックすると、コントロール上にマウスを重ねても
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:308
 #, no-c-format
 msgid "This affects functions such as the selector of recently used destination directories in the multiplexer."
-msgstr "これは、マルチプレクサーで最近使用した出力先ディレクトリのセレクターなどの機能に影響します。"
+msgstr "これは、多重化ツールで最近使用した出力先ディレクトリのセレクターなどの機能に影響します。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:312
 #, no-c-format
@@ -13090,7 +13087,7 @@ msgstr "主に TrueType フォントに影響し、旧来の MIME タイプ('app
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:339
 #, no-c-format
 msgid "If enabled, the GUI checks the state of the 'track enabled' flag of all video, audio & subtitle tracks when starting to multiplex or adding a job to the job queue."
-msgstr "有効にすると、マルチプレクシング開始時やジョブをジョブキューに追加する際、すべての映像・音声・字幕トラックの「トラック有効」フラグの状態を確認します。"
+msgstr "有効にすると、多重化開始時やジョブをジョブキューに追加する際、すべての映像・音声・字幕トラックの「トラック有効」フラグの状態を確認します。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:340
 #, no-c-format
@@ -13120,7 +13117,7 @@ msgstr "有効にすると、新しいジョブ開始時に「ジョブ出力」
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:349
 #, no-c-format
 msgid "If enabled, the GUI will automatically switch to the job output tool whenever you start a job (e.g. by pressing \"start multiplexing\")."
-msgstr "有効にすると、ジョブ開始時(例 : 「マルチプレクシング開始」ボタン押下時)に GUI が自動でジョブ出力ツールに切り替わります。"
+msgstr "有効にすると、ジョブ開始時(例 : 「多重化開始」ボタン押下時)に GUI が自動でジョブ出力ツールに切り替わります。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:350
 #, no-c-format
@@ -13156,12 +13153,12 @@ msgstr "新しく追加されたチャプタ名にはこの言語が自動的に
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:365
 #, no-c-format
 msgid "If enabled, the last entry will be skipped when loading chapters from such playlists in the chapter editor if it is located within five seconds of the end of the movie."
-msgstr "有効にすると、チャプターエディタでこのようなプレイリストからチャプターを読み込む際、最後のエントリが映画の終了 5秒以内にある場合はスキップされます。"
+msgstr "有効にすると、チャプタエディタでこのようなプレイリストからチャプタを読み込む際、最後のエントリが映画の終了 5秒以内にある場合はスキップされます。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:368
 #, no-c-format
 msgid "The chapter editor needs to know the character set a text chapter file uses in order to display all characters properly."
-msgstr "チャプターエディタは、テキストチャプターファイルが使用する文字セットを把握する必要があります。すべての文字を正しく表示するためです。"
+msgstr "チャプタエディタは、テキストチャプタファイルが使用する文字セットを把握する必要があります。すべての文字を正しく表示するためです。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:369
 #, no-c-format
@@ -13201,7 +13198,7 @@ msgstr "トラック名をよく使い回す場合は、ここに入力してお
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:384
 #, no-c-format
 msgid "The names will be available for easy selection in both the multiplexer and the header editor."
-msgstr "入力した名前は、マルチプレクサとヘッダーエディタの両方で簡単に選択可能になります。"
+msgstr "入力した名前は、多重化ツールとヘッダーエディタの両方で簡単に選択可能になります。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:385
 #, no-c-format
@@ -13217,13 +13214,13 @@ msgstr "サイズで分割する際によく使う値がある場合は、ここ
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:394
 #, no-c-format
 msgid "The values will be available for easy selection in the multiplexer."
-msgstr "入力した値は、マルチプレクサで簡単に選択可能になります。"
+msgstr "入力した値は、多重化ツールで簡単に選択可能になります。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:390
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:395
 #, no-c-format
 msgid "You can still enter values not present in this list manually in the multiplexer."
-msgstr "このリストにない値も、マルチプレクサで手動入力可能です。"
+msgstr "このリストにない値も、多重化ツールで手動入力可能です。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:393
 #, no-c-format
@@ -13248,12 +13245,12 @@ msgstr "有効にすると、字幕トラックを追加したときにすべて
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:406
 #, no-c-format
 msgid "Normally mkvmerge will apply additional lossless compression for subtitle tracks for certain codecs."
-msgstr "通常mkmergerは、特定のコーデックの字幕トラックに対してロスレス圧縮を追加で適用します。"
+msgstr "通常mkvmerge は、特定のコーデックの字幕トラックに対してロスレス圧縮を追加で適用します。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:407
 #, no-c-format
 msgid "Checking this option causes the GUI to set that compression to \"none\" by default for all track types when adding files."
-msgstr "このオプションにチェックを入れると、GUIはファイルを追加する際に全てのトラックに対してその圧縮をデフォルトで»無し«に設定します。"
+msgstr "このオプションにチェックを入れると、GUIはファイルを追加する際に全てのトラックに対してその圧縮をデフォルトで「無し」に設定します。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:409
 #, no-c-format
@@ -13283,7 +13280,7 @@ msgstr "'コマンドライン表示'ダイアログで、引数をデフォル�
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:421
 #, no-c-format
 msgid "If enabled, files and tracks will be sorted by track types when they're added to multiplex settings."
-msgstr "有効にすると、ファイルやトラックはマルチプレクサ設定に追加される際にトラック種類ごとに並べ替えられます。"
+msgstr "有効にすると、ファイルやトラックは多重化設定に追加される際にトラック種類ごとに並べ替えられます。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:422
 #, no-c-format
@@ -13333,7 +13330,7 @@ msgstr "例 : 'movie.001.mp4', 'movie.002.mp4', 'movie.003.mp4'"
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:434
 #, no-c-format
 msgid "The format used by GoPro cameras for chaptered video files is recognized as well."
-msgstr "GoPro カメラでチャプター付きビデオに使われる形式も認識されます。"
+msgstr "GoPro カメラでチャプタ付きビデオに使われる形式も認識されます。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:435
 #, no-c-format
@@ -13343,7 +13340,7 @@ msgstr "旧モデル (例 : GOPR1234.mp4, GP011234.mp4, GP021234.mp4…) およ�
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:436
 #, no-c-format
 msgid "If such a sequence is detected, only the first file is added while the second and following files in the sequence are appended to the first one."
-msgstr "そのような連番が検出されると、最初のファイルのみ追加され、2番目以降のファイルは最初のファイルに結合されます。"
+msgstr "そのような連番が検出されると、最初のファイルのみ追加され、2番目以降のファイルは最初のファイルに追記されます。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:437
 #, no-c-format
@@ -13364,12 +13361,12 @@ msgstr "無効の場合は「出力」タブにのみ表示されます。"
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:477
 #, no-c-format
 msgid "When the user drags & drops files from an external application onto the multiplex tool the GUI can take different actions."
-msgstr "ユーザーが外部アプリケーションからファイルをマルチプレクサツールにドラッグ＆ドロップした際、GUI は異なる動作を行うことができます。"
+msgstr "ユーザーが外部アプリケーションからファイルを多重化ツールにドラッグ&ドロップした際、GUI は異なる動作を行うことができます。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:447
 #, no-c-format
 msgid "Normally the program will chose what to do with the dropped files based on the preferences, e.g. always add them to the current multiplex settings or ask the user interactively what to do."
-msgstr "通常は、設定に基づいてドロップされたファイルの処理方法が決まります。例えば、常に現在のマルチプレクサ設定に追加する、またはユーザーに対話的に確認する、などです。"
+msgstr "通常は、設定に基づいてドロップされたファイルの処理方法が決まります。例えば、常に現在の多重化設定に追加する、またはユーザーに対話的に確認する、などです。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:448
 #, no-c-format
@@ -13389,7 +13386,7 @@ msgstr "「入力」タブのトラックプロパティは、ワークフロー
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:456
 #, no-c-format
 msgid "In the most compact layout the track properties are located to the right of the files and tracks lists in a scrollable single column."
-msgstr "最もコンパクトなレイアウトでは、トラックのプロパティはファイルの右に表示され、トラックはスクロール可能な 1つの列に列挙されます。"
+msgstr "最もコンパクトなレイアウトでは、トラックのプロパティはファイルとトラックの一覧の右側に、スクロール可能な 1 列で表示されます。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:457
 #, no-c-format
@@ -13414,17 +13411,17 @@ msgstr "設定されている色より多くの項目がある場合、ランダ
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:468
 #, no-c-format
 msgid "The GUI can help you start your next multiplex settings after having started a job or having added a one to the job queue."
-msgstr "ジョブを開始した後、またはジョブキューに追加した後に、次のマルチプレクサ設定の開始を GUI がサポートします。"
+msgstr "ジョブを開始した後、またはジョブキューに追加した後に、次の多重化設定の開始を GUI がサポートします。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:469
 #, no-c-format
 msgid "With \"create new settings\" a new set of multiplex settings will be added."
-msgstr "「新しい設定を作成」を選択すると、新しいマルチプレクサ設定が追加されます。"
+msgstr "「新しい設定を作成」を選択すると、新しい多重化設定が追加されます。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:470
 #, no-c-format
 msgid "The current multiplex settings will be closed."
-msgstr "現在のマルチプレクサ設定は閉じられます。"
+msgstr "現在の多重化設定は閉じられます。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:471
 #, no-c-format
@@ -13439,22 +13436,22 @@ msgstr "尚、出力タブの他の設定の殆どはそのまま保持されま
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:473
 #, no-c-format
 msgid "With \"close current settings\" the current multiplex settings will be closed without opening new ones."
-msgstr "「現在の設定を閉じる」を選択すると、新しい設定を開かずに現在のマルチプレクサ設定が閉じられます。"
+msgstr "「現在の設定を閉じる」を選択すると、新しい設定を開かずに現在の多重化設定が閉じられます。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:478
 #, no-c-format
 msgid "The default is to always add all the files to the current multiplex settings."
-msgstr "デフォルトでは、すべてのファイルが常に現在のマルチプレクサ設定に追加されます。"
+msgstr "デフォルトでは、すべてのファイルが常に現在の多重化設定に追加されます。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:479
 #, no-c-format
 msgid "The GUI can also ask the user what to do each time, e.g. appending them instead of adding them, or creating new multiplex settings and adding them to those."
-msgstr "GUI は毎回ユーザーに操作方法を確認することもできます。たとえば、単に追加するのではなく既存の設定に追記するか、新しいマルチプレクサ設定を作成してそこに追加するかを選択できます。"
+msgstr "GUI は毎回ユーザーに操作方法を確認することもできます。たとえば、単に追加するのではなく既存の設定に追記するか、新しい多重化設定を作成してそこに追加するかを選択できます。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:488
 #, no-c-format
 msgid "When the user drags & drops directories from an external application onto the multiplex tool the GUI can take different actions."
-msgstr "外部アプリケーションからディレクトリをマルチプレクサツールにドラッグ＆ドロップした場合、GUI は異なる動作を選択できます。"
+msgstr "外部アプリケーションからディレクトリを多重化ツールにドラッグ&ドロップした場合、GUI は異なる動作を選択できます。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:491
 #, no-c-format
@@ -13479,7 +13476,7 @@ msgstr "ファイルフォーマットによってはトラックに「language�
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:533
 #, no-c-format
 msgid "When the user adds such a file the track's language input is set to the language property from the source file."
-msgstr "ユーザーがそのようなファイルを追加した場合は、ソールファイルのそのトラックの言語が言語プロパティに設定されます。"
+msgstr "ユーザーがそのようなファイルを追加した場合は、ソースファイルのそのトラックの言語が言語プロパティに設定されます。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:497
 #, no-c-format
@@ -13566,7 +13563,7 @@ msgstr "オーディオおよび字幕ファイルには、映画監督のコメ
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:547
 #, no-c-format
 msgid "The GUI can set the 'commentary' flag for such tracks if the file name matches this regular expression."
-msgstr "ファイル名がこの正規表現に一致する場合、GUI は該当トラックに「コメンタリー」フラグを設定できます。"
+msgstr "ファイル名がこの正規表現に一致する場合、GUI は該当トラックに「コメント」フラグを設定できます。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:553
 #, no-c-format
@@ -13596,7 +13593,7 @@ msgstr "ここで文字セットを選択すると、新規に追加されるテ
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:570
 #, no-c-format
 msgid "The options entered here are set for all new multiplex jobs by default."
-msgstr "ここで入力したオプションは、すべての新しいマルチプレクスジョブにデフォルトで適用されます。"
+msgstr "ここで入力したオプションは、すべての新しい多重化ジョブにデフォルトで適用されます。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:574
 #, no-c-format
@@ -13702,7 +13699,7 @@ msgstr "このオプションが有効な場合、最後のソースファイル
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:617
 #, no-c-format
 msgid "Only items whose type is in the 'selected' list on the right will be set to be copied by default."
-msgstr "右側の「選択済み」リストにある種類のアイテムのみが、デフォルトでコピー対象として設定されます。"
+msgstr "右側の「選択済み」リストにある種類の項目のみが、デフォルトでコピー対象として設定されます。"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:620
 #, no-c-format
@@ -13749,7 +13746,7 @@ msgstr "有効にすると、強制字幕トラックは常にコピー対象と
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:633
 #, no-c-format
 msgid "A subtitle track is considered to be 'forced' track if any of the following conditions are met:"
-msgstr "字幕トラックは、以下のいずれかの条件を満たす場合に「強制」とみなされます："
+msgstr "字幕トラックは、以下のいずれかの条件を満たす場合に「強制」とみなされます:"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:634
 #, no-c-format
@@ -13843,17 +13840,17 @@ msgstr "ディレクトリを選択"
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:908
 #, no-c-format
 msgid "Add all files to the current multiplex settings"
-msgstr "すべてのファイルを現在のマルチプレクス設定に追加"
+msgstr "すべてのファイルを現在の多重化設定に追加"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:909
 #, no-c-format
 msgid "Create one new multiplex settings tab and add all files there"
-msgstr "新しいマルチプレクス設定タブを1つ作成し、すべてのファイルを追加"
+msgstr "新しい多重化設定タブを1つ作成し、すべてのファイルを追加"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:910
 #, no-c-format
 msgid "Create one new multiplex settings tab for each file"
-msgstr "ファイルごとに新しいマルチプレクス設定タブを作成"
+msgstr "ファイルごとに新しい多重化設定タブを作成"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:928
 #, no-c-format
@@ -13863,7 +13860,7 @@ msgstr "すべてのディレクトリのファイルを 1つのリストとし�
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:929
 #, no-c-format
 msgid "Create a new multiplex settings tab for each directory"
-msgstr "ディレクトリごとに新しいマルチプレクス設定タブを作成"
+msgstr "ディレクトリごとに新しい多重化設定タブを作成"
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:940
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:1103
@@ -14077,17 +14074,17 @@ msgstr "使用方法と例"
 #: src/mkvtoolnix-gui/main_window/prefs_run_program_widget.cpp:125
 #, no-c-format
 msgid "The command line here uses Unix-style shell escaping via the backslash character even on Windows."
-msgstr "ここで設定するコマンドラインは、Windows 上でも円記号を使用した Unix 式シェルのエスケープを使用します。"
+msgstr "ここで設定するコマンドラインは、Windows 上でもバックスラッシュを使用した Unix 式シェルのエスケープを使用します。"
 
 #: src/mkvtoolnix-gui/main_window/prefs_run_program_widget.cpp:126
 #, no-c-format
 msgid "This means that either backslashes must be doubled or the whole argument must be enclosed in single quotes."
-msgstr "つまり、円記号を二重にするか、全体の引数をシングルクオートで囲むかのどちらかが必要となります。"
+msgstr "つまり、バックスラッシュを二重にするか、全体の引数をシングルクオートで囲むかのどちらかが必要となります。"
 
 #: src/mkvtoolnix-gui/main_window/prefs_run_program_widget.cpp:128
 #, no-c-format
 msgid "Note that on Windows forward slashes can be used instead of backslashes in path names, too."
-msgstr "Windows ではパス名で円記号の代わりにスラッシュも使用することができます。"
+msgstr "Windows ではパス名でバックスラッシュの代わりにスラッシュも使用することができます。"
 
 #: src/mkvtoolnix-gui/main_window/prefs_run_program_widget.cpp:130
 #: src/mkvtoolnix-gui/main_window/prefs_run_program_widget.cpp:142
@@ -14103,12 +14100,12 @@ msgstr "たとえアプリケーションが GUI と同じフォルダーに存�
 #: src/mkvtoolnix-gui/main_window/prefs_run_program_widget.cpp:138
 #, no-c-format
 msgid "Start file types other than executable files via cmd.exe."
-msgstr "実行ファイル以外のファイルタイプである場合は cmd.exe を経由して書き始めてください。"
+msgstr "実行ファイル以外のファイルタイプである場合は cmd.exe を経由して起動してください。"
 
 #: src/mkvtoolnix-gui/main_window/prefs_run_program_widget.cpp:140
 #, no-c-format
 msgid "Start file types other than executable files via xdg-open."
-msgstr "実行ファイル以外のファイルタイプである場合は xdg-open を経由して書き始めてください。"
+msgstr "実行ファイル以外のファイルタイプである場合は xdg-open を経由して起動してください。"
 
 #: src/mkvtoolnix-gui/main_window/prefs_run_program_widget.cpp:146
 #, no-c-format
@@ -14258,7 +14255,7 @@ msgstr "終了コード(0 : OK、1 : 警告が発生、2 : エラーが発生)"
 #: src/mkvtoolnix-gui/main_window/prefs_run_program_widget.cpp:297
 #, no-c-format
 msgid "Variables for multiplex jobs"
-msgstr "マルチプレクサジョブ用の変数"
+msgstr "多重化ジョブ用の変数"
 
 #: src/mkvtoolnix-gui/main_window/prefs_run_program_widget.cpp:298
 #, no-c-format
@@ -14288,7 +14285,7 @@ msgstr "入力ファイルの絶対パス"
 #: src/mkvtoolnix-gui/main_window/prefs_run_program_widget.cpp:303
 #, no-c-format
 msgid "Chapter file's absolute path"
-msgstr "チャプターファイルの絶対パス"
+msgstr "チャプタファイルの絶対パス"
 
 #: src/mkvtoolnix-gui/main_window/prefs_run_program_widget.cpp:305
 #, no-c-format
@@ -14308,7 +14305,7 @@ msgstr "MKVToolNix GUI のインストールディレクトリ"
 #: src/mkvtoolnix-gui/main_window/prefs_run_program_widget.cpp:376
 #, no-c-format
 msgid "example values from the current multiplexer tab"
-msgstr "現在のマルチプレクサタブのサンプル値"
+msgstr "現在の多重化ツールのタブのサンプル値"
 
 #: src/mkvtoolnix-gui/main_window/prefs_run_program_widget.cpp:478
 #, no-c-format
@@ -14388,17 +14385,17 @@ msgstr "'ソースファイルを追加'で複数のファイルを追加"
 #: src/mkvtoolnix-gui/merge/adding_appending_files_dialog.cpp:30
 #, no-c-format
 msgid "What do you want to do with the files?"
-msgstr "これらのファイルに対して何を行いますか？"
+msgstr "これらのファイルに対して何を行いますか?"
 
 #: src/mkvtoolnix-gui/merge/adding_directories_dialog.cpp:48
 #, no-c-format
 msgid "The program can collect all files from all directories in a single list. What happens with that list is determined by how dragging & dropping/copying & pasting files is configured."
-msgstr "プログラムはすべてのディレクトリのファイルを 1つのリストにまとめることができます。このリストに対して何を行うかは、ドラッグ＆ドロップやコピー＆ペーストの設定に従います。"
+msgstr "プログラムはすべてのディレクトリのファイルを 1つのリストにまとめることができます。このリストに対して何を行うかは、ドラッグ&ドロップやコピー&ペーストの設定に従います。"
 
 #: src/mkvtoolnix-gui/merge/adding_directories_dialog.cpp:49
 #, no-c-format
 msgid "For each directory a new multiplex settings tab can be created. All files from that directory will be added to this new tab. The configuration about dragging & dropping/copying & pasting files is ignored in this case."
-msgstr "各ディレクトリごとに新しいマルチプレクサ設定タブを作成することができます。そのディレクトリ内のすべてのファイルは新しいタブに追加されます。この場合、ドラッグ＆ドロップやコピー＆ペーストの設定は無視されます。"
+msgstr "各ディレクトリごとに新しい多重化設定タブを作成することができます。そのディレクトリ内のすべてのファイルは新しいタブに追加されます。この場合、ドラッグ&ドロップやコピー&ペーストの設定は無視されます。"
 
 #: src/mkvtoolnix-gui/merge/additional_command_line_options_dialog.cpp:31
 #, no-c-format
@@ -14408,7 +14405,7 @@ msgstr "mkvmerge が最初の警告の発生後プログラムを停止するよ
 #: src/mkvtoolnix-gui/merge/additional_command_line_options_dialog.cpp:32
 #, no-c-format
 msgid "Selects how mkvmerge calculates timestamps when appending files."
-msgstr "ファイルを連結する際に mkvmerge がタイムスタンプをどのように計算するかを選択します。"
+msgstr "ファイルを追記する際に mkvmerge がタイムスタンプをどのように計算するかを選択します。"
 
 #: src/mkvtoolnix-gui/merge/additional_command_line_options_dialog.cpp:33
 #, no-c-format
@@ -14423,7 +14420,7 @@ msgstr "このオプションには追加の引数「n」が必要です。"
 #: src/mkvtoolnix-gui/merge/additional_command_line_options_dialog.cpp:36
 #, no-c-format
 msgid "Tells mkvmerge to put at most 'n' data blocks into each cluster."
-msgstr "mkvemerge が最大でn個のデータブロックを各クラスタに格納するようにします。"
+msgstr "mkvmerge が最大でn個のデータブロックを各クラスタに格納するようにします。"
 
 #: src/mkvtoolnix-gui/merge/additional_command_line_options_dialog.cpp:37
 #, no-c-format
@@ -14475,7 +14472,7 @@ msgstr "mkvmerge が各トラックの統計情報が含まれるタグを書き
 #: src/mkvtoolnix-gui/merge/additional_command_line_options_dialog.cpp:45
 #, no-c-format
 msgid "Tells mkvmerge not to write LanguageIETF track header elements and ChapLanguageIETF chapter elements."
-msgstr "mkvmerge に LanguageIETF トラック ヘッダー要素と ChapLanguageIETF チャプター要素を書き込まないように指示します。"
+msgstr "mkvmerge に LanguageIETF トラック ヘッダー要素と ChapLanguageIETF チャプタ要素を書き込まないように指示します。"
 
 #: src/mkvtoolnix-gui/merge/additional_command_line_options_dialog.cpp:46
 #, no-c-format
@@ -14500,7 +14497,7 @@ msgstr "これにより、停電時のデータ損失を防いだり、OS やド
 #: src/mkvtoolnix-gui/merge/additional_command_line_options_dialog.cpp:51
 #, no-c-format
 msgid "The downside is that multiplexing will take longer as mkvmerge will wait until all data has been written to the storage before exiting."
-msgstr "ただし、すべてのデータがストレージに書き込まれるまで mkvmerge が終了を待つため、マルチプレックス処理に時間がかかるという欠点があります。"
+msgstr "ただし、すべてのデータがストレージに書き込まれるまで mkvmerge が終了を待つため、多重化処理に時間がかかるという欠点があります。"
 
 #: src/mkvtoolnix-gui/merge/additional_command_line_options_dialog.cpp:52
 #, no-c-format
@@ -14541,7 +14538,7 @@ msgstr "セグメント情報ヘッダーの「日付」フィールド (UTC ま
 #: src/mkvtoolnix-gui/merge/additional_command_line_options_dialog.cpp:67
 #, no-c-format
 msgid "Forces the timestamp scale factor to the given value."
-msgstr "タイムコードスケール係数を指定された値に強制的に設定します。"
+msgstr "タイムスタンプスケール係数を指定された値に強制的に設定します。"
 
 #: src/mkvtoolnix-gui/merge/additional_command_line_options_dialog.cpp:68
 #, no-c-format
@@ -14551,12 +14548,12 @@ msgstr "1000 から 10000000 までの値、またはマジック値である -1
 #: src/mkvtoolnix-gui/merge/additional_command_line_options_dialog.cpp:69
 #, no-c-format
 msgid "Normally mkvmerge will use a value of 1000000 which means that timestamps and durations will have a precision of 1ms."
-msgstr "通常 mkvmerge は、タイムコードや継続時間が 1ms の精度を持つことを意味する 1000000 という値を使用します。"
+msgstr "通常 mkvmerge は、タイムスタンプや継続時間が 1ms の精度を持つことを意味する 1000000 という値を使用します。"
 
 #: src/mkvtoolnix-gui/merge/additional_command_line_options_dialog.cpp:70
 #, no-c-format
 msgid "For files that will not contain a video track but at least one audio track mkvmerge will automatically choose a timestamp scale factor so that all timestamps and durations have a precision of one sample."
-msgstr "ビデオトラックは含まないが 1つ以上のオーディオトラックを含むファイルに対しては mkvmerge は自動的に、全てのタイムコードと継続時間が1サンプル単位の精度を持つようにタイムコードのスケール係数を選択します。"
+msgstr "ビデオトラックは含まないが 1つ以上のオーディオトラックを含むファイルに対しては mkvmerge は自動的に、全てのタイムスタンプと継続時間が1サンプル単位の精度を持つようにタイムスタンプのスケール係数を選択します。"
 
 #: src/mkvtoolnix-gui/merge/additional_command_line_options_dialog.cpp:71
 #, no-c-format
@@ -14566,7 +14563,7 @@ msgstr "これによりオーバーヘッドは大きくなりますが、正確
 #: src/mkvtoolnix-gui/merge/additional_command_line_options_dialog.cpp:72
 #, no-c-format
 msgid "If the magical value -1 is used then mkvmerge will use sample precision even if a video track is present."
-msgstr "マジック値である -1 を使用する とmkvmerge は、ビデオトラックが存在していてもサンプル単位の精度を使用します。"
+msgstr "マジック値である -1 を使用すると mkvmerge は、ビデオトラックが存在していてもサンプル単位の精度を使用します。"
 
 #: src/mkvtoolnix-gui/merge/additional_command_line_options_dialog.cpp:75
 #, no-c-format
@@ -14654,7 +14651,7 @@ msgstr "名前が '%1' の添付ファイルは既に存在しています。"
 #: src/mkvtoolnix-gui/merge/attachments.cpp:259
 #, no-c-format
 msgid "Do you really want to add '%1' as another attachment?"
-msgstr "本当に '%1' を別の添付ファイルとして追加しますか？"
+msgstr "本当に '%1' を別の添付ファイルとして追加しますか?"
 
 #: src/mkvtoolnix-gui/merge/attachments.cpp:261
 #, no-c-format
@@ -14741,7 +14738,7 @@ msgstr "エスケープを行わない"
 #: src/mkvtoolnix-gui/merge/input.cpp:555
 #, no-c-format
 msgid "Right-click to add, append and remove files"
-msgstr "ファイルの追加、追加結合、削除を行うには右クリックしてください"
+msgstr "ファイルの追加、追記、削除を行うには右クリックしてください"
 
 #: src/mkvtoolnix-gui/merge/input.cpp:556
 #, no-c-format
@@ -14838,7 +14835,7 @@ msgstr "このトラックのタイムスタンプに係数を乗じます。"
 #: src/mkvtoolnix-gui/merge/output.cpp:229
 #, no-c-format
 msgid "The value can be given either as a floating point number (e.g. 12.345) or a fraction of numbers (e.g. 123/456.78)."
-msgstr "値は浮動小数点数 (例 ：12.345) または数値の分数 (例 ：123/456.78) として指定できます。"
+msgstr "値は浮動小数点数 (例 :12.345) または数値の分数 (例 :123/456.78) として指定できます。"
 
 #: src/mkvtoolnix-gui/merge/input.cpp:593
 #, no-c-format
@@ -14891,7 +14888,7 @@ msgstr "Matroska コンテナフォーマットはビデオトラックの表示
 #: src/mkvtoolnix-gui/merge/input.cpp:610
 #, no-c-format
 msgid "This option tells mkvmerge the display aspect ratio to use when it calculates the display width/height."
-msgstr "このオプション はmkvemerge に表示する幅・高さを計算する際に使用すべき表示アスペクト比を指示します。"
+msgstr "このオプションは mkvmerge に表示する幅・高さを計算する際に使用すべき表示アスペクト比を指示します。"
 
 #: src/mkvtoolnix-gui/merge/input.cpp:611
 #: src/mkvtoolnix-gui/merge/input.cpp:617
@@ -14963,7 +14960,7 @@ msgstr "MP4 ファイルや Matroska ファイル等の他のコンテナフォ�
 #: src/mkvtoolnix-gui/merge/input.cpp:641
 #, no-c-format
 msgid "Drops all HD extensions from an audio track and keeps only its lossy core."
-msgstr "オーディオ トラックからすべての HD 拡張機能を削除し、ロスレス コアのみを保持します。"
+msgstr "オーディオ トラックからすべての HD 拡張機能を削除し、非可逆コアのみを保持します。"
 
 #: src/mkvtoolnix-gui/merge/input.cpp:642
 #, no-c-format
@@ -14993,7 +14990,7 @@ msgstr "このオプションは特定の状況でのみ必要となります :"
 #: src/mkvtoolnix-gui/merge/input.cpp:651
 #, no-c-format
 msgid "for subtitle files that do not use a byte order marker (BOM) and that are not encoded in the system's current character set (%1)"
-msgstr "字幕ファイルがバイトオーダーマーク(BOM)を使用せず、またシステムの現在の文字セット(%1 エンコードされてもいない場合"
+msgstr "字幕ファイルがバイトオーダーマーク(BOM)を使用せず、またシステムの現在の文字セット(%1)でエンコードされてもいない場合"
 
 #: src/mkvtoolnix-gui/merge/input.cpp:652
 #, no-c-format
@@ -15003,7 +15000,7 @@ msgstr "mkvmerge が文字セットを正しく検出できない、チャプタ
 #: src/mkvtoolnix-gui/merge/input.cpp:655
 #, no-c-format
 msgid "Selects for which blocks mkvmerge will produce index entries ( = cue entries)."
-msgstr "mkvmerge がインデックスエントリ(＝キューエントリ)をどのブロックに生成するかを指定します。"
+msgstr "mkvmerge がインデックスエントリ(=キューエントリ)をどのブロックに生成するかを指定します。"
 
 #: src/mkvtoolnix-gui/merge/input.cpp:656
 #, no-c-format
@@ -15028,7 +15025,7 @@ msgstr "文字列「<TID>」が存在する部分は、全てそのトラック�
 #: src/mkvtoolnix-gui/merge/input.cpp:1417
 #, no-c-format
 msgid "Select timestamp file"
-msgstr "タイムコードファイルを選択してください"
+msgstr "タイムスタンプファイルを選択してください"
 
 #: src/mkvtoolnix-gui/merge/input.cpp:1429
 #: src/mkvtoolnix-gui/merge/output.cpp:468
@@ -15045,7 +15042,7 @@ msgstr "XML タグファイル"
 #: src/mkvtoolnix-gui/merge/input.cpp:1564
 #, no-c-format
 msgid "Append media files"
-msgstr "メディアファイルを追加結合する"
+msgstr "メディアファイルを追記する"
 
 #: src/mkvtoolnix-gui/merge/input.cpp:1564
 #, no-c-format
@@ -15055,7 +15052,7 @@ msgstr "メディアファイルを追加"
 #: src/mkvtoolnix-gui/merge/input.cpp:1676
 #, no-c-format
 msgid "Unable to append files"
-msgstr "ファイルを追加結合できません"
+msgstr "ファイルを追記できません"
 
 #: src/mkvtoolnix-gui/merge/input.cpp:1676
 #, no-c-format
@@ -15083,7 +15080,7 @@ msgstr[0] "MediaInfo でファイルを開く(&M)"
 #, no-c-format
 msgid "Select all &items from selected file"
 msgid_plural "Select all &items from selected files"
-msgstr[0] "選択したファイルからすべてのアイテムを選択(&I)"
+msgstr[0] "選択したファイルからすべての項目を選択(&I)"
 
 #: src/mkvtoolnix-gui/merge/input.cpp:1781
 #, no-c-format
@@ -15101,7 +15098,7 @@ msgstr "ファイルを追加(&A)"
 #: src/mkvtoolnix-gui/merge/input.cpp:1796
 #, no-c-format
 msgid "A&ppend files"
-msgstr "ファイルを追加結合する(&A)"
+msgstr "ファイルを追記する(&A)"
 
 #: src/mkvtoolnix-gui/merge/input.cpp:1797
 #: src/mkvtoolnix-gui/merge/input.cpp:1798
@@ -15140,14 +15137,14 @@ msgid "&Disable all items"
 msgstr "すべての項目を無効にする(&D)"
 
 #: src/mkvtoolnix-gui/merge/input.cpp:1808
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "E&nable all items from same source file"
-msgstr "選択したファイルからすべてのアイテムを選択(&I)"
+msgstr "同じソースファイルに含まれるすべての項目を有効にする(&N)"
 
 #: src/mkvtoolnix-gui/merge/input.cpp:1809
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "D&isable all items from same source file"
-msgstr "選択したファイルからすべてのアイテムを選択(&I)"
+msgstr "同じソースファイルに含まれるすべての項目を無効にする(&I)"
 
 #: src/mkvtoolnix-gui/merge/input.cpp:1815
 #: src/mkvtoolnix-gui/merge/input.cpp:1820
@@ -15159,13 +15156,13 @@ msgstr "終了後に設定をそのまま残します(&L)。"
 #: src/mkvtoolnix-gui/merge/input.cpp:1821
 #, no-c-format
 msgid "Afterwards create &new multiplex settings and close the current ones."
-msgstr "その後、新しいマルチプレックス設定を作成し、現在の設定を閉じる(&N)。"
+msgstr "その後、新しい多重化設定を作成し、現在の設定を閉じる(&N)。"
 
 #: src/mkvtoolnix-gui/merge/input.cpp:1817
 #: src/mkvtoolnix-gui/merge/input.cpp:1822
 #, no-c-format
 msgid "Afterwards &close the current multiplex settings."
-msgstr "その後、現在のマルチプレックス設定を閉じる(&C)。"
+msgstr "その後、現在の多重化設定を閉じる(&C)。"
 
 #: src/mkvtoolnix-gui/merge/input.cpp:1818
 #: src/mkvtoolnix-gui/merge/input.cpp:1823
@@ -15278,7 +15275,7 @@ msgstr "フレーム/フィールド番号後"
 #: src/mkvtoolnix-gui/merge/output.cpp:168
 #, no-c-format
 msgid "Before chapters"
-msgstr "チャプター前"
+msgstr "チャプタ前"
 
 #: src/mkvtoolnix-gui/merge/output.cpp:180
 #, no-c-format
@@ -15293,7 +15290,7 @@ msgstr "出力ファイルの複数のファイルへの分割を有効化しま
 #: src/mkvtoolnix-gui/merge/output.cpp:184
 #, no-c-format
 msgid "You can split based on the amount of time passed, based on timestamps, on frame/field numbers or on chapter numbers."
-msgstr "分割はプログラムに渡された時間、タイムスタンプ、フレーム・フィールド番号、またはチャプタ番号を基に行うことができます。"
+msgstr "分割は経過時間、タイムスタンプ、フレーム・フィールド番号、またはチャプタ番号を基に行うことができます。"
 
 #: src/mkvtoolnix-gui/merge/output.cpp:187
 #, no-c-format
@@ -15369,7 +15366,7 @@ msgstr "XML チャプタファイルではこのオプションは無視され�
 #: src/mkvtoolnix-gui/merge/output.cpp:212
 #, no-c-format
 msgid "The language set here is also used when chapters are generated."
-msgstr "ここ指定した言語はチャプタ生成の際にも使用されます。"
+msgstr "ここで指定した言語はチャプタ生成の際にも使用されます。"
 
 #: src/mkvtoolnix-gui/merge/output.cpp:216
 #, no-c-format
@@ -15424,12 +15421,12 @@ msgstr "以下のモードがサポートされています :"
 #: src/mkvtoolnix-gui/merge/output.cpp:234
 #, no-c-format
 msgid "When appending: one chapter is created at the start and one whenever a file is appended."
-msgstr "追加結合時 : 開始時点にチャプタが作成され、ファイルが追加結合された時点にもチャプタが作成されます。"
+msgstr "追記時 : 開始時点にチャプタが作成され、ファイルが追記された時点にもチャプタが作成されます。"
 
 #: src/mkvtoolnix-gui/merge/output.cpp:235
 #, no-c-format
 msgid "In fixed intervals: chapters are created in fixed intervals, e.g. every 30 seconds."
-msgstr "一定間隔 : チャプターは一定間隔 (例 : 30秒ごと)に作成されます。"
+msgstr "一定間隔 : チャプタは一定間隔 (例 : 30秒ごと)に作成されます。"
 
 #: src/mkvtoolnix-gui/merge/output.cpp:236
 #, no-c-format
@@ -15464,7 +15461,7 @@ msgstr "タグは使用することができますが、チャプタは使用す
 #: src/mkvtoolnix-gui/merge/output.cpp:246
 #, no-c-format
 msgid "The DocType header item is changed to \"webm\"."
-msgstr "DocType ヘッダアイテムは「webm」に変更されます。"
+msgstr "DocType ヘッダ項目は「webm」に変更されます。"
 
 #: src/mkvtoolnix-gui/merge/output.cpp:249
 #, no-c-format
@@ -15520,7 +15517,7 @@ msgstr "例 : 01:00:00 (一時間後)や 1800s(1800秒後)。"
 #: src/mkvtoolnix-gui/merge/output.cpp:283
 #, no-c-format
 msgid "Timestamps:"
-msgstr "タイムコード :"
+msgstr "タイムスタンプ :"
 
 #: src/mkvtoolnix-gui/merge/output.cpp:285
 #, no-c-format
@@ -15545,7 +15542,7 @@ msgstr "ナノ秒の数値「nnnnnnnnn」に 9桁まで指定することがで�
 #: src/mkvtoolnix-gui/merge/output.cpp:292
 #, no-c-format
 msgid "If two or more timestamps are used then you have to separate them with commas."
-msgstr "2つ以上のタイムコードを使用する場合はコンマで区切る必要があります。"
+msgstr "2つ以上のタイムスタンプを使用する場合はコンマで区切る必要があります。"
 
 #: src/mkvtoolnix-gui/merge/output.cpp:293
 #, no-c-format
@@ -15555,7 +15552,7 @@ msgstr "フォーマットを混ぜることも可能です。"
 #: src/mkvtoolnix-gui/merge/output.cpp:294
 #, no-c-format
 msgid "Examples: 01:00:00,01:30:00 (after one hour and after one hour and thirty minutes) or 180s,300s,00:10:00 (after three, five and ten minutes)."
-msgstr "例 : 01:00:00、01:30:00 (1時間後、1時間30分後)または 180s、300s、00:10:00 (3秒後、5分後、10分後)。"
+msgstr "例 : 01:00:00、01:30:00 (1時間後、1時間30分後)または 180s、300s、00:10:00 (3分後、5分後、10分後)。"
 
 #: src/mkvtoolnix-gui/merge/output.cpp:297
 #: src/mkvtoolnix-gui/merge/output.cpp:306
@@ -15566,22 +15563,22 @@ msgstr "部分 :"
 #: src/mkvtoolnix-gui/merge/output.cpp:298
 #, no-c-format
 msgid "A comma-separated list of timestamp ranges of content to keep."
-msgstr "保持する内容のタイムコードの範囲の、コンマで区切られたリストです。"
+msgstr "保持する内容のタイムスタンプの範囲の、コンマで区切られたリストです。"
 
 #: src/mkvtoolnix-gui/merge/output.cpp:300
 #, no-c-format
 msgid "Each range consists of a start and end timestamp with a '-' in the middle, e.g. '00:01:15-00:03:20'."
-msgstr "各範囲は、'-'を真ん中に置いた開始点と終了点のタイムコードで構成されます、例 : '00:01:15-00:03:20'。"
+msgstr "各範囲は、'-'を真ん中に置いた開始点と終了点のタイムスタンプで構成されます、例 : '00:01:15-00:03:20'。"
 
 #: src/mkvtoolnix-gui/merge/output.cpp:301
 #, no-c-format
 msgid "If a start timestamp is left out then the previous range's end timestamp is used, or the start of the file if there was no previous range."
-msgstr "開始点のタイムコードがなかった場合は、その前の範囲の終了点のタイムコードが使われるか、もしくはその前の範囲がなかった場合はファイルの開始点が使われます。"
+msgstr "開始点のタイムスタンプがなかった場合は、その前の範囲の終了点のタイムスタンプが使われるか、もしくはその前の範囲がなかった場合はファイルの開始点が使われます。"
 
 #: src/mkvtoolnix-gui/merge/output.cpp:303
 #, no-c-format
 msgid "If a range's start timestamp is prefixed with '+' then its content will be written to the same file as the previous range. Otherwise a new file will be created for this range."
-msgstr "ある範囲の開始点のタイムコードに'+'の接頭辞がついていた場合、その内容はその前の範囲と同じファイルに書きこまれます。そうでなければ、この範囲のために新しいファイルが作成されます。"
+msgstr "ある範囲の開始点のタイムスタンプに'+'の接頭辞がついていた場合、その内容はその前の範囲と同じファイルに書きこまれます。そうでなければ、この範囲のために新しいファイルが作成されます。"
 
 #: src/mkvtoolnix-gui/merge/output.cpp:308
 #, no-c-format
@@ -15663,7 +15660,7 @@ msgstr "全てのチャプタを選択する'all'という単語か、このチ�
 #: src/mkvtoolnix-gui/merge/output.cpp:340
 #, no-c-format
 msgid "Splitting will occur right before the first key frame whose timestamp is equal to or bigger than the start timestamp for the chapters whose numbers are listed."
-msgstr "番号が列挙されているチャプタの開始点のタイムコードと等しいか、それより大きいタイムコードの最初のキーフレーム直前で分割が行われます。"
+msgstr "番号が列挙されているチャプタの開始点のタイムスタンプと等しいか、それより大きいタイムスタンプの最初のキーフレーム直前で分割が行われます。"
 
 #: src/mkvtoolnix-gui/merge/output.cpp:342
 #, no-c-format
@@ -15693,7 +15690,7 @@ msgstr "チャプタファイルを選択"
 #: src/mkvtoolnix-gui/merge/output.cpp:842
 #, no-c-format
 msgid "unnamed"
-msgstr "名前をつけてください"
+msgstr "無名"
 
 #: src/mkvtoolnix-gui/merge/select_disc_library_information_dialog.cpp:23
 #, no-c-format
@@ -15774,17 +15771,17 @@ msgstr "MKVToolNix GUI 設定ファイル"
 #: src/mkvtoolnix-gui/merge/tab.cpp:441
 #, no-c-format
 msgid "Cannot start multiplexing"
-msgstr "マルチプレクシングを開始できません"
+msgstr "多重化を開始できません"
 
 #: src/mkvtoolnix-gui/merge/tab.cpp:429
 #, no-c-format
 msgid "You have to set the destination file name before you can start multiplexing or add a job to the job queue."
-msgstr "ジョブを追加したりマルチプレクシングを開始する前に、出力ファイル名を設定する必要があります。"
+msgstr "ジョブを追加したり多重化を開始する前に、出力ファイル名を設定する必要があります。"
 
 #: src/mkvtoolnix-gui/merge/tab.cpp:441
 #, no-c-format
 msgid "The destination file name is invalid and must be fixed before you can start multiplexing or add a job to the job queue."
-msgstr "出力ファイル名が無効です。ジョブを追加したりマルチプレクシングを開始する前に修正してください。"
+msgstr "出力ファイル名が無効です。ジョブを追加したり多重化を開始する前に修正してください。"
 
 #: src/mkvtoolnix-gui/merge/tab.cpp:515
 #, no-c-format
@@ -15794,12 +15791,12 @@ msgstr "音声トラックなしでファイルを作成"
 #: src/mkvtoolnix-gui/merge/tab.cpp:517
 #, no-c-format
 msgid "With the current multiplex settings the destination file will not contain an audio track."
-msgstr "現在のマルチプレクシング設定では、出力ファイルに音声トラックは含まれません。"
+msgstr "現在の多重化設定では、出力ファイルに音声トラックは含まれません。"
 
 #: src/mkvtoolnix-gui/merge/tab.cpp:518
 #, no-c-format
 msgid "Do you want to continue?"
-msgstr "続行しますか？"
+msgstr "続行しますか?"
 
 #: src/mkvtoolnix-gui/merge/tab.cpp:519
 #, no-c-format
@@ -15824,27 +15821,27 @@ msgstr "ジョブをキューに追加できませんでした"
 #: src/mkvtoolnix-gui/merge/tool.cpp:351
 #, no-c-format
 msgid "Drag & drop files here to add all of them to the current multiplex settings."
-msgstr "ここにファイルをドラッグ＆ドロップすると、すべて現在のマルチプレクシング設定に追加されます。"
+msgstr "ここにファイルをドラッグ&ドロップすると、すべて現在の多重化設定に追加されます。"
 
 #: src/mkvtoolnix-gui/merge/tool.cpp:352
 #, no-c-format
 msgid "Drag & drop files here to create a new multiplex settings tab & add all files there."
-msgstr "ここにファイルをドラッグ＆ドロップすると、新しいマルチプレクシング設定タブを作成し、すべてのファイルをそこに追加します。"
+msgstr "ここにファイルをドラッグ&ドロップすると、新しい多重化設定タブを作成し、すべてのファイルをそこに追加します。"
 
 #: src/mkvtoolnix-gui/merge/tool.cpp:353
 #, no-c-format
 msgid "Drag & drop files here to create a new multiplex settings tab per dropped file & add one file to each new tab."
-msgstr "ここにファイルをドラッグ＆ドロップすると、ファイルごとに新しいマルチプレクシング設定タブを作成し、それぞれのタブに1つずつファイルを追加します。"
+msgstr "ここにファイルをドラッグ&ドロップすると、ファイルごとに新しい多重化設定タブを作成し、それぞれのタブに1つずつファイルを追加します。"
 
 #: src/mkvtoolnix-gui/merge/tool.cpp:354
 #, no-c-format
 msgid "Drag & drop image files here to attach them as cover images to be used by players."
-msgstr "ここに画像ファイルをドラッグ＆ドロップすると、プレイヤーで使用するカバー画像として添付されます。"
+msgstr "ここに画像ファイルをドラッグ&ドロップすると、プレイヤーで使用するカバー画像として添付されます。"
 
 #: src/mkvtoolnix-gui/merge/tool.cpp:355
 #, no-c-format
 msgid "Drag & drop image files here to attach them as general attachments."
-msgstr "ここに画像ファイルをドラッグ＆ドロップすると、一般添付ファイルとして追加されます。"
+msgstr "ここに画像ファイルをドラッグ&ドロップすると、一般添付ファイルとして追加されます。"
 
 #: src/mkvtoolnix-gui/merge/tool.cpp:384
 #, no-c-format
@@ -15864,7 +15861,7 @@ msgstr "変更済み設定を閉じる"
 #: src/mkvtoolnix-gui/merge/tool.cpp:486
 #, no-c-format
 msgid "The multiplex settings creating \"%1\" have been modified. Do you really want to close? All changes will be lost."
-msgstr "「%1」を作成中のマルチプレクシング設定が変更されています。本当に閉じますか？すべての変更内容は失われます。"
+msgstr "「%1」を作成中の多重化設定が変更されています。本当に閉じますか?すべての変更内容は失われます。"
 
 #: src/mkvtoolnix-gui/merge/tool.cpp:487
 #, no-c-format
@@ -15970,7 +15967,7 @@ msgstr "グローバルタグ"
 #: src/mkvtoolnix-gui/merge/track_model.cpp:75
 #, no-c-format
 msgid "Copy item"
-msgstr "アイテムをコピー"
+msgstr "項目をコピー"
 
 #: src/mkvtoolnix-gui/merge/track_model.cpp:81
 #, no-c-format
@@ -16071,13 +16068,13 @@ msgstr "ファイルを解析中です。"
 #: src/propedit/propedit.cpp:31
 #, no-c-format
 msgid "The element was written at the end of the file, but the segment size could not be updated. Therefore the element will not be visible. The process will be aborted. The file has been changed!"
-msgstr "要素はファイルの終端に書き込まれましたが、セグメントサイズを更新できませんでした。そのため要素は不可視となります。処理は中断されます。ファイルは変更されました！"
+msgstr "要素はファイルの終端に書き込まれましたが、セグメントサイズを更新できませんでした。そのため要素は不可視となります。処理は中断されます。ファイルは変更されました!"
 
 #: src/mkvtoolnix-gui/util/kax_analyzer.cpp:69
 #: src/propedit/propedit.cpp:35
 #, no-c-format
 msgid "The meta seek element was written at the end of the file, but the segment size could not be updated. Therefore the element will not be visible. The process will be aborted. The file has been changed!"
-msgstr "メタシーク要素はファイルの終端に書き込まれましたが、セグメントサイズを更新できませんでした。そのため要素は不可視となります。処理は中断されます。ファイルは変更されました！"
+msgstr "メタシーク要素はファイルの終端に書き込まれましたが、セグメントサイズを更新できませんでした。そのため要素は不可視となります。処理は中断されます。ファイルは変更されました!"
 
 #: src/mkvtoolnix-gui/util/kax_analyzer.cpp:74
 #, no-c-format
@@ -16183,7 +16180,7 @@ msgstr "拡張言語サブタグ形式に一度だけ置換"
 #: src/mkvtoolnix-gui/util/language_dialog.cpp:182
 #, no-c-format
 msgid "Always automatically replace with extended language subtags form"
-msgstr "常に拡張言語 サブタグ形式 に自動的に置換する"
+msgstr "常に拡張言語サブタグ形式に自動的に置換する"
 
 #: src/mkvtoolnix-gui/util/language_dialog.cpp:441
 #, no-c-format
@@ -16208,7 +16205,7 @@ msgstr "スクリプト '%1' は非推奨です。"
 #: src/mkvtoolnix-gui/util/language_dialog.cpp:460
 #, no-c-format
 msgid "The script '%1' should not be used for the language '%2' as it is the script the overwhelming majority of documents for this language is written in."
-msgstr "スクリプト '%1' は言語 '%2' には使用すべきではありません。この言語の文書の大多数は別のスクリプトで書かれています。"
+msgstr "スクリプト '%1' は言語 '%2' には使用すべきではありません。この言語の文書は圧倒的多数がこのスクリプトで書かれているためです。"
 
 #: src/mkvtoolnix-gui/util/language_dialog.cpp:466
 #, no-c-format
@@ -16333,7 +16330,7 @@ msgstr "オリジナルフラグを切り替え(&O)"
 #: src/mkvtoolnix-gui/util/modify_tracks_submenu.cpp:111
 #, no-c-format
 msgid "Toggle \"&commentary\" flag"
-msgstr "コメンタリーフラグを切り替え(&C)"
+msgstr "コメントフラグを切り替え(&C)"
 
 #: src/mkvtoolnix-gui/util/modify_tracks_submenu.cpp:112
 #, no-c-format
@@ -16383,7 +16380,7 @@ msgstr "保存"
 #: src/mkvtoolnix-gui/util/widget.cpp:188
 #, no-c-format
 msgid "Select Matroska file to read segment UID from"
-msgstr "セグメント UID を読み込 むMatroska ファイルを選択"
+msgstr "セグメント UID を読み込む Matroska ファイルを選択"
 
 #: src/mkvtoolnix-gui/util/widget.cpp:212
 #, no-c-format
@@ -16429,7 +16426,7 @@ msgstr "実行中のジョブを中断"
 #: src/mkvtoolnix-gui/watch_jobs/tab.cpp:196
 #, no-c-format
 msgid "Do you really want to abort this job?"
-msgstr "本当にこのジョブを中断しますか？"
+msgstr "本当にこのジョブを中断しますか?"
 
 #: src/mkvtoolnix-gui/watch_jobs/tab.cpp:327
 #, no-c-format
@@ -16532,7 +16529,7 @@ msgstr "ALAC"
 #: src/output/p_av1.h:33
 #, no-c-format
 msgid "AV1"
-msgstr "AVI"
+msgstr "AV1"
 
 #: src/output/p_avc.cpp:102
 #, no-c-format, c++-format
@@ -16547,7 +16544,7 @@ msgstr "コーデックのプライベートデータが一致しません。両
 #: src/output/p_avc_es.cpp:44
 #, no-c-format
 msgid "This AVC/H.264 track's timing information indicates that it uses a variable frame rate. However, no default duration nor an external timestamp file has been provided for it, nor does the source container provide timestamps. The resulting timestamps may not be useful.\n"
-msgstr "この AVC・H.264 トラックのタイミング情報は、可変フレームレートを使用していることを示しています。しかし、そのためのデフォルトの継続時間や外部んぼタイムコードファイルが提供されておらず、ソースコンテナもタイムコードを提供していません。その結果生成されるタイムコードは役に立たない可能性があります。\n"
+msgstr "この AVC・H.264 トラックのタイミング情報は、可変フレームレートを使用していることを示しています。しかし、そのためのデフォルトの継続時間や外部のタイムスタンプファイルが提供されておらず、ソースコンテナもタイムスタンプを提供していません。その結果生成されるタイムスタンプは役に立たない可能性があります。\n"
 
 #: src/output/p_avc_es.h:29
 #, no-c-format
@@ -16582,7 +16579,7 @@ msgstr "パケット番号 {0} は無効な FLAC ヘッダを含んでいるた�
 #: src/output/p_generic_video.cpp:70
 #, no-c-format, c++-format
 msgid "The FPS is 0.0 but the reader did not provide a timestamp for a packet. {0}\n"
-msgstr "FPS は 0.0 ですが、リーダはパケットのタイムコードを渡しませんでした。{0}\n"
+msgstr "FPS は 0.0 ですが、リーダはパケットのタイムスタンプを渡しませんでした。{0}\n"
 
 #: src/output/p_generic_video.h:35
 #, no-c-format
@@ -16639,7 +16636,7 @@ msgstr "MPEG-1/2 ビデオ"
 #: src/output/p_mpeg4_p2.cpp:113
 #, no-c-format
 msgid "Cannot convert non-native MPEG4 video frames into native ones if the source container provides neither timestamps nor a number of frames per second.\n"
-msgstr "ソースコンテナがタイムコードも fps も供給しない場合、ネイティブでない MPEG4 ビデオをネイティブに変換することはできません。\n"
+msgstr "ソースコンテナがタイムスタンプも fps も供給しない場合、ネイティブでない MPEG4 ビデオをネイティブに変換することはできません。\n"
 
 #: src/output/p_mpeg4_p2.cpp:174
 #, no-c-format
@@ -16694,7 +16691,7 @@ msgstr "RealAudio"
 #: src/output/p_textsubs.cpp:150
 #, no-c-format, c++-format
 msgid "Ignoring an entry which starts after it ends ({0}).\n"
-msgstr "終端以降に始まるエントリ({0})を無視します。\n"
+msgstr "開始が終了より後のエントリ({0})を無視します。\n"
 
 #: src/output/p_textsubs.h:39
 #, no-c-format
@@ -16760,7 +16757,7 @@ msgstr "スペック '{0}' に一致する添付ファイルがありません�
 #: src/propedit/change.cpp:57
 #, no-c-format, c++-format
 msgid "The name '{0}' is not a valid property name for the current edit specification in '{1}'.\n"
-msgstr "{0} は現在 edit で指定されている {1} で有効なプロパティ名ではありません。\n"
+msgstr "「{0}」は現在 edit で指定されている {1} で有効なプロパティ名ではありません。\n"
 
 #: src/propedit/change.cpp:117
 #, no-c-format, c++-format
@@ -16877,7 +16874,7 @@ msgstr "セクション '{0}' のプロパティの変更が要求されまし�
 #: src/propedit/propedit_cli_parser.cpp:282
 #, no-c-format
 msgid "Track headers"
-msgstr "トラック名"
+msgstr "トラックヘッダー"
 
 #: src/propedit/options.cpp:262
 #, no-c-format, c++-format
@@ -17063,7 +17060,7 @@ msgstr "'filename'からのチャプタを、このファイルのチャプタ�
 #: src/propedit/propedit_cli_parser.cpp:256
 #, no-c-format
 msgid "Set the charset to use when reading chapter files using the simple chapter format"
-msgstr "シンプルチャプタ形式のチャプターファイルを読み込む際に使用する文字セットを設定する"
+msgstr "シンプルチャプタ形式のチャプタファイルを読み込む際に使用する文字セットを設定する"
 
 #: src/propedit/propedit_cli_parser.cpp:257
 #, no-c-format
@@ -17376,7 +17373,9 @@ msgstr "edit で指定された'{0}'に対応するトラックが見つかり�
 #~ msgid "A/52 (aka AC-3)"
 #~ msgstr "A/52(別名 AC-3)"
 
-#~ msgid "AAC files may contain HE-AAC / AAC+ / SBR AAC audio. This can NOT be detected automatically. Therefore you have to specifiy '--aac-is-sbr 0' manually for this input file if the file actually contains SBR AAC. The file will be muxed in the WRONG way otherwise. Also read mkvmerge's documentation.\n"
+#~ msgid ""
+#~ "AAC files may contain HE-AAC / AAC+ / SBR AAC audio. This can NOT be detected automatically. Therefore you have to specifiy '--aac-is-sbr 0' manually for this input file if the file actually contains SBR AAC. The file will be muxed in the WRONG way otherwise. Also read mkvmerge's "
+#~ "documentation.\n"
 #~ msgstr "AAC ファイルは、HE-AAC/AAC+/SBR AAC を含んでいる可能性があります。これは自動検知できません。そのため実際にファイルがこれらを含んでいる場合、'--aac-is-sbr 0'オプションを手動で指定しなければなりません。さもなければ、誤った MUX がなされます。mkvmerge のドキュメントも読んでください。\n"
 
 #~ msgid "About mkvinfo"
@@ -17879,8 +17878,12 @@ msgstr "edit で指定された'{0}'に対応するトラックが見つかり�
 #~ msgid "Ready"
 #~ msgstr "準備完了"
 
-#~ msgid "RealMedia files may contain HE-AAC / AAC+ / SBR AAC audio. In some cases this can NOT be detected automatically. Therefore you have to specifiy '--aac-is-sbr %1%' manually for this input file if the file actually contains SBR AAC. The file will be muxed in the WRONG way otherwise. Also read mkvmerge's documentation.\n"
-#~ msgstr "RealMedia ファイルは HE-AAC/AAC+/SBR AAC オーディオを含んでいることがあります。これは自動で検知できないことがあります。よってこの入力ファイルが実際に SBR AAC を含んでいる場合、手動で'--aac-is-sbr %1%'を指定しなければなりません。でないと間違って MUX されてしまいます。mkvmerge のドキュメントも読んでください。\n"
+#~ msgid ""
+#~ "RealMedia files may contain HE-AAC / AAC+ / SBR AAC audio. In some cases this can NOT be detected automatically. Therefore you have to specifiy '--aac-is-sbr %1%' manually for this input file if the file actually contains SBR AAC. The file will be muxed in the WRONG way otherwise. Also "
+#~ "read mkvmerge's documentation.\n"
+#~ msgstr ""
+#~ "RealMedia ファイルは HE-AAC/AAC+/SBR AAC オーディオを含んでいることがあります。これは自動で検知できないことがあります。よってこの入力ファイルが実際に SBR AAC を含んでいる場合、手動で'--aac-is-sbr %1%'を指定しなければなりません。でないと間違って MUX されてしまいます。mkvmerge のドキュメント"
+#~ "も読んでください。\n"
 
 #~ msgid "Reference block: -%1%.%|2$06d|ms"
 #~ msgstr "参照ブロック : -%1%.%|2$06d|ms"
@@ -17984,8 +17987,12 @@ msgstr "edit で指定された'{0}'に対応するトラックが見つかり�
 #~ msgid "Subtitle tracks:"
 #~ msgstr "字幕トラック :"
 
-#~ msgid "The AVC video track is missing the 'CTTS' atom for frame timestamp offsets. However, AVC/H.264 allows frames to have more than the traditional one (for P frames) or two (for B frames) references to other frames. The timestamps for such frames will be out-of-order, and the 'CTTS' atom is needed for getting the timestamps right. As it is missing the timestamps for this track might be wrong. You should watch the resulting file and make sure that it looks like you expected it to.\n"
-#~ msgstr "この AVC ビデオトラックにはフレームタイムコードを補正する'CTTS' atomがありません。しかし、AVC/H.264 では伝統的な 1つ(Pフレームの場合)もしくは 2つ(Bフレームの場合)より多く他のフレームを参照することが許されています。そのようなフレームのタイムコードは順番通りでないことがあり、'CTTS' atom はタイムコードを補正するために必要です。それが無いため、このトラックのタイムコードは正しくないかもしれません。出力されたファイルを見て期待通りに見えることを確認してください。\n"
+#~ msgid ""
+#~ "The AVC video track is missing the 'CTTS' atom for frame timestamp offsets. However, AVC/H.264 allows frames to have more than the traditional one (for P frames) or two (for B frames) references to other frames. The timestamps for such frames will be out-of-order, and the 'CTTS' atom is "
+#~ "needed for getting the timestamps right. As it is missing the timestamps for this track might be wrong. You should watch the resulting file and make sure that it looks like you expected it to.\n"
+#~ msgstr ""
+#~ "この AVC ビデオトラックにはフレームタイムコードを補正する'CTTS' atomがありません。しかし、AVC/H.264 では伝統的な 1つ(Pフレームの場合)もしくは 2つ(Bフレームの場合)より多く他のフレームを参照することが許されています。そのようなフレームのタイムコードは順番通りでないことがあり、'CTTS' atom はタ"
+#~ "イムコードを補正するために必要です。それが無いため、このトラックのタイムコードは正しくないかもしれません。出力されたファイルを見て期待通りに見えることを確認してください。\n"
 
 #~ msgid "The Matroska file was modified, but the meta seek entry could not be updated. This means that players might have a hard time finding this element. Please use your favorite player to check this file."
 #~ msgstr "Matroska ファイルは修正されましたが、メタシークエントリを更新することができませんでした。これはプレーヤがこの要素を見つけるのにかなり時間がかかることを意味します。好きなプレーヤでこのファイルをチェックしてください。"
