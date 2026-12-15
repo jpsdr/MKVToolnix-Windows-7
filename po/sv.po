@@ -99,7 +99,7 @@ msgstr "phonofilter (EMI)"
 #: src/common/audio_emphasis.cpp:63
 #, no-c-format
 msgid "phono filter (Columbia LP)"
-msgstr "phono filter (Columbia LP)"
+msgstr "phonofilter (Columbia LP)"
 
 #: src/common/audio_emphasis.cpp:64
 #, no-c-format
@@ -222,7 +222,7 @@ msgstr "Språkkoder med fem till åtta bokstäver stöds för närvarande inte."
 #: src/common/bitvalue.cpp:72
 #, no-c-format, c++-format
 msgid "Not a hex digit at position {0}"
-msgstr "Ingen hex-siffra vid position {0}"
+msgstr "Ogiltig hexadecimalsiffra vid position {0}"
 
 #: src/common/bitvalue.cpp:76
 #, no-c-format, c++-format
@@ -237,7 +237,7 @@ msgstr "Saknar en hex-siffra"
 #: src/common/bswap.cpp:27
 #, no-c-format, c++-format
 msgid "The number of bytes to swap isn't divisible by {0}."
-msgstr "Antalet bytes som ska swappas är inte delbart med {0}."
+msgstr "Antalet byte vars ordning ska bytas är inte jämnt delbart med {0}."
 
 #: src/common/chapters/chapters.cpp:59
 #: src/mkvtoolnix-gui/util/settings.cpp:636
@@ -254,7 +254,7 @@ msgstr "Enkel kapitelparser: {0}\n"
 #: src/common/chapters/chapters.cpp:327
 #, no-c-format, c++-format
 msgid "'{0}' is not a CHAPTERxx=... line."
-msgstr "'{0}' är inte en CHAPTERxx=... rad."
+msgstr "'{0}' är inte en rad av typen CHAPTERxx=..."
 
 #: src/common/chapters/chapters.cpp:316
 #, no-c-format, c++-format
@@ -311,17 +311,17 @@ msgstr "XML-kapitelfilen '{0}' innehåller ett fel: {1}\n"
 #: src/common/chapters/cue_parser.cpp:268
 #, no-c-format, c++-format
 msgid "Cue sheet parser: No INDEX entry found for the previous TRACK entry (current line: {0})\n"
-msgstr "Cue sheet parser: Ingen INDEX-post hittades för den föregående TRACK-posten (aktuell rad: {0})\n"
+msgstr "CUE-filtolkaren: Ingen INDEX-post hittades för föregående TRACK-post (aktuell rad: {0})\n"
 
 #: src/common/chapters/cue_parser.cpp:387
 #, no-c-format, c++-format
 msgid "Cue sheet parser: Invalid INDEX entry in line {0}.\n"
-msgstr "Parser för kölappar: Ogiltig INDEX-post i rad {0}.\n"
+msgstr "CUE-filtolkaren: Ogiltig INDEX-post på rad {0}.\n"
 
 #: src/common/chapters/cue_parser.cpp:406
 #, no-c-format, c++-format
 msgid "Cue sheet parser: Invalid INDEX number (got {0}, expected {1}) in line {2}.\n"
-msgstr "Parser för kölappar: Ogiltigt INDEX-nummer (fick {0}, förväntat {1}) i rad {2}.\n"
+msgstr "CUE-filtolkaren: Ogiltigt INDEX-nummer (fick {0}, förväntade {1}) på rad {2}.\n"
 
 #: src/common/chapters/dvd.cpp:133
 #, no-c-format, c++-format
@@ -347,28 +347,28 @@ msgstr "Okänd flagga '{0}'.\n"
 #: src/merge/mkvmerge.cpp:89
 #, no-c-format
 msgid "Increase verbosity."
-msgstr "Öka ordrikedomen."
+msgstr "Öka detaljnivån."
 
 #: src/common/cli_parser.cpp:189
 #: src/merge/mkvmerge.cpp:90
 #, no-c-format
 msgid "Suppress status output."
-msgstr "Undertrycker statusutmatning."
+msgstr "Dölj statusutskrifter."
 
 #: src/common/cli_parser.cpp:190
 #, no-c-format
 msgid "Force the translations for 'code' to be used."
-msgstr "Tvinga översättningarna för \"code\" att användas."
+msgstr "Använd alltid översättningarna för den angivna språkkoden."
 
 #: src/common/cli_parser.cpp:191
 #, no-c-format
 msgid "Charset for strings on the command line"
-msgstr "Teckensnitt för strängar på kommandoraden"
+msgstr "Teckenkodning för strängar på kommandoraden"
 
 #: src/common/cli_parser.cpp:192
 #, no-c-format
 msgid "Output messages in this charset"
-msgstr "Utmatning av meddelanden i denna teckenuppsättning"
+msgstr "Teckenkodning för utmatade meddelanden"
 
 #: src/common/cli_parser.cpp:193
 #, no-c-format
@@ -383,7 +383,7 @@ msgstr "Inaktiverar skrivning av byteordningsmarkörer till textfiler."
 #: src/common/cli_parser.cpp:195
 #, no-c-format
 msgid "Flushes all cached data to storage when closing a file opened for writing."
-msgstr "Flyttar all cachelagrad data till lagringsutrymmet när en fil som öppnats för skrivning stängs."
+msgstr "Skriver all cachelagrad data till lagringsenheten när en fil som öppnats för skrivning stängs."
 
 #: src/common/cli_parser.cpp:196
 #, no-c-format
@@ -393,7 +393,7 @@ msgstr "Programmet avbryts efter att den första varningen har avgetts."
 #: src/common/cli_parser.cpp:197
 #, no-c-format
 msgid "Reads additional command line options from the specified JSON file (see man page)."
-msgstr "Läser ytterligare kommandoradsflaggor från den angivna JSON-filen (se man-sidan)."
+msgstr "Läser in ytterligare kommandoradsalternativ från den angivna JSON-filen (se man-sidan)."
 
 #: src/common/cli_parser.cpp:198
 #: src/mkvtoolnix-gui/gui_cli_parser.cpp:66
@@ -983,7 +983,7 @@ msgstr "Inaktivera användningen av SimpleBlocks i stället för BlockGroups."
 #: src/common/hacks.cpp:46
 #, no-c-format
 msgid "Store changes in CodecPrivate data in CodecState elements instead of the frames."
-msgstr "Lagra ändringar i CodecPrivate-data i CodecState-element istället för i ramarna."
+msgstr "Lagra ändringar i CodecPrivate-data i CodecState-element i stället för i ramarna."
 
 #: src/common/hacks.cpp:47
 #, no-c-format
@@ -1114,12 +1114,12 @@ msgstr "Gör att mkvmerge använder kodek-ID:n A_AC3/BSID9 & A_AC3/BSID10 i stä
 #: src/common/hacks.cpp:73
 #, no-c-format
 msgid "Video frames without a container timestamp (e.g. from elementary stream files) are normally timed by counting fields or frames from the last known timestamp, each timestamp worked out exactly and rounded to the nearest nanosecond."
-msgstr ""
+msgstr "Videobildrutor utan en tidsstämpel i behållaren (till exempel från elementära strömmar) tidsstämplas vanligtvis genom att fält eller bildrutor räknas från den senast kända tidsstämpeln. Varje tidsstämpel beräknas exakt och avrundas till närmaste nanosekund."
 
 #: src/common/hacks.cpp:74
 #, no-c-format
 msgid "If this hack is enabled, mkvmerge adds up frame durations cut to whole nanoseconds as earlier versions did, which makes the timestamps fall slowly behind the stream's own clock."
-msgstr ""
+msgstr "Om den här speciallösningen är aktiverad summerar mkvmerge bildrutornas längder efter att de har kapats till hela nanosekunder, precis som i tidigare versioner. Då hamnar tidsstämplarna gradvis efter strömmens egen klocka."
 
 #: src/common/hacks.cpp:75
 #, no-c-format
@@ -3957,7 +3957,7 @@ msgstr "Ogiltigt format: Åtminstone minuter och sekunder måste anges, men inge
 #: src/common/strings/parsing.cpp:184
 #, no-c-format
 msgid "Invalid format: The last character is a colon or a decimal point instead of a digit"
-msgstr "Ogiltigt format: Det sista tecknet är ett kolon eller en decimalpunkt istället för en siffra"
+msgstr "Ogiltigt format: Det sista tecknet är ett kolon eller en decimalpunkt i stället för en siffra"
 
 #: src/common/strings/parsing.cpp:220
 #, no-c-format, c++-format
@@ -4063,7 +4063,7 @@ msgstr "Högsta tillåtna värde: {0}, faktiskt värde: {1}"
 #: src/common/xml/ebml_converter.cpp:209
 #, no-c-format, c++-format
 msgid "Expected a time in the following format: HH:MM:SS.nnn (HH = hour, MM = minute, SS = second, nnn = millisecond up to nanosecond. You may use up to nine digits for 'n' which would mean nanosecond precision). You may omit the hour as well. Found '{0}' instead. Additional error message: {1}"
-msgstr "Förväntar sig en tid i följande format: HH:MM:SS.nnn (HH = timme, MM = minut, SS = sekund, nnn = millisekund upp till nanosekund. Du kan använda upp till nio siffror för \"n\", vilket skulle betyda nanosekundsprecision). Du kan även utelämna timmen. Hittade '{0}' istället. Ytterligare felmeddelande: {1}"
+msgstr "Förväntar sig en tid i följande format: HH:MM:SS.nnn (HH = timme, MM = minut, SS = sekund, nnn = millisekund upp till nanosekund. Du kan använda upp till nio siffror för \"n\", vilket skulle betyda nanosekundsprecision). Du kan även utelämna timmen. Hittade '{0}' i stället. Ytterligare felmeddelande: {1}"
 
 #: src/common/xml/ebml_converter.cpp:230
 #, no-c-format, c++-format
@@ -4198,7 +4198,7 @@ msgstr "En bifogad fil med ID {0} hittades inte.\n"
 #: src/extract/attachments.cpp:111
 #, no-c-format, c++-format
 msgid "Attachment {0}: neither was a file name to write to given on the command line, nor is one stored in the source file.\n"
-msgstr ""
+msgstr "Bilaga {0}: inget filnamn att skriva till har angetts på kommandoraden eller sparats i källfilen.\n"
 
 #: src/extract/attachments.cpp:113
 #, no-c-format, c++-format
@@ -4816,7 +4816,7 @@ msgstr "Spår {0} med CodecID '{1}' saknar elementet \"bits per sekund (bps)\" o
 #: src/extract/xtr_wav.cpp:137
 #, no-c-format, c++-format
 msgid "The file '{0}' was written as a W64 file instead of WAV as it is bigger than 4 GB and therefore too big to fit into the WAV container.\n"
-msgstr "Filen '{0}' skrevs som en W64-fil istället för WAV eftersom den är större än 4 GB och därför för stor för att passa in i WAV-containern.\n"
+msgstr "Filen '{0}' skrevs som en W64-fil i stället för WAV eftersom den är större än 4 GB och därför för stor för att passa in i WAV-containern.\n"
 
 #: src/extract/xtr_webvtt.cpp:49
 #, no-c-format, c++-format
@@ -5058,7 +5058,7 @@ msgstr "VobSub-undertextspåret {0} innehåller inte sitt index i CodecPrivate-e
 #: src/input/r_matroska.cpp:876
 #, no-c-format
 msgid "A default index and with it default settings for the width, height and color palette will be used instead."
-msgstr "Ett standardindex och därmed standardinställningar för bredd, höjd och färgpalett kommer att användas istället."
+msgstr "Ett standardindex och därmed standardinställningar för bredd, höjd och färgpalett kommer att användas i stället."
 
 #: src/input/r_matroska.cpp:909
 #, no-c-format, c++-format
@@ -6079,7 +6079,7 @@ msgid ""
 msgstr ""
 "  --split parts-frames:start1-slut1[,[+]start2-slut2,...]\n"
 "                           Samma som \"parts:\", men \"startN\"/\"endN\" är ram/\n"
-"                           fältnummer istället för tidsstämplar.\n"
+"                           fältnummer i stället för tidsstämplar.\n"
 
 #: src/merge/mkvmerge.cpp:169
 #, no-c-format
@@ -6372,7 +6372,7 @@ msgid ""
 "  --regenerate-track-uids  Generate new random track UIDs instead of keeping\n"
 "                           existing ones.\n"
 msgstr ""
-"  --regenerate-track-uids  Generera nya slumpmässiga UID:er för spår istället för att behålla\n"
+"  --regenerate-track-uids  Generera nya slumpmässiga UID:er för spår i stället för att behålla\n"
 "                           befintliga.\n"
 
 #: src/merge/mkvmerge.cpp:242
@@ -6545,7 +6545,7 @@ msgid ""
 "                           and the extensions.\n"
 msgstr ""
 "  --reduce-to-core <TID>   Behåller endast kärnan av ljudspår som stöder\n"
-"                           HD-tillägg istället för att kopiera både kärnan\n"
+"                           HD-tillägg i stället för att kopiera både kärnan\n"
 "                           och tilläggen.\n"
 
 #: src/merge/mkvmerge.cpp:290
@@ -7761,7 +7761,7 @@ msgstr "'--attachment-mime-type' saknar MIME-typ.\n"
 #: src/merge/mkvmerge.cpp:2434
 #, no-c-format, c++-format
 msgid "More than one MIME type was given for a single attachment. '{0}' will be discarded and '{1}' used instead.\n"
-msgstr "Mer än en MIME-typ angavs för en enda bilaga. '{0}' kommer att ignoreras och '{1}' kommer att användas istället.\n"
+msgstr "Mer än en MIME-typ angavs för en enda bilaga. '{0}' kommer att ignoreras och '{1}' kommer att användas i stället.\n"
 
 #: src/merge/mkvmerge.cpp:2441
 #, no-c-format
@@ -7771,7 +7771,7 @@ msgstr "'--attachment-name' saknar namnet.\n"
 #: src/merge/mkvmerge.cpp:2444
 #, no-c-format, c++-format
 msgid "More than one name was given for a single attachment. '{0}' will be discarded and '{1}' used instead.\n"
-msgstr "Mer än ett namn har angetts för en och samma bilaga. '{0}' kommer att kasseras och '{1}' kommer att användas istället.\n"
+msgstr "Mer än ett namn har angetts för en och samma bilaga. '{0}' kommer att kasseras och '{1}' kommer att användas i stället.\n"
 
 #: src/merge/mkvmerge.cpp:2451
 #, no-c-format, c++-format
@@ -8081,7 +8081,7 @@ msgstr "Endast partiella append mappningar gavs för filen nr. {0} ('{1}'). Ange
 #: src/merge/output_control.cpp:1015
 #, no-c-format, c++-format
 msgid "No append mapping was given for the file no. {0} ('{1}'). A default mapping of {2} will be used instead. Please keep that in mind if mkvmerge aborts with an error message regarding invalid '--append-to' options.\n"
-msgstr "Ingen append-mappning gavs för filen nr. {0} ('{1}'). En standardmappning på {2} kommer att användas istället. Tänk på detta om mkvmerge avbryter med ett felmeddelande om ogiltiga flaggor för '--append-to'.\n"
+msgstr "Ingen append-mappning gavs för filen nr. {0} ('{1}'). En standardmappning på {2} kommer att användas i stället. Tänk på detta om mkvmerge avbryter med ett felmeddelande om ogiltiga flaggor för '--append-to'.\n"
 
 #: src/merge/output_control.cpp:1029
 #, no-c-format, c++-format
@@ -8411,7 +8411,7 @@ msgstr "För de flesta poster kommer den minsta starttidpunkten för alla kapite
 #: src/mkvtoolnix-gui/chapter_editor/mass_modification_dialog.cpp:76
 #, no-c-format
 msgid "If there is no such chapter, the parent chapter's end timestamp will be used instead."
-msgstr "Om det inte finns något sådant kapitel används istället det överordnade kapitlets sluttidsmarkör."
+msgstr "Om det inte finns något sådant kapitel används i stället det överordnade kapitlets sluttidsmarkör."
 
 #: src/mkvtoolnix-gui/chapter_editor/mass_modification_dialog.cpp:77
 #, no-c-format
@@ -9589,9 +9589,9 @@ msgid "Ctrl+S"
 msgstr "Ctrl+S"
 
 #: src/mkvtoolnix-gui/forms/main_window/main_window.h:660
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "Sav&e && close settings"
-msgstr "&Stäng inställningar"
+msgstr "S&para && stäng inställningarna"
 
 #: src/mkvtoolnix-gui/forms/main_window/main_window.h:661
 #: src/mkvtoolnix-gui/forms/merge/tool.h:440
@@ -9718,7 +9718,7 @@ msgstr "&Spara"
 #: src/mkvtoolnix-gui/forms/main_window/main_window.h:819
 #, no-c-format
 msgid "Sav&e && close"
-msgstr ""
+msgstr "S&para && stäng"
 
 #: src/mkvtoolnix-gui/forms/main_window/main_window.h:697
 #: src/mkvtoolnix-gui/forms/main_window/main_window.h:719
@@ -10666,7 +10666,7 @@ msgstr "När du &släpper filer:"
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2427
 #, no-c-format
 msgid "Show dates && times in &UTC instead of the local time zone"
-msgstr "Visa datum och tid i &UTC istället för den lokala tidszonen"
+msgstr "Visa datum och tid i &UTC i stället för den lokala tidszonen"
 
 #: src/mkvtoolnix-gui/forms/main_window/preferences_dialog.h:2428
 #: src/mkvtoolnix-gui/main_window/main_window.cpp:302
@@ -12949,7 +12949,7 @@ msgstr "Temporära filer kan inte skapas. Ytterligare information: %1"
 #: src/mkvtoolnix-gui/main_window/main_window.cpp:846
 #, no-c-format
 msgid "MKVToolNix GUI acts as a portable application but cannot write to its base directory, '%1'. If it should act as an installed application, remove the file '%2'."
-msgstr "MKVToolNix GUI fungerar som en portabel applikation men kan inte skriva till sin baskatalog, '%1'. Om det ska fungera som en installerad applikation, ta bort filen '%2'."
+msgstr "MKVToolNix GUI fungerar som en portabel program men kan inte skriva till sin baskatalog, '%1'. Om det ska fungera som en installerad program, ta bort filen '%2'."
 
 #: src/mkvtoolnix-gui/main_window/main_window.cpp:856
 #, no-c-format
@@ -13405,7 +13405,7 @@ msgstr "I annat fall visas de på fliken \"Output\"."
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:477
 #, no-c-format
 msgid "When the user drags & drops files from an external application onto the multiplex tool the GUI can take different actions."
-msgstr "När användaren drar och släpper filer från en extern applikation till multiplexverktyget kan det grafiska gränssnittet vidta olika åtgärder."
+msgstr "När användaren drar och släpper filer från en extern program till multiplexverktyget kan det grafiska gränssnittet vidta olika åtgärder."
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:447
 #, no-c-format
@@ -13495,7 +13495,7 @@ msgstr "GUI kan också fråga användaren vad som ska göras varje gång, t.ex. 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:488
 #, no-c-format
 msgid "When the user drags & drops directories from an external application onto the multiplex tool the GUI can take different actions."
-msgstr "När användaren drar och släpper kataloger från en extern applikation till multiplexverktyget kan det grafiska gränssnittet vidta olika åtgärder."
+msgstr "När användaren drar och släpper kataloger från en extern program till multiplexverktyget kan det grafiska gränssnittet vidta olika åtgärder."
 
 #: src/mkvtoolnix-gui/main_window/preferences_dialog.cpp:491
 #, no-c-format
@@ -14141,7 +14141,7 @@ msgstr "Se nedan för exempel."
 #: src/mkvtoolnix-gui/main_window/prefs_run_program_widget.cpp:133
 #, no-c-format
 msgid "Always use full path names even if the application is located in the same directory as the GUI."
-msgstr "Använd alltid fullständiga sökvägsnamn även om applikationen finns i samma katalog som GUI."
+msgstr "Använd alltid fullständiga sökvägsnamn även om programmet finns i samma katalog som GUI."
 
 #: src/mkvtoolnix-gui/main_window/prefs_run_program_widget.cpp:138
 #, no-c-format
@@ -14615,7 +14615,7 @@ msgstr "Om det magiska värdet -1 används kommer mkvmerge att använda sample p
 #: src/mkvtoolnix-gui/merge/additional_command_line_options_dialog.cpp:75
 #, no-c-format
 msgid "Generate new random track UIDs instead of keeping existing ones."
-msgstr "Generera nya slumpmässiga spår UID:er istället för att behålla de befintliga."
+msgstr "Generera nya slumpmässiga spår UID:er i stället för att behålla de befintliga."
 
 #: src/mkvtoolnix-gui/merge/additional_command_line_options_dialog.cpp:76
 #, no-c-format
@@ -15261,7 +15261,7 @@ msgstr "Exekverbar fil hittades inte"
 #: src/mkvtoolnix-gui/merge/input.cpp:2293
 #, no-c-format
 msgid "This function requires the application %1."
-msgstr "Denna funktion kräver applikationen %1."
+msgstr "Denna funktion kräver programmet %1."
 
 #: src/mkvtoolnix-gui/merge/input.cpp:2294
 #, no-c-format
@@ -15276,7 +15276,7 @@ msgstr "Vänligen välj plats nedan."
 #: src/mkvtoolnix-gui/merge/input.cpp:2296
 #, no-c-format
 msgid "You can download the application from the following URL:"
-msgstr "Du kan ladda ner applikationen från följande URL:"
+msgstr "Du kan ladda ner programmet från följande URL:"
 
 #: src/mkvtoolnix-gui/merge/mux_config.cpp:280
 #, no-c-format
@@ -15965,7 +15965,7 @@ msgstr "Dessa behandlas inte som andra källfiler i MKVToolNix."
 #: src/mkvtoolnix-gui/merge/tool.cpp:1169
 #, no-c-format
 msgid "Instead such a file must be set via the 'chapter file' option on the 'output' tab."
-msgstr "Istället måste en sådan fil ställas in via flaggan \"chapter file\" på fliken \"output\"."
+msgstr "I stället måste en sådan fil ställas in via flaggan \"chapter file\" på fliken \"output\"."
 
 #: src/mkvtoolnix-gui/merge/tool.cpp:1170
 #: src/mkvtoolnix-gui/merge/tool.cpp:1185
@@ -15987,7 +15987,7 @@ msgstr "Filen '%1' innehåller segmentinformation."
 #: src/mkvtoolnix-gui/merge/tool.cpp:1184
 #, no-c-format
 msgid "Instead such a file must be set via the 'segment info' option on the 'output' tab."
-msgstr "Istället måste en sådan fil ställas in via flaggan \"segmentinfo\" på fliken \"output\"."
+msgstr "I stället måste en sådan fil ställas in via flaggan \"segmentinfo\" på fliken \"output\"."
 
 #: src/mkvtoolnix-gui/merge/tool.cpp:1195
 #, no-c-format
@@ -16002,7 +16002,7 @@ msgstr "Filen '%1' innehåller taggar."
 #: src/mkvtoolnix-gui/merge/tool.cpp:1199
 #, no-c-format
 msgid "Instead such a file must be set via the 'global tags' option on the 'output' tab."
-msgstr "Istället måste en sådan fil ställas in via flaggan \"global tags\" på fliken \"output\"."
+msgstr "I stället måste en sådan fil ställas in via flaggan \"global tags\" på fliken \"output\"."
 
 #: src/mkvtoolnix-gui/merge/tool.cpp:1215
 #, no-c-format
