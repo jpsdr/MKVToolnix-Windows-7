@@ -2592,6 +2592,12 @@ int avi_parse_input_file(avi_t *AVI, int getIndex)
 	    a += 4; a += 4; a += 4;
 
 	    if (AVI->video_superindex->bIndexSubType != 0) {fprintf(stderr, "Invalid Header, bIndexSubType != 0\n"); }
+
+	    if (AVI->video_superindex->wLongsPerEntry != 4) {
+		fprintf(stderr, "Invalid Header, wLongsPerEntry != 4\n");
+		free(hdrl_data);
+		ERR_EXIT(AVI_ERR_INVALID_SUPERINDEX);
+	    }
 	    
 	    AVI->video_superindex->aIndex = 
 	       safecalloc(1, safemulu(sizeof(uint32_t) * AVI->video_superindex->wLongsPerEntry, AVI->video_superindex->nEntriesInUse));
@@ -2645,6 +2651,12 @@ int avi_parse_input_file(avi_t *AVI, int getIndex)
 	    a += 4; a += 4; a += 4;
 
 	    if (AVI->track[AVI->aptr].audio_superindex->bIndexSubType != 0) {fprintf(stderr, "Invalid Header, bIndexSubType != 0\n"); }
+
+	    if (AVI->track[AVI->aptr].audio_superindex->wLongsPerEntry != 4) {
+		fprintf(stderr, "Invalid Header, wLongsPerEntry != 4\n");
+		free(hdrl_data);
+		ERR_EXIT(AVI_ERR_INVALID_SUPERINDEX);
+	    }
 	    
 	    AVI->track[AVI->aptr].audio_superindex->aIndex = 
 	       safecalloc(1, safemulu(sizeof (uint32_t) * AVI->track[AVI->aptr].audio_superindex->wLongsPerEntry,
@@ -2694,6 +2706,12 @@ int avi_parse_input_file(avi_t *AVI, int getIndex)
 	    a += 4; a += 4; a += 4;
 
 	    if (AVI->ttrack[AVI->tptr].audio_superindex->bIndexSubType != 0) {fprintf(stderr, "Invalid Header, bIndexSubType != 0\n"); }
+
+	    if (AVI->ttrack[AVI->tptr].audio_superindex->wLongsPerEntry != 4) {
+		fprintf(stderr, "Invalid Header, wLongsPerEntry != 4\n");
+		free(hdrl_data);
+		ERR_EXIT(AVI_ERR_INVALID_SUPERINDEX);
+	    }
 
 	    AVI->ttrack[AVI->tptr].audio_superindex->aIndex = 
 	       safecalloc(1, safemulu(sizeof(uint32_t) * AVI->ttrack[AVI->tptr].audio_superindex->wLongsPerEntry,
@@ -3711,7 +3729,8 @@ char *(avi_errors[]) =
   /* 11 */ "avilib - AVI file has no MOVI std::list (corrupted?)",
   /* 12 */ "avilib - AVI file has no video data",
   /* 13 */ "avilib - operation needs an index",
-  /* 14 */ "avilib - Unkown Error"
+  /* 14 */ "avilib - Unkown Error",
+  /* 15 */ "avilib - Invalid superindex (corrupted?)"
 };
 static int num_avi_errors = sizeof(avi_errors)/sizeof(char*);
 
