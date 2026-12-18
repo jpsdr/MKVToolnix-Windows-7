@@ -1,3 +1,12 @@
+# Version ?
+
+## Security fixes
+
+* mkvmerge: AVI reader (avilib): fixed potential write to invalid memory
+  regions if the source file's superindex structure's `wLongsPerEntry` field
+  contains any other value than the standard value of 4. Patch by Ugur Celik
+  <info@uc.surf>.
+
 ## Build system changes
 
 * macOS: updated Qt Everywhere to 6.12.1. The patch resolving #6307 has been
