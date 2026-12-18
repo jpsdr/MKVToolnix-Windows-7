@@ -352,6 +352,7 @@ typedef struct
                                       getIndex==0, but an operation has been
                                       performed that needs an index */
 #define AVI_ERR_UNSUPPORTED_DV_TYPE1 14 /* AVI DV type 1 files are unsupported. */
+#define AVI_ERR_INVALID_SUPERINDEX 15 /* Invalid superindex chunk, corrupted ??? */
 
 /* Possible Audio formats */
 
