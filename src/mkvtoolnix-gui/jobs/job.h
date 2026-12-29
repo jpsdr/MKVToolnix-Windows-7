@@ -34,8 +34,6 @@ protected:
 
   explicit Job(JobPrivate &p);
 
-  Q_ENUMS(Status)
-
 public:
   enum Status {
     PendingManual,
@@ -47,6 +45,7 @@ public:
     Aborted,
     Disabled,
   };
+  Q_ENUM(Status)
 
   enum LineType {
     InfoLine,
