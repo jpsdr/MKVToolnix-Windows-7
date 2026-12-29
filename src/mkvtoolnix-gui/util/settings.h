@@ -21,7 +21,6 @@ namespace mtx::gui::Util {
 
 class Settings: public QObject {
   Q_OBJECT
-  Q_ENUMS(RunProgramForEvent)
 
 public:
   enum RunProgramType {

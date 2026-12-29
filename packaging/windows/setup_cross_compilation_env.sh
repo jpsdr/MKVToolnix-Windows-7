@@ -21,6 +21,9 @@ INSTALL_DIR=${INSTALL_DIR:-$HOME/MKVToolNixQT6/mxe}
 # Leave PARALLEL empty if you want the script to use all of your CPU
 # cores.
 PARALLEL=${PARALLEL:-$(nproc --all)}
+# Change the repo URL only if you want to use a different mirror than
+# the one the MKVToolNix author provides.
+MXE_REPO_URL=${MXE_REPO_URL:-https://codeberg.org/mbunkus/mxe}
 
 #
 # END OF SETUP -- usually no need to change anything else
@@ -44,7 +47,8 @@ git clone --branch QT6_Windows7 https://github.com/jpsdr/mxe-Windows-7.git $INST
   else
     echo Updating the M cross environment build scripts >> $LOGFILE
     cd $INSTALL_DIR
-    git fetch >> $LOGFILE 2>&1 \
+    git config remote.origin.url $MXE_REPO_URL >> $LOGFILE 2>&1 \
+      && git fetch >> $LOGFILE 2>&1 \
       && git reset --hard origin/QT6_Windows7 >> $LOGFILE 2>&1 \
       && git config branch.$(git branch --show-current).merge refs/heads/QT6_Windows7 >> $LOGFILE 2>&1
   fi
