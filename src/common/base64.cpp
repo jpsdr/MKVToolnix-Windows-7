@@ -104,7 +104,7 @@ decode(std::string const &src) {
   auto pos      = 0u;
   auto pad      = 0u;
   auto src_size = src.size();
-  auto dst      = memory_c::alloc(src_size);
+  auto dst      = memory_c::alloc(((src_size + 3) / 4) * 3);
   auto dst_ptr  = dst->get_buffer();
   auto dst_idx  = 0;
 
@@ -126,6 +126,12 @@ decode(std::string const &src) {
       else if (!mtx::string::is_blank_or_tab(c) && !mtx::string::is_newline(c))
         throw mtx::base64::invalid_data_x{};
     }
+
+    if (1 == in_pos)
+      throw mtx::base64::invalid_data_x{};
+
+    if (0 == in_pos)
+      break;
 
     unsigned int values_idx;
     uint8_t values[4];
