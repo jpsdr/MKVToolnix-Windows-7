@@ -6,6 +6,11 @@
   regions if the source file's superindex structure's `wLongsPerEntry` field
   contains any other value than the standard value of 4. Patch by Ugur Celik
   <info@uc.surf>.
+* mkvmerge: Base64 decoder: fixed a bug that could lead to writing at most 2
+  bytes of data beyond the end of an heap-allocated memory region. Can be
+  triggered by prepared Ogg files (Base64-encoded data in picture metadata
+  blocks) & XML files (Base64-encoded binary elements). Patch by Bhavesh
+  Sharma (see AUTHORS).
 
 ## Build system changes
 
